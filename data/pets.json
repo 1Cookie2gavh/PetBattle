@@ -1,0 +1,31 @@
+{
+  "config": {
+    "wrong_answer_multiplier": 0.5,
+    "defense_multiplier": 0.5,
+    "charge_multiplier": 1.5,
+    "charge_turns": 2,
+    "min_damage": 1
+  },
+  "pets": [
+    {
+      "name": "小火龙",
+      "max_hp": 100,
+      "skills": [
+        {"name": "普通攻击", "type": "normal_attack", "power": 20, "description": "威力20，需答题"},
+        {"name": "强力攻击", "type": "power_attack", "power": 35, "description": "威力35，需答题"},
+        {"name": "防御", "type": "defend", "power": 0, "description": "本回合受伤减半，不答题"},
+        {"name": "蓄力", "type": "charge", "power": 0, "description": "攻击+50%，持续2回合，不答题"}
+      ]
+    },
+    {
+      "name": "杰尼龟",
+      "max_hp": 100,
+      "skills": [
+        {"name": "普通攻击", "type": "normal_attack", "power": 20, "description": "威力20，需答题"},
+        {"name": "强力攻击", "type": "power_attack", "power": 35, "description": "威力35，需答题"},
+        {"name": "防御", "type": "defend", "power": 0, "description": "本回合受伤减半，不答题"},
+        {"name": "蓄力", "type": "charge", "power": 0, "description": "攻击+50%，持续2回合，不答题"}
+      ]
+    }
+  ]
+}

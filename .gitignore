@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+*.spec.bak
+
+# 本地构建产物（发布在 release 中，不入库）
+dist/*.exe
+dist/*.zip
+dist/installer/
+*.iss.bak
+
+# 本地密钥（绝不入库）
+.cnb_token
+*.token
+
+# 内部提示词文档（含令牌，绝不入库）
+docs/*提示词*.txt
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
