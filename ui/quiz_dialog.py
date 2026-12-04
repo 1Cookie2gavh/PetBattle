@@ -66,6 +66,13 @@ class QuizDialog(QDialog):
         stem.setWordWrap(True)
         layout.addWidget(stem)
 
+        # 难度显示：星级 + 数值（难度 1-10）
+        difficulty = max(1, min(10, question.difficulty))
+        stars = "★" * difficulty + "☆" * (10 - difficulty)
+        diff_label = QLabel(f"难度：{difficulty}/10  {stars}")
+        diff_label.setObjectName("difficultyLabel")
+        layout.addWidget(diff_label)
+
         # 四个单选按钮 A/B/C/D，显示的是打乱后的选项
         self.radio_group = QButtonGroup(self)
         for i, option in enumerate(self.display_options):

@@ -102,7 +102,32 @@ QLabel#stemLabel {{ color: {text}; font-size: 18px; font-weight: bold; }}
 QLabel#feedbackOk {{ color: {success}; font-size: 15px; font-weight: bold; }}
 QLabel#feedbackBad {{ color: {danger}; font-size: 15px; font-weight: bold; }}
 QLabel#feedbackWarn {{ color: {warn}; font-size: 14px; }}
+QLabel#difficultyLabel {{ color: {warn}; font-size: 14px; font-weight: bold; }}
 QRadioButton#quizOption {{ color: {text}; font-size: 15px; padding: 4px; }}
+
+/* 可编辑名称标签：鼠标悬停提示可点击 */
+QLabel#petName, QLabel#petTitle, QLabel#playerActive, QLabel#playerIdle, QLabel#playerOver {{
+    text-decoration: underline;
+    text-decoration-color: {border};
+}}
+QComboBox#petCombo {{
+    background: {input_bg};
+    color: {text};
+    border: 1px solid {border};
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-size: 14px;
+    min-height: 32px;
+}}
+QGroupBox {{
+    color: {accent};
+    border: 1px solid {border};
+    border-radius: 6px;
+    margin-top: 8px;
+    font-size: 15px;
+    font-weight: bold;
+}}
+QGroupBox::title {{ subcontrol-origin: margin; left: 10px; padding: 0 4px; }}
 
 /* 按钮 */
 QPushButton {{

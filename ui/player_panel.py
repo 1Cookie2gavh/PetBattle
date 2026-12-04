@@ -10,6 +10,7 @@ from PyQt6.QtWidgets import (
 )
 
 from game.models import Pet, Skill
+from ui.editable_label import EditableLabel
 from ui.theme import restyle
 
 
@@ -17,10 +18,12 @@ class PlayerPanel(QFrame):
     """底部左侧（玩家 A）或右侧（玩家 B）的操作区。
 
     通过 skill_clicked 信号把“用户按了哪个技能”告诉主窗口。
+    玩家名标题可点击编辑（player_name_committed 信号）。
     颜色全部由主题 QSS 通过 objectName 控制，不在代码里写死。
     """
 
     skill_clicked = pyqtSignal(object)  # 参数是 Skill 对象
+    player_name_committed = pyqtSignal(str)  # 编辑后的玩家名
 
     def __init__(self, player_name: str, parent=None):
         super().__init__(parent)
@@ -30,15 +33,16 @@ class PlayerPanel(QFrame):
         layout.setContentsMargins(16, 12, 16, 12)
         layout.setSpacing(10)
 
-        self.title_label = QLabel(f"玩家 {player_name}")
+        self.title_label = EditableLabel(f"玩家 {player_name}", self)
         self.title_label.setObjectName("playerIdle")  # idle / active / over
+        self.title_label.text_committed.connect(self.player_name_committed.emit)
         layout.addWidget(self.title_label)
 
         self.hp_label = QLabel("HP: 100 / 100")
         self.hp_label.setObjectName("hpLabel")
         layout.addWidget(self.hp_label)
 
-        self._skill_buttons: list[tuple[QPushButton, Skill]] = []
+        self._skill_buttons: list[tuple[QPushButton, Skill | None]] = []
         self._build_skills_layout(layout)
 
     def _build_skills_layout(self, layout: QVBoxLayout) -> None:
@@ -49,7 +53,7 @@ class PlayerPanel(QFrame):
             button.setMinimumHeight(48)
             button.clicked.connect(lambda _checked=False, b=button: self._on_button(b))
             layout.addWidget(button)
-            self._skill_buttons.append((button, None))  # type: ignore[arg-type]
+            self._skill_buttons.append((button, None))
 
     def _on_button(self, button: QPushButton) -> None:
         """按钮被点击时，找到它对应的技能并发信号。"""
@@ -57,6 +61,11 @@ class PlayerPanel(QFrame):
             if btn is button and skill is not None:
                 self.skill_clicked.emit(skill)
                 return
+
+    def set_title(self, text: str) -> None:
+        """外部同步玩家名（编辑期间不覆盖用户正在输入的内容）。"""
+        if self.title_label._editor is None:
+            self.title_label.setText(text)
 
     def set_pet(self, pet: Pet) -> None:
         """把某只宠物的技能填到按钮上。"""

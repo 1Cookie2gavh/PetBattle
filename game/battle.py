@@ -16,7 +16,20 @@ class Battle:
     def __init__(self, pet_a: Pet, pet_b: Pet, config: GameConfig):
         self.config = config
         self.state = BattleState(pet_a=pet_a, pet_b=pet_b)
+        # 可编辑的玩家显示名，默认为“玩家A/玩家B”，main 会从设置同步。
+        # 战斗日志、胜负提示统一从这里取名，保证改名后所有位置同步。
+        self.player_names: dict[str, str] = {"A": "玩家A", "B": "玩家B"}
         self.state.logs.append("新游戏已准备，请点击“随机先手”开始。")
+
+    def set_player_name(self, side: str, name: str) -> None:
+        """同步可编辑的玩家名（空字符串忽略）。"""
+        name = str(name).strip()
+        if name:
+            self.player_names[str(side).upper()] = name
+
+    def _player(self, side: str) -> str:
+        """取玩家显示名，缺省回退为“玩家X”。"""
+        return self.player_names.get(str(side).upper(), f"玩家{side}")
 
     # ---------- 基础查询 ----------
 
@@ -43,7 +56,7 @@ class Battle:
         self.state.started = True
         self.state.game_over = False
         self.state.winner = ""
-        self.state.logs.append(f"随机先手：玩家 {first.value} 先手！")
+        self.state.logs.append(f"随机先手：{self._player(first.value)} 先手！")
         return first
 
     def reset(self, pet_a: Pet | None = None, pet_b: Pet | None = None) -> None:
@@ -97,7 +110,7 @@ class Battle:
         result = "答对" if correct else "答错"
         stem = getattr(question, "stem", "")
         explanation = getattr(question, "explanation", "")
-        return (f"[回合 {self.state.turn}] 玩家{side}使用【{skill.name}】，"
+        return (f"[回合 {self.state.turn}] {self._player(side)}使用【{skill.name}】，"
                 f"题目：{stem}，"
                 f"选项：{opts_text}，"
                 f"正确答案：{correct_letter}.{correct_text}，"
@@ -123,7 +136,7 @@ class Battle:
 
         if skill.skill_type == SkillType.DEFEND:
             actor.defending = True
-            logs.append(f"[回合 {self.state.turn}] 玩家{side}的{actor.name}进入防御状态，"
+            logs.append(f"[回合 {self.state.turn}] {self._player(side)}的{actor.name}进入防御状态，"
                         f"下次受到的攻击伤害减半。")
             actor.tick_buff()  # 防御也占用一个回合
 
@@ -131,7 +144,7 @@ class Battle:
             actor.buff = Buff.from_config(self.config)
             percent = int(round((self.config.charge_multiplier - 1) * 100))
             logs.append(
-                f"[回合 {self.state.turn}] 玩家{side}的{actor.name}开始蓄力，"
+                f"[回合 {self.state.turn}] {self._player(side)}的{actor.name}开始蓄力，"
                 f"攻击力+{percent}%，持续{self.config.charge_turns}回合。"
             )
             # 蓄力这一回合不扣增益回合数，保证后续 2 回合都能加成
@@ -145,7 +158,7 @@ class Battle:
             if question is not None:
                 logs.append(self._quiz_detail_log(side, skill, question, correct, damage))
             else:
-                logs.append(f"[回合 {self.state.turn}] 玩家{side}的{actor.name}"
+                logs.append(f"[回合 {self.state.turn}] {self._player(side)}的{actor.name}"
                             f"使用【{skill.name}】，造成 {damage} 点伤害！")
                 logs.append("  ├ 答题正确，伤害正常结算。" if correct
                             else "  └ 答题错误，伤害减半。")
@@ -159,7 +172,7 @@ class Battle:
             if target.hp <= 0:
                 self.state.game_over = True
                 self.state.winner = side
-                logs.append(f"🏆 玩家{side}获胜！{target.name} 的 HP 归零。")
+                logs.append(f"🏆 {self._player(side)}获胜！{target.name} 的 HP 归零。")
                 return  # 游戏结束，不再切换回合
 
         # 没结束就切换回合

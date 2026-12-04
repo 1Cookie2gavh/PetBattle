@@ -19,13 +19,16 @@ PythonGameDev/
 │   ├── config.py            # 数值配置 + 资源路径（resource_path / app_dir）
 │   ├── models.py            # Pet / Skill / Buff / BattleState 数据模型
 │   ├── battle.py            # 战斗规则：随机先手、伤害计算、状态、胜负、题目解析日志
-│   ├── question_bank.py     # 题库读写（游戏本体目录优先）+ 导入导出/校验
+│   ├── question_bank.py     # 题库读写（游戏本体目录优先）+ 难度分级抽题 + 导入导出/校验
+│   ├── settings_store.py    # 玩家名/宠物名/宠物选择的本地持久化（data/settings.json）
+│   ├── pet_assets.py        # 宠物图标准画布适配 + 内置 6 宠物 + 自定义上传
 │   └── cnb_api.py           # CNB 远程更新检查 / 下载 / Issue 反馈（标准库 urllib）
 ├── ui/                      # 界面层：只负责显示和接收操作
 │   ├── __init__.py
 │   ├── theme.py             # 双主题 QSS（dark / light），一个变量控制全局
+│   ├── editable_label.py    # 可点击原地编辑的 QLabel（宠物名/玩家名）
 │   ├── pet_widget.py        # 顶部宠物卡片（图片 + 名字/HP/状态）
-│   ├── animations.py        # 角色动作：QMovie 帧动画 + 攻击位移 QPropertyAnimation
+│   ├── animations.py        # 角色动作：QMovie 帧动画 + 程序化动画兜底 + 攻击位移
 │   ├── player_panel.py      # 底部玩家操作面板（4 个技能大按钮）
 │   ├── quiz_dialog.py       # 模态答题窗口（选项随机 + 解析留存 + 手动关闭）
 │   ├── question_editor.py   # 题库管理（拖拽列宽/导入导出/默认脱敏显示）
@@ -37,10 +40,13 @@ PythonGameDev/
 │   ├── questions.json       # 内置题库（66 道 Python 基础题）
 │   └── pets.json            # 宠物、技能与全部战斗数值
 ├── assets/
-│   ├── pet_a.png            # 玩家 A 宠物图片
-│   ├── pet_b.png            # 玩家 B 宠物图片
+│   ├── pet_a.png            # 玩家 A 宠物图片（旧版兼容）
+│   ├── pet_b.png            # 玩家 B 宠物图片（旧版兼容）
 │   ├── app.ico              # exe 图标
-│   └── animations/          # 动作帧 GIF：attack/defend/charge × A/B 共 6 个
+│   ├── animations/          # 旧版动作帧 GIF：attack/defend/charge × A/B 共 6 个
+│   ├── pets/                # 内置 6 只宠物：pet_a~pet_f.png 各一张
+│   │   └── anim/            # 每只宠物 attack/defend/charge 三个 GIF，共 18 个
+│   └── custom/              # 用户上传的自定义宠物图（运行时生成）
 └── docs/
     └── 游戏初始提示词.txt    # 原始需求文档
 ```
@@ -66,7 +72,7 @@ PythonGameDev/
 - **资源路径兼容打包**：`resource_path()` 开发时读项目目录，PyInstaller 打包后
   自动读 `sys._MEIPASS` 临时目录（内置题库、图片、动作 GIF）；`app_dir()` 打包后
   指向 exe 所在目录（可写题库）。
-- **版本号只定义一次**：`version.py` 的 `__version__`（当前 `1.0.0`）是唯一真源，
+- **版本号只定义一次**：`version.py` 的 `__version__`（当前 `1.1.0`）是唯一真源，
   主窗口「宠物对战 v…」、设置窗、反馈窗、更新窗标题都从这里读取，不硬编码。
 - **角色动作系统**：`ui/animations.py` 的 `PetAnimator` 用 `QMovie` 播放
   `assets/animations/` 下的 GIF（攻击 13 帧、防御 5 帧、蓄力 7 帧）；攻击时用
@@ -169,7 +175,7 @@ Python 的 Windows 电脑即可运行（仅支持 Windows）。
 
 ## 6. 验收测试清单
 
-- [ ] **版本号统一**：主窗标题「宠物对战 v1.0.0」；设置/反馈/更新窗标题都带同一个版本号（都从 `version.py` 读）。
+- [ ] **版本号统一**：主窗标题「宠物对战 v1.1.0」；设置/反馈/更新窗标题都带同一个版本号（都从 `version.py` 读）。
 - [ ] **角色动作**：攻击时宠物播放 13 帧 GIF 并移动到对方身边、命中后归位（表演期间按钮被锁）；防御/蓄力原地播放 5/7 帧不位移；删掉 GIF 后退化为静态闪烁不崩溃；动画中关窗口能正常退出。
 - [ ] **答题解析留存**：答完不自动关窗，反馈区显示正确答案+解析，需点「关闭」；日志含「题干+四选项原文（原始顺序）+正确答案+解析+答题结果+伤害」并带 `[回合 N]`。
 - [ ] **先手随机**：多次点击「随机先手」，A/B 都可能出现，日志显示结果。
@@ -186,3 +192,7 @@ Python 的 Windows 电脑即可运行（仅支持 Windows）。
 - [ ] **无 CMD 窗口**：双击 exe 不弹黑色命令行窗口，关闭后无残留 Python 进程。
 - [ ] **首次启动慢**：单文件 exe 首次启动需解压资源，慢几秒属正常。
 - [ ] **题库为空不崩溃**：删光题目后攻击，弹出友好提示而不是报错。
+- [ ] **v1.1.0 题库解析列**：打开题库管理，「解析」列能看到每道题的解析内容，编辑保存后写回 JSON。
+- [ ] **v1.1.0 名称可编辑**：点击宠物名和「玩家A/B 的宠物」标题可原地编辑，回车/失焦保存、Esc 取消、空名提示恢复；改名同步到战斗日志/答题窗/胜负提示，重启后保留。
+- [ ] **v1.1.0 难度分级**：普通攻击只抽 1-5 难度题、强力攻击只抽 6-10 难度题；答题窗显示「难度：X/10」星级；删掉某区间题目后弹出降级提示并从全部题抽取。
+- [ ] **v1.1.0 宠物选择/上传**：设置窗可为 A/B 分别选择 6 只内置宠物；上传任意尺寸 PNG 自动等比适配 240×240 不变形并立即生效；缺少 GIF 时程序化动画（攻击平移+抖动、防御缩小、蓄力放大浮动）正常播放。

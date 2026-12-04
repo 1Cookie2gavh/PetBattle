@@ -23,12 +23,13 @@ from .config import app_dir, resource_path
 
 @dataclass
 class Question:
-    """一道单项选择题：题干、四个选项、正确答案索引、解析。"""
+    """一道单项选择题：题干、四个选项、正确答案索引、解析、难度。"""
 
     stem: str
     options: list[str] = field(default_factory=lambda: ["", "", "", ""])
     correct_index: int = 0          # 0 表示 A，1 表示 B，以此类推
     explanation: str = ""
+    difficulty: int = 1             # 难度 1-10；旧题库缺此字段时按 1 处理
 
     def is_valid(self) -> bool:
         """保存前校验：题干非空、四个选项非空、已选择正确答案。"""
@@ -43,6 +44,7 @@ class Question:
             "options": self.options[:4],
             "correct_index": self.correct_index,
             "explanation": self.explanation,
+            "difficulty": self.difficulty,
         }
 
     @classmethod
@@ -51,11 +53,18 @@ class Question:
         # 选项不足 4 个时用空字符串补齐，保证界面表格不会越界
         while len(options) < 4:
             options.append("")
+        # 难度容错：非整数、越界、缺失都回退为 1，避免脏数据导致崩溃
+        try:
+            difficulty = int(data.get("difficulty", 1))
+        except (ValueError, TypeError):
+            difficulty = 1
+        difficulty = max(1, min(10, difficulty))
         return cls(
             stem=str(data.get("stem", "")),
             options=[str(o) for o in options[:4]],
             correct_index=int(data.get("correct_index", 0)),
             explanation=str(data.get("explanation", "")),
+            difficulty=difficulty,
         )
 
 
@@ -204,3 +213,24 @@ class QuestionBank:
         if not self.questions:
             return None
         return random.choice(self.questions)
+
+    def random_question_by_difficulty(
+        self, low: int, high: int
+    ) -> tuple[Question | None, str]:
+        """按难度区间 [low, high] 随机抽题。
+
+        返回 (题目, 提示信息)。若该区间没有题目，给出友好提示并降级为
+        从全部题目中抽取（题库为空时题目为 None）。绝不抛异常。
+        提示信息为空字符串表示正常取到题目。
+        """
+        if not self.questions:
+            return None, "题库为空，无法出题。"
+
+        pool = [q for q in self.questions if low <= q.difficulty <= high]
+        if pool:
+            return random.choice(pool), ""
+
+        # 降级：区间无题 -> 从全部题目抽取，并给出提示
+        hint = (f"题库中没有难度 {low}-{high} 的题目，"
+                f"已自动降级为从全部题目中抽取。")
+        return random.choice(self.questions), hint

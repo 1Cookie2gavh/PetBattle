@@ -1,5 +1,11 @@
 """角色动作系统：QMovie 播放攻击/防御/蓄力帧，攻击时带冲过去再返回的位移。
 
+三层兼容：
+  1. 有对应 GIF（按当前宠物 stem 找 assets/pets/anim/{stem}_{action}.gif）→ 播 GIF；
+  2. 没有 GIF → 对静态 png 用 QPropertyAnimation 生成程序化动作
+     （攻击：前移+放大+抖动；防御：缩到 0.9 + 降透明；蓄力：放大 1.15 + 上下浮动）；
+  3. 图片也加载失败 → 文字占位 + 简单闪烁，绝不崩溃。
+
 完成时机不看 GIF 的 finished 信号——很多 GIF（含本项目用 Pillow 生成的）
 loop=0 表示无限循环，finished 永远不会触发。这里统一用 QTimer 驱动收尾，
 并加一个看门狗定时器兜底，保证任何情况下 _busy 都会被复位，按钮不会锁死。
@@ -9,10 +15,12 @@ from __future__ import annotations
 from PyQt6.QtCore import (
     QEasingCurve,
     QObject,
+    QParallelAnimationGroup,
     QPauseAnimation,
     QPoint,
     QPropertyAnimation,
     QSequentialAnimationGroup,
+    QSize,
     QTimer,
     Qt,
     pyqtSignal,
@@ -20,7 +28,7 @@ from PyQt6.QtCore import (
 from PyQt6.QtGui import QMovie, QPixmap
 from PyQt6.QtWidgets import QGraphicsOpacityEffect, QLabel
 
-from game.config import resource_path
+from game.pet_assets import animation_path
 
 
 class PetAnimator(QObject):
@@ -28,29 +36,29 @@ class PetAnimator(QObject):
 
     用法：
         animator = PetAnimator(pet_widget.image_label, side="A", parent=window)
-        animator.impact.connect(on_damage)      # 攻击打到对方时结算伤害
-        animator.finished.connect(on_done)      # 全部表演结束，解锁按钮
+        animator.set_pet_stem("pet_c")       # 切换宠物后告诉它用哪套 GIF
+        animator.impact.connect(on_damage)   # 攻击打到对方时结算伤害
+        animator.finished.connect(on_done)   # 全部表演结束，解锁按钮
         animator.play("attack", target=other_widget.image_label)
-
-    impact 只在攻击且提供了 target 时发出；防御/蓄力不位移也不发 impact。
     """
 
-    impact = pyqtSignal()     # 冲到对方身边，此刻结算伤害
-    finished = pyqtSignal()   # 本次表演全部结束
+    impact = pyqtSignal()
+    finished = pyqtSignal()
 
     def __init__(self, label: QLabel, side: str, parent: QObject | None = None):
         super().__init__(parent)
         self.label = label
         self.side = str(side).upper()
+        self._pet_stem: str | None = None
         self._static_pixmap: QPixmap | None = label.pixmap()
         self._static_text: str = label.text()
         self._movie: QMovie | None = None
-        self._group: QSequentialAnimationGroup | None = None
+        self._group: QSequentialAnimationGroup | QParallelAnimationGroup | None = None
         self._animations: list[QPropertyAnimation] = []
         self._timers: list[QTimer] = []
         self._watchdog: QTimer | None = None
         self._flying: QLabel | None = None
-        self._effect: QGraphicsOpacityEffect | None = None
+        self._effects: list[QGraphicsOpacityEffect] = []
         self._pending = 0
         self._busy = False
         try:
@@ -60,6 +68,20 @@ class PetAnimator(QObject):
 
     def is_busy(self) -> bool:
         return self._busy
+
+    def set_pet_stem(self, stem: str | None) -> None:
+        """切换宠物/自定义图片后调用：决定用哪套 GIF，并刷新静态图缓存。"""
+        self._pet_stem = stem or None
+        self.refresh_static()
+
+    def refresh_static(self) -> None:
+        """重新抓取当前 label 的静态图/文字（换宠物图后调用）。"""
+        if self._busy:
+            return
+        pixmap = self.label.pixmap()
+        if pixmap is not None and not pixmap.isNull():
+            self._static_pixmap = QPixmap(pixmap)
+        self._static_text = self.label.text()
 
     # ---------- 对外接口 ----------
 
@@ -79,10 +101,9 @@ class PetAnimator(QObject):
             self._play_attack(movie, target)
             watchdog_ms = 2600
         else:
-            self._play_in_place(movie, 800)
-            watchdog_ms = 2000
+            self._play_in_place(movie, action, 1100 if movie is None else 900)
+            watchdog_ms = 2400
 
-        # 看门狗：万一某个信号/定时器丢失，也强制收尾，绝不让按钮永久锁死
         self._watchdog = QTimer(self)
         self._watchdog.setSingleShot(True)
         self._watchdog.timeout.connect(self._finish)
@@ -130,14 +151,10 @@ class PetAnimator(QObject):
     # ---------- 素材与播放 ----------
 
     def _make_movie(self, action: str) -> QMovie | None:
-        """尝试加载 assets/animations/{action}_{side}.gif，失败返回 None。
-
-        GIF 本身多为 loop=0（无限循环），这里通过 frameChanged 在最后一帧
-        pause，让它只播一遍就停住，避免“反复播放”的观感；真正的收尾由定时器
-        负责，不依赖 movie.finished（无限循环时该信号永不触发）。
-        """
-        path = resource_path(f"assets/animations/{action}_{self.side.lower()}.gif")
+        """按当前宠物 stem 找 GIF；找不到返回 None（走程序化动画）。"""
+        key = (self._pet_stem or self.side.lower())
         try:
+            path = animation_path(action, key)
             if path.is_file() and path.stat().st_size > 0:
                 movie = QMovie(str(path))
                 if movie.isValid() and movie.frameCount() > 1:
@@ -164,7 +181,6 @@ class PetAnimator(QObject):
             pass
 
     def _make_timer(self, callback, interval: int) -> None:
-        """创建一次性定时器并登记，stop() 时可统一取消。"""
         timer = QTimer(self)
         timer.setSingleShot(True)
         timer.timeout.connect(callback)
@@ -185,23 +201,114 @@ class PetAnimator(QObject):
                 pass
         self._timers.clear()
 
-    def _play_in_place(self, movie: QMovie | None, duration: int) -> None:
-        """原地播放（防御 / 蓄力，或没有可用 target 的攻击）。
+    # ---------- 程序化动画 ----------
 
-        完成由 duration 后的定时器驱动，不依赖 movie.finished。
-        """
+    def _prepare_fly(self) -> QLabel:
+        """创建一个浮在窗口上的临时 QLabel（用静态图，开启缩放）。"""
+        window = self.label.window()
+        start = window.mapFromGlobal(self.label.mapToGlobal(QPoint(0, 0))) if window else QPoint(0, 0)
+        fly = QLabel(window)
+        fly.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
+        fly.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        fly.setScaledContents(True)  # 让 size 动画真正缩放图片
+        fly.resize(self.label.size())
+        fly.move(start)
+
+        pixmap = self._static_pixmap
+        if pixmap is not None and not pixmap.isNull():
+            fly.setPixmap(QPixmap(pixmap))
+        else:
+            fly.setText(self._static_text or "🐾")
+        fly.show()
+        fly.raise_()
+        self._flying = fly
+        try:
+            self.label.setVisible(False)
+        except RuntimeError:
+            pass
+        return fly
+
+    def _scale_animation(self, target: QLabel, factor: float, duration: int,
+                         middle: float = 1.0) -> QPropertyAnimation:
+        """以控件中心为基准做缩放动画（通过 size 属性 + setScaledContents）。"""
+        base = target.size()
+        anim = QPropertyAnimation(target, b"size", self)
+        anim.setDuration(duration)
+        anim.setStartValue(base)
+        anim.setKeyValueAt(0.5, QSize(int(base.width() * middle),
+                                            int(base.height() * middle)))
+        anim.setEndValue(QSize(int(base.width() * factor),
+                                     int(base.height() * factor)))
+        return anim
+
+    def _opacity_animation(self, target: QLabel, low: float,
+                           duration: int) -> QPropertyAnimation:
+        effect = QGraphicsOpacityEffect(target)
+        target.setGraphicsEffect(effect)
+        self._effects.append(effect)
+        anim = QPropertyAnimation(effect, b"opacity", self)
+        anim.setDuration(duration)
+        anim.setStartValue(1.0)
+        anim.setKeyValueAt(0.5, low)
+        anim.setEndValue(1.0)
+        return anim
+
+    def _play_in_place(self, movie: QMovie | None, action: str,
+                       duration: int) -> None:
+        """原地播放（防御/蓄力）。有 GIF 播 GIF，否则程序化动作。"""
         if movie is not None:
             self._movie = movie
             self.label.setMovie(movie)
             movie.start()
+            self._pending += 1
+            self._make_timer(self._on_movie_done, duration)
+            return
+
+        # 无 GIF：程序化兜底
+        fly = self._prepare_fly()
+        base = fly.size()
+        group = QParallelAnimationGroup(self)
+
+        size = QPropertyAnimation(fly, b"size", self)
+        size.setDuration(duration)
+        size.setStartValue(base)
+
+        if action == "defend":
+            # 缩小到 0.9 + 短暂降低透明度
+            size.setKeyValueAt(0.45, QSize(int(base.width() * 0.9),
+                                                 int(base.height() * 0.9)))
+            size.setEndValue(base)
+            group.addAnimation(size)
+            group.addAnimation(self._opacity_animation(fly, 0.5, duration))
+        elif action == "charge":
+            # 放大到 1.15 + 上下浮动
+            size.setKeyValueAt(0.5, QSize(int(base.width() * 1.15),
+                                                int(base.height() * 1.15)))
+            size.setEndValue(base)
+            group.addAnimation(size)
+            pos = QPropertyAnimation(fly, b"pos", self)
+            pos.setDuration(duration)
+            pos.setStartValue(fly.pos())
+            pos.setKeyValueAt(0.25, fly.pos() + QPoint(0, -10))
+            pos.setKeyValueAt(0.75, fly.pos() + QPoint(0, 10))
+            pos.setEndValue(fly.pos())
+            group.addAnimation(pos)
+        else:
+            # 兜底：普通原地闪烁
+            size.setEndValue(base)
+            group.addAnimation(size)
+            group.addAnimation(self._opacity_animation(fly, 0.4, duration))
+
+        group.finished.connect(self._on_group_done)
+        group.start()
+        self._group = group
         self._pending += 1
-        self._make_timer(self._on_movie_done, duration)
 
     def _play_attack(self, movie: QMovie | None, target: QLabel) -> None:
         """播放攻击帧，同时把图片从自己位置移动到对方旁边再移回。"""
         window = self.label.window()
         if window is None:
-            self._play_in_place(movie, 800)
+            self._play_in_place(movie, "attack", 800)
             return
 
         start = window.mapFromGlobal(self.label.mapToGlobal(QPoint(0, 0)))
@@ -213,8 +320,10 @@ class PetAnimator(QObject):
         fly = QLabel(window)
         fly.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
         fly.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        fly.setScaledContents(True)
         fly.resize(self.label.size())
         fly.move(start)
+
         if movie is not None:
             self._movie = movie
             fly.setMovie(movie)
@@ -222,21 +331,29 @@ class PetAnimator(QObject):
         else:
             pixmap = self._static_pixmap
             if pixmap is not None and not pixmap.isNull():
-                fly.setPixmap(pixmap.scaledToHeight(
-                    150, Qt.TransformationMode.SmoothTransformation))
+                fly.setPixmap(QPixmap(pixmap))
             else:
                 fly.setText("⚔️")
-            self._flash(fly, 800)
 
         fly.show()
         fly.raise_()
         self._flying = fly
-        self.label.setVisible(False)  # 原图隐藏，浮层代替它表演
+        try:
+            self.label.setVisible(False)
+        except RuntimeError:
+            pass
 
-        self._pending += 1
         out = QPropertyAnimation(fly, b"pos", self)
         out.setDuration(420)
         out.setStartValue(start)
+        if movie is None:
+            # 程序化攻击：前移过程中左右抖动（用 pos 关键帧实现）
+            out.setKeyValueAt(0.25, QPoint(start.x() + int(delta_x * 0.35),
+                                           start.y() + int(delta_y * 0.35) - 8))
+            out.setKeyValueAt(0.5, QPoint(start.x() + int(delta_x * 0.6),
+                                          start.y() + int(delta_y * 0.6) + 7))
+            out.setKeyValueAt(0.75, QPoint(start.x() + int(delta_x * 0.85),
+                                           start.y() + int(delta_y * 0.85) - 5))
         out.setEndValue(near)
         out.setEasingCurve(QEasingCurve.Type.OutCubic)
         out.finished.connect(self.impact.emit)  # 到位即结算伤害
@@ -249,43 +366,34 @@ class PetAnimator(QObject):
         back.setEndValue(start)
         back.setEasingCurve(QEasingCurve.Type.OutCubic)
 
-        group = QSequentialAnimationGroup(self)
-        group.addAnimation(out)
-        group.addAnimation(hold)
-        group.addAnimation(back)
+        move = QSequentialAnimationGroup(self)
+        move.addAnimation(out)
+        move.addAnimation(hold)
+        move.addAnimation(back)
+
+        # 没有 GIF 时叠加“轻微放大再还原”的缩放效果
+        group: QSequentialAnimationGroup | QParallelAnimationGroup = move
+        if movie is None:
+            base = fly.size()
+            scale = QPropertyAnimation(fly, b"size", self)
+            scale.setDuration(1040)
+            scale.setStartValue(base)
+            scale.setKeyValueAt(0.5, QSize(int(base.width() * 1.08),
+                                                 int(base.height() * 1.08)))
+            scale.setEndValue(base)
+            parallel = QParallelAnimationGroup(self)
+            parallel.addAnimation(move)
+            parallel.addAnimation(scale)
+            group = parallel
+
         group.finished.connect(self._on_group_done)
         group.start()
         self._group = group
-
-    def _flash(self, label: QLabel, duration: int) -> None:
-        """素材缺失时的退路：透明度闪烁 + 静态图，不崩溃。"""
         self._pending += 1
-        effect = QGraphicsOpacityEffect(label)
-        label.setGraphicsEffect(effect)
-        self._effect = effect
-        anim = QPropertyAnimation(effect, b"opacity", self)
-        anim.setDuration(duration)
-        anim.setStartValue(1.0)
-        anim.setKeyValueAt(0.5, 0.25)
-        anim.setEndValue(1.0)
-
-        def done() -> None:
-            try:
-                label.setGraphicsEffect(None)
-            except RuntimeError:
-                pass
-            if self._effect is effect:
-                self._effect = None
-            self._one_done()
-
-        anim.finished.connect(done)
-        self._animations.append(anim)
-        anim.start()
 
     # ---------- 收尾（全部幂等） ----------
 
     def _on_movie_done(self) -> None:
-        """原地播放的定时器到点。"""
         self._one_done()
 
     def _on_group_done(self) -> None:
@@ -297,7 +405,6 @@ class PetAnimator(QObject):
             self._finish()
 
     def _finish(self) -> None:
-        """统一收尾：幂等，重复调用只会生效一次。"""
         if not self._busy:
             return
         self._clear_timers()
@@ -319,13 +426,18 @@ class PetAnimator(QObject):
                 fly.deleteLater()
             except RuntimeError:
                 pass
+        for effect in list(self._effects):
+            try:
+                effect.setEnabled(False)
+            except RuntimeError:
+                pass
+        self._effects.clear()
         try:
             self.label.setVisible(True)
         except RuntimeError:
             pass
 
     def _restore_static(self) -> None:
-        """清掉 QMovie 并把静态图片（或文字占位）还原到原标签。"""
         try:
             if self._movie is not None:
                 self._movie.stop()
@@ -335,7 +447,7 @@ class PetAnimator(QObject):
         try:
             pixmap = self._static_pixmap
             if pixmap is not None and not pixmap.isNull():
-                self.label.setPixmap(pixmap)
+                self.label.setPixmap(QPixmap(pixmap))
             else:
                 self.label.setText(self._static_text)
         except RuntimeError:

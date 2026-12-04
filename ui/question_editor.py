@@ -23,8 +23,9 @@ from PyQt6.QtWidgets import (
 from game.question_bank import Question, QuestionBank
 from ui.theme import apply_theme
 
-# 表格列：题干 / A / B / C / D / 正确答案 / 解析
-COLUMNS = ["题干", "A", "B", "C", "D", "正确答案", "解析"]
+# 表格列：题干 / A / B / C / D / 正确答案 / 解析 / 难度
+COLUMNS = ["题干", "A", "B", "C", "D", "正确答案", "解析", "难度"]
+DIFFICULTY_COL = 7   # 难度列索引；普通攻击抽 1-5，强力攻击抽 6-10
 # 脱敏模式下保留的列（只显示题干）
 STEM_ONLY_COLUMNS = {0}
 
@@ -134,15 +135,26 @@ class QuestionEditor(QDialog):
         row = self.table.rowCount()
         self.table.insertRow(row)
 
-        values = [q.stem] + q.options[:4] + [q.explanation]
-        for col, value in enumerate(values):
-            self.table.setItem(row, col, QTableWidgetItem(value))
+        # 列顺序：0题干 1-A 2-B 3-C 4-D 5-正确答案 6-解析 7-难度
+        # 注意：正确答案列(5)是由下拉框占据的 cellWidget，不能塞文本条目；
+        # 解析必须写到第 6 列。旧代码把 explanation 拼进 values 导致错位，
+        # 解析挤到列5被下拉框覆盖、列6永远为空——这里显式分列写入修正。
+        text_values = [q.stem] + q.options[:4] + [q.explanation]
+        for col, value in enumerate(text_values):
+            target_col = col if col < 5 else 6   # 跳过第5列(正确答案)
+            self.table.setItem(row, target_col, QTableWidgetItem(value))
 
         # “正确答案”用下拉框，学生不容易填错
         combo = QComboBox()
         combo.addItems(["A", "B", "C", "D"])
         combo.setCurrentIndex(q.correct_index)
         self.table.setCellWidget(row, 5, combo)
+
+        # 难度用 1-10 的下拉框，避免手动输入越界
+        diff_combo = QComboBox()
+        diff_combo.addItems([str(i) for i in range(1, 11)])
+        diff_combo.setCurrentIndex(max(0, min(9, q.difficulty - 1)))
+        self.table.setCellWidget(row, DIFFICULTY_COL, diff_combo)
 
     def _add_row(self) -> None:
         self._append_row()
@@ -171,11 +183,15 @@ class QuestionEditor(QDialog):
 
             combo = self.table.cellWidget(row, 5)
             correct = combo.currentIndex() if isinstance(combo, QComboBox) else 0
+            diff_combo = self.table.cellWidget(row, DIFFICULTY_COL)
+            difficulty = (diff_combo.currentIndex() + 1
+                          if isinstance(diff_combo, QComboBox) else 1)
             questions.append(Question(
                 stem=cell(0),
                 options=[cell(1), cell(2), cell(3), cell(4)],
                 correct_index=correct,
                 explanation=cell(6),
+                difficulty=difficulty,
             ))
         return questions
 

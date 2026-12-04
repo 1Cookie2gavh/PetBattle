@@ -25,7 +25,9 @@ from PyQt6.QtWidgets import (
 from game.battle import Battle
 from game.config import GameConfig, resource_path
 from game.models import Pet, Side, Skill, SkillType
+from game.pet_assets import find_pet
 from game.question_bank import Question, QuestionBank
+from game.settings_store import SettingsStore
 from ui.animations import PetAnimator
 from ui.pet_widget import PetWidget
 from ui.player_panel import PlayerPanel
@@ -48,12 +50,27 @@ class MainWindow(QMainWindow):
         self.pet_templates = self._load_pets()
         self.bank = QuestionBank()
 
+        # 1b) 本地设置（玩家名/宠物名/宠物选择，持久化到 data/settings.json）
+        self.store = SettingsStore()
+        self.pet_ids: dict[str, str] = {
+            "A": self.store.get_pet_id("A"),
+            "B": self.store.get_pet_id("B"),
+        }
+
         # 2) 创建一局对战（宠物模板会被复制一份，避免改坏模板）
         self.battle = Battle(
             Battle._fresh_copy(self.pet_templates[0]),
             Battle._fresh_copy(self.pet_templates[1]),
             self.config,
         )
+        # 2b) 恢复持久化的玩家名与宠物名
+        for side in ("A", "B"):
+            self.battle.set_player_name(side, self.store.get_player(side))
+            custom_name = self.store.get_pet_name(side)
+            if custom_name:
+                pet = (self.battle.state.pet_a if side == "A"
+                       else self.battle.state.pet_b)
+                pet.name = custom_name
         self._busy = False  # 防止答题/动画/结算期间重复点技能
         self._pending_action: dict | None = None  # 当前正在表演的技能信息
 
@@ -127,10 +144,23 @@ class MainWindow(QMainWindow):
 
         # ===== 宠物区：左 A / 中间回合提示 / 右 B =====
         pets_row = QHBoxLayout()
-        self.pet_a_widget = PetWidget("玩家 A 的宠物", side="A")
-        self.pet_b_widget = PetWidget("玩家 B 的宠物", side="B")
+        self.pet_a_widget = PetWidget(
+            f"{self.store.get_player('A')} 的宠物", side="A")
+        self.pet_b_widget = PetWidget(
+            f"{self.store.get_player('B')} 的宠物", side="B")
         self.pet_a_widget.update_pet(self.battle.state.pet_a)
         self.pet_b_widget.update_pet(self.battle.state.pet_b)
+        # 可编辑名称：回车/失焦保存，同步到设置、日志、面板标题
+        self.pet_a_widget.name_committed.connect(
+            lambda text: self._on_pet_name_changed(Side.A, text))
+        self.pet_b_widget.name_committed.connect(
+            lambda text: self._on_pet_name_changed(Side.B, text))
+        self.pet_a_widget.title_committed.connect(
+            lambda text: self._on_player_title_changed(Side.A, text))
+        self.pet_b_widget.title_committed.connect(
+            lambda text: self._on_player_title_changed(Side.B, text))
+        # 按当前选择加载宠物图（240×240 画布适配）
+        self._refresh_pet_images()
 
         center = QVBoxLayout()
         self.turn_label = QLabel("回合")
@@ -149,10 +179,14 @@ class MainWindow(QMainWindow):
 
         # ===== 底部：左右玩家面板 + 中间分割线 =====
         bottom = QHBoxLayout()
-        self.panel_a = PlayerPanel("A")
-        self.panel_b = PlayerPanel("B")
+        self.panel_a = PlayerPanel(self.store.get_player("A"))
+        self.panel_b = PlayerPanel(self.store.get_player("B"))
         self.panel_a.skill_clicked.connect(lambda s: self._on_skill(Side.A, s))
         self.panel_b.skill_clicked.connect(lambda s: self._on_skill(Side.B, s))
+        self.panel_a.player_name_committed.connect(
+            lambda text: self._on_player_title_changed(Side.A, text))
+        self.panel_b.player_name_committed.connect(
+            lambda text: self._on_player_title_changed(Side.B, text))
         self.panel_a.set_pet(self.battle.state.pet_a)
         self.panel_b.set_pet(self.battle.state.pet_b)
 
@@ -175,6 +209,90 @@ class MainWindow(QMainWindow):
             # 用默认参数锁定 side，避免闭包晚绑定
             animator.impact.connect(lambda _s=side: self._on_impact(_s))
             animator.finished.connect(lambda _s=side: self._on_action_finished(_s))
+        # 告诉动画控制器当前宠物，便于按 stem 找对应 GIF（缺失则程序化兜底）
+        self._sync_animator_stems()
+
+    # ---------- 名称编辑 / 宠物图 ----------
+
+    def _on_pet_name_changed(self, side: Side, text: str) -> None:
+        """宠物名被用户编辑：同步到战斗对象、面板与本地设置。"""
+        text = text.strip()
+        if not text:
+            QMessageBox.warning(self, "名称无效", "宠物名不能为空，已恢复原值。")
+            return
+        pet = (self.battle.state.pet_a if side == Side.A
+               else self.battle.state.pet_b)
+        pet.name = text
+        ok, _ = self.store.set_pet_name(side.value, text)
+        if not ok:
+            QMessageBox.warning(self, "保存失败", "宠物名仅本次会话生效。")
+        self._refresh()
+
+    def _on_player_title_changed(self, side: Side, text: str) -> None:
+        """玩家名被用户编辑：同步到战斗日志、回合提示、答题窗、面板标题。"""
+        # EditableLabel 传回的是完整标题（如“玩家A 的宠物”或“玩家 A”）,
+        # 这里统一按“玩家名”处理：去掉可能存在的“ 的宠物”后缀。
+        name = text.strip()
+        if name.endswith(" 的宠物"):
+            name = name[:-len(" 的宠物")].strip()
+        if not name:
+            QMessageBox.warning(self, "名称无效", "玩家名不能为空，已恢复原值。")
+            return
+        ok, _ = self.store.set_player(side.value, name)
+        if not ok:
+            QMessageBox.warning(self, "保存失败", "玩家名仅本次会话生效。")
+            return
+        self.battle.set_player_name(side.value, name)
+        self._sync_player_titles()
+        self._refresh()
+
+    def _sync_player_titles(self) -> None:
+        """把当前玩家名刷新到两个面板标题和两个卡片标题。"""
+        name_a = self.battle._player("A")
+        name_b = self.battle._player("B")
+        self.panel_a.set_title(f"玩家 {name_a}")
+        self.panel_b.set_title(f"玩家 {name_b}")
+        self.pet_a_widget.set_title(f"{name_a} 的宠物")
+        self.pet_b_widget.set_title(f"{name_b} 的宠物")
+
+    def _refresh_pet_images(self) -> None:
+        """按当前 pet_ids 加载双方宠物图（找不到则文字占位）。"""
+        for side, widget in ((Side.A, self.pet_a_widget),
+                             (Side.B, self.pet_b_widget)):
+            pet_id = self.pet_ids.get(side.value, "")
+            asset = find_pet(pet_id) if pet_id else None
+            widget.set_image(asset.image_path if asset else None)
+
+    def _sync_animator_stems(self) -> None:
+        """把当前宠物 ID 传给动画控制器，并刷新静态图缓存。"""
+        for side, animator in self.animators.items():
+            pet_id = self.pet_ids.get(side.value, "")
+            stem = None
+            if pet_id and not pet_id.startswith("custom:"):
+                stem = pet_id  # 如 pet_a，用于找 assets/pets/anim/{stem}_*.gif
+            animator.set_pet_stem(stem)
+
+    def _on_pet_changed(self, side_value: str, pet_id: str) -> None:
+        """设置窗里更换/上传宠物后回调：立即生效并持久化。"""
+        self.pet_ids[side_value] = pet_id
+        self.store.set_pet_id(side_value, pet_id)
+        side = Side(side_value)
+        asset = find_pet(pet_id)
+        widget = self.pet_a_widget if side == Side.A else self.pet_b_widget
+        # 换宠物时同步默认宠物名（若用户没改过名）
+        if asset and not self.store.get_pet_name(side_value):
+            if side == Side.A:
+                pet = self.battle.state.pet_a
+                panel = self.panel_a
+            else:
+                pet = self.battle.state.pet_b
+                panel = self.panel_b
+            pet.name = asset.name
+            widget.set_pet_name(asset.name)
+            panel.set_pet(pet)
+        self._refresh_pet_images()
+        self._sync_animator_stems()
+        self._refresh()
 
     # ---------- 主题 ----------
 
@@ -208,9 +326,10 @@ class MainWindow(QMainWindow):
             return
         self.battle.roll_first()
         self._refresh()
+        first = self.battle._player(self.battle.state.current_side.value)
         QMessageBox.information(
             self, "先手结果",
-            f"随机结果是：玩家 {self.battle.state.current_side.value} 先手！"
+            f"随机结果是：{first} 先手！"
         )
 
     def _on_restart(self) -> None:
@@ -226,8 +345,17 @@ class MainWindow(QMainWindow):
             Battle._fresh_copy(self.battle.state.pet_a),
             Battle._fresh_copy(self.battle.state.pet_b),
         )
+        # 重开后恢复持久化的玩家名与宠物名
+        for side in ("A", "B"):
+            self.battle.set_player_name(side, self.store.get_player(side))
+            custom_name = self.store.get_pet_name(side)
+            if custom_name:
+                pet = (self.battle.state.pet_a if side == "A"
+                       else self.battle.state.pet_b)
+                pet.name = custom_name
         self.panel_a.set_pet(self.battle.state.pet_a)
         self.panel_b.set_pet(self.battle.state.pet_b)
+        self._sync_player_titles()
         self._refresh()
 
     @staticmethod
@@ -253,7 +381,15 @@ class MainWindow(QMainWindow):
         quiz_correct: bool | None = None
         question: Question | None = None
         if skill.triggers_quiz:
-            question = self.bank.random_question()
+            # 普通攻击抽难度 1-5 的题，强力攻击抽难度 6-10 的题。
+            # 区间无题时 random_question_by_difficulty 会友好提示并降级到全部题。
+            if skill.skill_type == SkillType.POWER_ATTACK:
+                low, high = 6, 10
+            else:
+                low, high = 1, 5
+            question, fallback_hint = self.bank.random_question_by_difficulty(low, high)
+            if fallback_hint:
+                QMessageBox.information(self, "难度提示", fallback_hint)
             if question is None:
                 QMessageBox.warning(
                     self, "题库为空",
@@ -314,9 +450,10 @@ class MainWindow(QMainWindow):
 
         state = self.battle.state
         if state.game_over:
+            winner = self.battle._player(state.winner)
             QMessageBox.information(
                 self, "游戏结束",
-                f"🏆 玩家 {state.winner} 获胜！\n\n点击“重新开始”再来一局。"
+                f"🏆 {winner} 获胜！\n\n点击“重新开始”再来一局。"
             )
 
     # ---------- 设置入口 ----------
@@ -327,6 +464,8 @@ class MainWindow(QMainWindow):
         self.settings_dialog = SettingsDialog(
             self.bank, self.theme, self,
             theme_changed=self._on_theme_changed_from_settings,
+            pet_ids=dict(self.pet_ids),
+            pet_changed=self._on_pet_changed,
         )
         self.settings_dialog.exec()
         self.settings_dialog = None
@@ -345,13 +484,15 @@ class MainWindow(QMainWindow):
         self.pet_b_widget.update_pet(state.pet_b)
 
         if state.game_over:
-            self.turn_label.setText(f"玩家 {state.winner} 获胜！")
+            winner = self.battle._player(state.winner)
+            self.turn_label.setText(f"{winner} 获胜！")
             name = "turnWin"
         elif not state.started:
             self.turn_label.setText("请先随机先手")
             name = "turnIdle"
         else:
-            self.turn_label.setText(f"轮到玩家 {state.current_side.value}")
+            current = self.battle._player(state.current_side.value)
+            self.turn_label.setText(f"轮到 {current}")
             name = "turnLabel"
 
         if self.turn_label.objectName() != name:

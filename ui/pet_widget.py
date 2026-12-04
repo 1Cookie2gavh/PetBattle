@@ -1,7 +1,13 @@
-"""宠物展示卡片：显示宠物图片、名字、HP 血条和当前状态。"""
+"""宠物展示卡片：显示宠物图片、名字、HP 血条和当前状态。
+
+图片按第一层兼容规则等比缩放居中贴到 240×240 透明画布（不拉伸、不裁剪）；
+宠物名与阵营标题都是可点击原地编辑的 EditableLabel。
+"""
 from __future__ import annotations
 
-from PyQt6.QtCore import Qt
+from pathlib import Path
+
+from PyQt6.QtCore import Qt, pyqtSignal
 from PyQt6.QtGui import QPixmap
 from PyQt6.QtWidgets import (
     QFrame,
@@ -11,55 +17,54 @@ from PyQt6.QtWidgets import (
     QVBoxLayout,
 )
 
-from game.config import resource_path
 from game.models import Pet
+from game.pet_assets import fit_to_canvas
+from ui.editable_label import EditableLabel
 
 
 class PetWidget(QFrame):
-    """一个只读的宠物信息卡片，顶部左右各放一个。
+    """一个宠物信息卡片：图片 + 可编辑标题/宠物名 + 血条 + 状态。
 
-    卡片顶部显示宠物图片（assets/pet_a.png / assets/pet_b.png），
-    图片加载失败时退化为文字占位（例如“🐱 A”），不会导致程序崩溃。
+    信号：
+        title_committed(str)：玩家名（如“玩家A”）被改成新文本。
+        name_committed(str)：宠物名被改成新文本。
     """
 
-    # 图片文件与文字占位的一一对应
-    IMAGE_FILES = {
-        "A": "assets/pet_a.png",
-        "B": "assets/pet_b.png",
-    }
-    FALLBACK_TEXT = {
-        "A": "🐱 A",
-        "B": "🐢 B",
-    }
+    title_committed = pyqtSignal(str)
+    name_committed = pyqtSignal(str)
+
+    FALLBACK_TEXT = {"A": "🐱 A", "B": "🐢 B"}
 
     def __init__(self, title: str, side: str = "A", parent=None):
         super().__init__(parent)
         self.setFrameShape(QFrame.Shape.StyledPanel)
         self.setObjectName("petCard")
-        self.side = side
+        self.side = str(side).upper()
+        self._image_path: Path | None = None
 
         layout = QVBoxLayout(self)
         layout.setContentsMargins(14, 12, 14, 12)
         layout.setSpacing(8)
 
-        # 阵营标题：如“玩家 A 的宠物”
-        self.title_label = QLabel(title)
+        # 阵营标题（可编辑）：如“玩家 A 的宠物”
+        self.title_label = EditableLabel(title, self)
         self.title_label.setObjectName("petTitle")
         self.title_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.title_label.text_committed.connect(self.title_committed.emit)
 
-        # 宠物图片：优先显示 PNG，失败则退化为文字占位
+        # 宠物图片（第一层兼容：240×240 透明画布）
         self.image_label = QLabel()
         self.image_label.setObjectName("petImage")
         self.image_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        self.image_label.setMinimumHeight(150)
-        self._load_image(side)
+        self.image_label.setMinimumHeight(180)
         layout.addWidget(self.image_label)
 
-        self.name_label = QLabel("宠物名")
+        # 宠物名（可编辑）
+        self.name_label = EditableLabel("宠物名", self)
         self.name_label.setObjectName("petName")
         self.name_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.name_label.text_committed.connect(self.name_committed.emit)
 
-        # HP 血条 + 文本
         self.hp_bar = QProgressBar()
         self.hp_bar.setRange(0, 100)
         self.hp_bar.setValue(100)
@@ -83,32 +88,40 @@ class PetWidget(QFrame):
 
         self.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
 
-    def _load_image(self, side: str) -> None:
-        """加载宠物图片；任何异常都退化成文字占位，不崩溃。"""
-        fallback = self.FALLBACK_TEXT.get(side, "🐾 ?")
-        try:
-            path = resource_path(self.IMAGE_FILES.get(side, ""))
-            pixmap = QPixmap(str(path))
-            if not pixmap.isNull():
-                self.image_label.setPixmap(
-                    pixmap.scaledToHeight(150, Qt.TransformationMode.SmoothTransformation)
-                )
-                return
-        except (OSError, ValueError, TypeError):
-            pass
-        # 加载失败：文字占位
-        self.image_label.setText(fallback)
+    # ---------- 图片 ----------
+
+    def set_image(self, image_path: str | Path | None) -> None:
+        """设置宠物图片路径，立即按第一层适配规则刷新显示。"""
+        self._image_path = Path(image_path) if image_path else None
+        self._load_image()
+
+    def _load_image(self) -> None:
+        """按 240×240 透明画布等比居中加载；失败退化为文字占位。"""
+        pixmap = fit_to_canvas(self._image_path) if self._image_path else None
+        if pixmap is not None and not pixmap.isNull():
+            self.image_label.setPixmap(pixmap)
+            return
+        self.image_label.setPixmap(QPixmap())
+        self.image_label.setText(self.FALLBACK_TEXT.get(self.side, "🐾 ?"))
+
+    # ---------- 名称 ----------
+
+    def set_title(self, text: str) -> None:
+        self.title_label.setText(text)
+
+    def set_pet_name(self, text: str) -> None:
+        self.name_label.setText(text)
 
     def update_pet(self, pet: Pet) -> None:
-        """根据宠物数据刷新显示。"""
-        self.name_label.setText(pet.name)
+        """根据宠物数据刷新显示（不覆盖用户正在编辑的名称）。"""
+        if self.name_label._editor is None:
+            self.name_label.setText(pet.name)
         percent = int(round(pet.hp / pet.max_hp * 100)) if pet.max_hp else 0
         self.hp_bar.setRange(0, pet.max_hp)
         self.hp_bar.setValue(pet.hp)
         self.hp_label.setText(f"HP: {pet.hp} / {pet.max_hp}")
         self.status_label.setText(f"状态：{pet.status_text()}")
 
-        # 血少时血条变色，给孩子更直观的提示
         if percent > 50:
             color = "#4caf50"
         elif percent > 20:
