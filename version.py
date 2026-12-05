@@ -4,4 +4,4 @@
 都必须 `from version import __version__` 读取，禁止在界面里硬编码版本号。
 """
 
-__version__ = "1.2.0"
+__version__ = "1.2.1"

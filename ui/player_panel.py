@@ -1,4 +1,9 @@
-"""玩家操作面板：显示宠物名、HP 和 8 个技能按钮（4 行 2 列）。"""
+"""玩家操作面板：8 个技能按钮（4 行 2 列）+ 回合状态提示。
+
+v1.2.1：移除面板内重复的玩家名/宠物名/血量显示（宠物卡片已展示），
+技能说明按钮上移到主窗口右上角（全局只保留一个）。
+颜色全部由主题 QSS 通过 objectName 控制，不在代码里写死。
+"""
 from __future__ import annotations
 
 from PyQt6.QtCore import Qt, pyqtSignal
@@ -6,13 +11,11 @@ from PyQt6.QtWidgets import (
     QFrame,
     QGridLayout,
     QLabel,
-    QMessageBox,
     QPushButton,
     QVBoxLayout,
 )
 
 from game.models import Pet, Skill
-from ui.editable_label import EditableLabel
 from ui.theme import restyle
 
 
@@ -20,33 +23,28 @@ class PlayerPanel(QFrame):
     """底部左侧（玩家 A）或右侧（玩家 B）的操作区。
 
     通过 skill_clicked 信号把“用户按了哪个技能”告诉主窗口。
-    玩家名标题可点击编辑（player_name_committed 信号）。
-    v1.2.0：技能按钮改为 4 行 2 列共 8 个，并新增“技能说明”弹窗。
-    颜色全部由主题 QSS 通过 objectName 控制，不在代码里写死。
+    只保留技能按钮区与一行回合状态提示，避免与顶部宠物卡片信息重复。
     """
 
     skill_clicked = pyqtSignal(object)  # 参数是 Skill 对象
-    player_name_committed = pyqtSignal(str)  # 编辑后的玩家名
 
-    def __init__(self, player_name: str, parent=None):
+    def __init__(self, player_name: str = "", parent=None):
         super().__init__(parent)
         self.setFrameShape(QFrame.Shape.StyledPanel)
 
         layout = QVBoxLayout(self)
         layout.setContentsMargins(16, 12, 16, 12)
-        layout.setSpacing(10)
+        layout.setSpacing(8)
 
-        self.title_label = EditableLabel(f"玩家 {player_name}", self)
-        self.title_label.setObjectName("playerIdle")  # idle / active / over
-        self.title_label.text_committed.connect(self.player_name_committed.emit)
-        layout.addWidget(self.title_label)
-
-        self.hp_label = QLabel("HP: 100 / 100")
-        self.hp_label.setObjectName("hpLabel")
-        layout.addWidget(self.hp_label)
+        # 回合状态提示（“▶ 当前回合”/“等待中”），替代原来的玩家名/血量行
+        self.status_label = QLabel("等待中")
+        self.status_label.setObjectName("playerIdle")
+        self.status_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        layout.addWidget(self.status_label)
 
         self._skill_buttons: list[tuple[QPushButton, Skill | None]] = []
         self._build_skills_layout(layout)
+        self._current_pet: Pet | None = None
 
     def _build_skills_layout(self, layout: QVBoxLayout) -> None:
         """创建 8 个大按钮，按 4 行 2 列排布。技能内容由 set_pet() 填入。"""
@@ -62,13 +60,6 @@ class PlayerPanel(QFrame):
             self._skill_buttons.append((button, None))
         layout.addLayout(grid)
 
-        # 技能说明按钮：弹出所有技能的详细说明
-        help_btn = QPushButton("📖 技能说明")
-        help_btn.setObjectName("settingsButton")
-        help_btn.setMinimumHeight(36)
-        help_btn.clicked.connect(self._show_skill_help)
-        layout.addWidget(help_btn)
-
     def _on_button(self, button: QPushButton) -> None:
         """按钮被点击时，找到它对应的技能并发信号。"""
         for btn, skill in self._skill_buttons:
@@ -76,32 +67,17 @@ class PlayerPanel(QFrame):
                 self.skill_clicked.emit(skill)
                 return
 
-    def _show_skill_help(self) -> None:
-        """弹窗显示全部技能说明（从当前宠物技能列表读取）。"""
-        lines = ["【技能说明】\n"]
-        seen = set()
-        for _btn, skill in self._skill_buttons:
-            if skill is None or skill.name in seen:
-                continue
-            seen.add(skill.name)
-            need = "需答题" if skill.triggers_quiz else "不需答题"
-            lines.append(f"• {skill.name}（{need}）：{skill.description}")
-        if len(lines) == 1:
-            lines.append("（当前没有技能）")
-        QMessageBox.information(self, "技能说明", "\n".join(lines))
-
-    def set_title(self, text: str) -> None:
-        """外部同步玩家名（编辑期间不覆盖用户正在输入的内容）。"""
-        if self.title_label._editor is None:
-            self.title_label.setText(text)
+    def skill_list(self) -> list[Skill]:
+        """返回当前宠物的技能列表（供主窗口的“技能说明”弹窗使用）。"""
+        return [skill for _btn, skill in self._skill_buttons if skill is not None]
 
     def set_pet(self, pet: Pet) -> None:
         """把某只宠物的技能填到按钮上。"""
-        self.hp_label.setText(f"{pet.name}  HP: {pet.hp} / {pet.max_hp}")
         for index, (button, _old_skill) in enumerate(self._skill_buttons):
             if index < len(pet.skills):
                 skill = pet.skills[index]
-                button.setText(f"{skill.name}  ·  {skill.description}")
+                # v1.2.1：分隔符统一为全角冒号，格式“普通攻击：威力20，需答题（难度1-5）”
+                button.setText(f"{skill.name}：{skill.description}")
                 button.setVisible(True)
                 self._skill_buttons[index] = (button, skill)
             else:
@@ -114,12 +90,13 @@ class PlayerPanel(QFrame):
             button.setEnabled(active and not game_over)
 
         if game_over:
-            name = "playerOver"
+            name, text = "playerOver", "本局结束"
         elif active:
-            name = "playerActive"
+            name, text = "playerActive", "▶ 当前回合"
         else:
-            name = "playerIdle"
+            name, text = "playerIdle", "等待中"
 
-        if self.title_label.objectName() != name:
-            self.title_label.setObjectName(name)
-            restyle(self.title_label)
+        if self.status_label.objectName() != name:
+            self.status_label.setObjectName(name)
+            restyle(self.status_label)
+        self.status_label.setText(text)

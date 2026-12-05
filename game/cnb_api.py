@@ -111,24 +111,45 @@ def _request_json(path: str, source: str = "cnb"):
 
 
 def _extract_release(data):
-    """从 releases/latest 或 releases 列表中取出第一个 release 字典。"""
-    if isinstance(data, list):
-        return data[0] if data else None
+    """从 release 数据里挑出版本号最大的那一个作为“最新版本”。
+
+    v1.2.1 修复：旧代码在 /-/releases 返回列表时直接取 data[0]，
+    但列表顺序不保证是“最新版本”（实测 CNB 首条是 v1.1.0 而非 v1.2.0），
+    导致界面显示“最新 v1.1.0”。现在按 tag_name 语义化版本取最大者，
+    CNB 主源与 Gitee 备用源都走这里，共用同一套比较逻辑。
+    """
     if isinstance(data, dict):
         return data
+    if isinstance(data, list):
+        candidates = [r for r in data if isinstance(r, dict)]
+        if not candidates:
+            return None
+        # 用与 is_newer 相同的 parse_version 语义化比较，取版本号最大者
+        return max(candidates, key=lambda r: parse_version(
+            r.get("tag_name") or r.get("name") or ""))
     return None
 
 
 def _fetch_release_from(source: str):
-    """从单一数据源获取最新 release；内部含 latest→list 降级。"""
+    """从单一数据源获取版本号最大的 release。
+
+    v1.2.1 修复：优先拉取完整 release 列表，用 _extract_release 按语义化版本
+    取最大值；列表接口失败时才降级到 /releases/latest 单条接口。
+    CNB 主源与 Gitee 备用源共用此逻辑。
+    """
     if source == "gitee":
         repo = GITEE_REPO
     else:
         repo = CNB_REPO
+    data = None
     try:
-        data = _request_json("/{}/-/releases/latest".format(repo), source=source)
-    except RuntimeError:
         data = _request_json("/{}/-/releases".format(repo), source=source)
+    except RuntimeError:
+        # 列表接口不可用，降级到 latest 单条接口
+        try:
+            data = _request_json("/{}/-/releases/latest".format(repo), source=source)
+        except RuntimeError:
+            pass
     release = _extract_release(data)
     if not release:
         raise RuntimeError("未找到任何发布版本")

@@ -1,4204 +1,4204 @@
 {
   "questions": [
     {
-      "stem": "one 的中文意思是？",
-      "options": [
-        "一",
-        "二",
-        "三",
-        "四"
-      ],
-      "correct_index": 0,
-      "explanation": "'one' 是基数词，意思是'一'。例如 'one books' 表示'一本书'，用来说明数量。所以问它的中文意思时应选'一'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'一'对应的英文单词是？",
-      "options": [
-        "two",
-        "three",
-        "one",
-        "four"
-      ],
-      "correct_index": 2,
-      "explanation": "'一' 在英语中是基数词'one'。例如 'one books' 表示'一本书'，用来说明数量。因此对应的英文单词应选'one'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "two 的中文意思是？",
-      "options": [
-        "三",
-        "二",
-        "四",
-        "五"
-      ],
-      "correct_index": 1,
-      "explanation": "'two' 是基数词，意思是'二'。例如 'two books' 表示'二本书'，用来说明数量。所以问它的中文意思时应选'二'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'二'对应的英文单词是？",
-      "options": [
-        "three",
-        "four",
-        "five",
-        "two"
-      ],
-      "correct_index": 3,
-      "explanation": "'二' 在英语中是基数词'two'。例如 'two books' 表示'二本书'，用来说明数量。因此对应的英文单词应选'two'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "three 的中文意思是？",
-      "options": [
-        "四",
-        "五",
-        "三",
-        "六"
-      ],
-      "correct_index": 2,
-      "explanation": "'three' 是基数词，意思是'三'。例如 'three books' 表示'三本书'，用来说明数量。所以问它的中文意思时应选'三'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'三'对应的英文单词是？",
-      "options": [
-        "three",
-        "four",
-        "five",
-        "six"
-      ],
-      "correct_index": 0,
-      "explanation": "'三' 在英语中是基数词'three'。例如 'three books' 表示'三本书'，用来说明数量。因此对应的英文单词应选'three'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "four 的中文意思是？",
-      "options": [
-        "五",
-        "六",
-        "七",
-        "四"
-      ],
-      "correct_index": 3,
-      "explanation": "'four' 是基数词，意思是'四'。例如 'four books' 表示'四本书'，用来说明数量。所以问它的中文意思时应选'四'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'四'对应的英文单词是？",
-      "options": [
-        "five",
-        "four",
-        "six",
-        "seven"
-      ],
-      "correct_index": 1,
-      "explanation": "'四' 在英语中是基数词'four'。例如 'four books' 表示'四本书'，用来说明数量。因此对应的英文单词应选'four'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "five 的中文意思是？",
-      "options": [
-        "五",
-        "六",
-        "七",
-        "八"
-      ],
-      "correct_index": 0,
-      "explanation": "'five' 是基数词，意思是'五'。例如 'five books' 表示'五本书'，用来说明数量。所以问它的中文意思时应选'五'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'五'对应的英文单词是？",
-      "options": [
-        "six",
-        "seven",
-        "five",
-        "eight"
-      ],
-      "correct_index": 2,
-      "explanation": "'五' 在英语中是基数词'five'。例如 'five books' 表示'五本书'，用来说明数量。因此对应的英文单词应选'five'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "six 的中文意思是？",
-      "options": [
-        "七",
-        "六",
-        "八",
-        "九"
-      ],
-      "correct_index": 1,
-      "explanation": "'six' 是基数词，意思是'六'。例如 'six books' 表示'六本书'，用来说明数量。所以问它的中文意思时应选'六'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'六'对应的英文单词是？",
-      "options": [
-        "seven",
-        "eight",
-        "nine",
-        "six"
-      ],
-      "correct_index": 3,
-      "explanation": "'六' 在英语中是基数词'six'。例如 'six books' 表示'六本书'，用来说明数量。因此对应的英文单词应选'six'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "seven 的中文意思是？",
-      "options": [
-        "八",
-        "九",
-        "七",
-        "十"
-      ],
-      "correct_index": 2,
-      "explanation": "'seven' 是基数词，意思是'七'。例如 'seven books' 表示'七本书'，用来说明数量。所以问它的中文意思时应选'七'。",
-      "difficulty": 2,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'七'对应的英文单词是？",
-      "options": [
-        "seven",
-        "eight",
-        "nine",
-        "ten"
-      ],
-      "correct_index": 0,
-      "explanation": "'七' 在英语中是基数词'seven'。例如 'seven books' 表示'七本书'，用来说明数量。因此对应的英文单词应选'seven'。",
-      "difficulty": 2,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "eight 的中文意思是？",
-      "options": [
-        "九",
-        "十",
-        "一",
-        "八"
-      ],
-      "correct_index": 3,
-      "explanation": "'eight' 是基数词，意思是'八'。例如 'eight books' 表示'八本书'，用来说明数量。所以问它的中文意思时应选'八'。",
-      "difficulty": 2,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'八'对应的英文单词是？",
-      "options": [
-        "nine",
-        "eight",
-        "ten",
-        "one"
-      ],
-      "correct_index": 1,
-      "explanation": "'八' 在英语中是基数词'eight'。例如 'eight books' 表示'八本书'，用来说明数量。因此对应的英文单词应选'eight'。",
-      "difficulty": 2,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "nine 的中文意思是？",
-      "options": [
-        "九",
-        "十",
-        "一",
-        "二"
-      ],
-      "correct_index": 0,
-      "explanation": "'nine' 是基数词，意思是'九'。例如 'nine books' 表示'九本书'，用来说明数量。所以问它的中文意思时应选'九'。",
-      "difficulty": 2,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'九'对应的英文单词是？",
-      "options": [
-        "ten",
-        "one",
-        "nine",
-        "two"
-      ],
-      "correct_index": 2,
-      "explanation": "'九' 在英语中是基数词'nine'。例如 'nine books' 表示'九本书'，用来说明数量。因此对应的英文单词应选'nine'。",
-      "difficulty": 2,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "ten 的中文意思是？",
-      "options": [
-        "一",
-        "十",
-        "二",
-        "三"
-      ],
-      "correct_index": 1,
-      "explanation": "'ten' 是基数词，意思是'十'。例如 'ten books' 表示'十本书'，用来说明数量。所以问它的中文意思时应选'十'。",
-      "difficulty": 2,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'十'对应的英文单词是？",
-      "options": [
-        "one",
-        "two",
-        "three",
-        "ten"
-      ],
-      "correct_index": 3,
-      "explanation": "'十' 在英语中是基数词'ten'。例如 'ten books' 表示'十本书'，用来说明数量。因此对应的英文单词应选'ten'。",
-      "difficulty": 2,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
       "stem": "red 的中文意思是？",
       "options": [
-        "蓝色",
-        "黄色",
         "红色",
-        "绿色"
-      ],
-      "correct_index": 2,
-      "explanation": "'red' 是颜色词，意思是'红色'。例如 'a red bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'红色'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'红色'对应的英文单词是？",
-      "options": [
-        "red",
-        "blue",
-        "yellow",
-        "green"
+        "蓝色",
+        "黑色",
+        "灰色"
       ],
       "correct_index": 0,
-      "explanation": "'红色' 在英语中是颜色词'red'。例如 'a red bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'red'。",
+      "explanation": "red 意为“红色”，常见颜色，如 a red apple。",
       "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "黄色对应的英文单词是？",
+      "options": [
+        "grey",
+        "yellow",
+        "black",
+        "white"
+      ],
+      "correct_index": 1,
+      "explanation": "yellow 意为“黄色”，常见颜色，如 a yellow banana。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
       "stem": "blue 的中文意思是？",
       "options": [
         "黄色",
-        "绿色",
-        "黑色",
-        "蓝色"
+        "蓝色",
+        "红色",
+        "橙色"
       ],
-      "correct_index": 3,
-      "explanation": "'blue' 是颜色词，意思是'蓝色'。例如 'a blue bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'蓝色'。",
+      "correct_index": 1,
+      "explanation": "blue 意为“蓝色”，常见颜色，如 the blue sky。",
       "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "'蓝色'对应的英文单词是？",
+      "stem": "绿色对应的英文单词是？",
       "options": [
-        "yellow",
         "blue",
         "green",
+        "purple",
         "black"
       ],
       "correct_index": 1,
-      "explanation": "'蓝色' 在英语中是颜色词'blue'。例如 'a blue bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'blue'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "yellow 的中文意思是？",
-      "options": [
-        "黄色",
-        "绿色",
-        "黑色",
-        "白色"
-      ],
-      "correct_index": 0,
-      "explanation": "'yellow' 是颜色词，意思是'黄色'。例如 'a yellow bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'黄色'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'黄色'对应的英文单词是？",
-      "options": [
-        "green",
-        "black",
-        "yellow",
-        "white"
-      ],
-      "correct_index": 2,
-      "explanation": "'黄色' 在英语中是颜色词'yellow'。例如 'a yellow bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'yellow'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "green 的中文意思是？",
-      "options": [
-        "黑色",
-        "绿色",
-        "白色",
-        "红色"
-      ],
-      "correct_index": 1,
-      "explanation": "'green' 是颜色词，意思是'绿色'。例如 'a green bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'绿色'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'绿色'对应的英文单词是？",
-      "options": [
-        "black",
-        "white",
-        "red",
-        "green"
-      ],
-      "correct_index": 3,
-      "explanation": "'绿色' 在英语中是颜色词'green'。例如 'a green bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'green'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
+      "explanation": "green 意为“绿色”，常见颜色，如 green leaves。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
       "stem": "black 的中文意思是？",
       "options": [
-        "白色",
-        "红色",
         "黑色",
+        "紫色",
+        "棕色",
+        "粉色"
+      ],
+      "correct_index": 0,
+      "explanation": "black 意为“黑色”，常见颜色，如 a black cat。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "白色对应的英文单词是？",
+      "options": [
+        "yellow",
+        "orange",
+        "green",
+        "white"
+      ],
+      "correct_index": 3,
+      "explanation": "white 意为“白色”，常见颜色，如 a white rabbit。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "orange 的中文意思是？",
+      "options": [
+        "白色",
+        "黄色",
+        "橙色",
         "蓝色"
       ],
       "correct_index": 2,
-      "explanation": "'black' 是颜色词，意思是'黑色'。例如 'a black bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'黑色'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
+      "explanation": "orange 意为“橙色”，颜色词，如 an orange coat。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "'黑色'对应的英文单词是？",
+      "stem": "粉色对应的英文单词是？",
       "options": [
-        "black",
-        "white",
-        "red",
-        "blue"
-      ],
-      "correct_index": 0,
-      "explanation": "'黑色' 在英语中是颜色词'black'。例如 'a black bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'black'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "white 的中文意思是？",
-      "options": [
-        "红色",
-        "蓝色",
-        "黄色",
-        "白色"
-      ],
-      "correct_index": 3,
-      "explanation": "'white' 是颜色词，意思是'白色'。例如 'a white bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'白色'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'白色'对应的英文单词是？",
-      "options": [
-        "red",
-        "white",
         "blue",
+        "brown",
+        "pink",
+        "grey"
+      ],
+      "correct_index": 2,
+      "explanation": "pink 意为“粉色”，常见颜色，如 a pink dress。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "purple 的中文意思是？",
+      "options": [
+        "金色",
+        "蓝色",
+        "紫色",
+        "黑色"
+      ],
+      "correct_index": 2,
+      "explanation": "purple 意为“紫色”，常见颜色，如 purple grapes。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "棕色对应的英文单词是？",
+      "options": [
+        "purple",
+        "brown",
+        "grey",
         "yellow"
       ],
       "correct_index": 1,
-      "explanation": "'白色' 在英语中是颜色词'white'。例如 'a white bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'white'。",
-      "difficulty": 1,
-      "chapter": "二年级",
-      "subject": "英语"
+      "explanation": "brown 意为“棕色”，常见颜色，如 a brown bear。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
-      "stem": "big 的中文意思是？",
+      "stem": "grey 的中文意思是？",
       "options": [
-        "大的",
-        "小的",
-        "长的",
-        "高兴的"
+        "灰色",
+        "红色",
+        "绿色",
+        "金色"
       ],
       "correct_index": 0,
-      "explanation": "'big' 是形容词，意思是'大的'。例如 'a big bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'大的'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'大的'对应的英文单词是？",
-      "options": [
-        "small",
-        "long",
-        "big",
-        "happy"
-      ],
-      "correct_index": 2,
-      "explanation": "'大的' 在英语中是形容词'big'。例如 'a big bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'big'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "small 的中文意思是？",
-      "options": [
-        "长的",
-        "小的",
-        "高兴的",
-        "美丽的"
-      ],
-      "correct_index": 1,
-      "explanation": "'small' 是形容词，意思是'小的'。例如 'a small bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'小的'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'小的'对应的英文单词是？",
-      "options": [
-        "long",
-        "happy",
-        "beautiful",
-        "small"
-      ],
-      "correct_index": 3,
-      "explanation": "'小的' 在英语中是形容词'small'。例如 'a small bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'small'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "long 的中文意思是？",
-      "options": [
-        "高兴的",
-        "美丽的",
-        "长的",
-        "聪明的"
-      ],
-      "correct_index": 2,
-      "explanation": "'long' 是形容词，意思是'长的'。例如 'a long bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'长的'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'长的'对应的英文单词是？",
-      "options": [
-        "long",
-        "happy",
-        "beautiful",
-        "clever"
-      ],
-      "correct_index": 0,
-      "explanation": "'长的' 在英语中是形容词'long'。例如 'a long bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'long'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "happy 的中文意思是？",
-      "options": [
-        "美丽的",
-        "聪明的",
-        "大的",
-        "高兴的"
-      ],
-      "correct_index": 3,
-      "explanation": "'happy' 是形容词，意思是'高兴的'。例如 'a happy bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'高兴的'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'高兴的'对应的英文单词是？",
-      "options": [
-        "beautiful",
-        "happy",
-        "clever",
-        "big"
-      ],
-      "correct_index": 1,
-      "explanation": "'高兴的' 在英语中是形容词'happy'。例如 'a happy bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'happy'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "beautiful 的中文意思是？",
-      "options": [
-        "美丽的",
-        "聪明的",
-        "大的",
-        "小的"
-      ],
-      "correct_index": 0,
-      "explanation": "'beautiful' 是形容词，意思是'美丽的'。例如 'a beautiful bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'美丽的'。",
+      "explanation": "grey 意为“灰色”，常见颜色，如 a grey cloud。",
       "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
-      "stem": "'美丽的'对应的英文单词是？",
+      "stem": "金色对应的英文单词是？",
       "options": [
-        "clever",
-        "big",
-        "beautiful",
-        "small"
-      ],
-      "correct_index": 2,
-      "explanation": "'美丽的' 在英语中是形容词'beautiful'。例如 'a beautiful bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'beautiful'。",
-      "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "clever 的中文意思是？",
-      "options": [
-        "大的",
-        "聪明的",
-        "小的",
-        "长的"
-      ],
-      "correct_index": 1,
-      "explanation": "'clever' 是形容词，意思是'聪明的'。例如 'a clever bag' 中它修饰 bag，说明其特征。所以问它的中文意思时应选'聪明的'。",
-      "difficulty": 6,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'聪明的'对应的英文单词是？",
-      "options": [
-        "big",
-        "small",
-        "long",
-        "clever"
-      ],
-      "correct_index": 3,
-      "explanation": "'聪明的' 在英语中是形容词'clever'。例如 'a clever bag' 中它修饰 bag，说明其特征。因此对应的英文单词应选'clever'。",
-      "difficulty": 6,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "dog 的中文意思是？",
-      "options": [
-        "猫",
-        "鸟",
-        "狗",
-        "鱼"
-      ],
-      "correct_index": 2,
-      "explanation": "'dog' 是名词，意思是'狗'。例如 'a dog' 指'狗'这一事物，常作主语或宾语。所以问它的中文意思时应选'狗'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'狗'对应的英文单词是？",
-      "options": [
-        "dog",
-        "cat",
-        "bird",
-        "fish"
+        "gold",
+        "green",
+        "orange",
+        "yellow"
       ],
       "correct_index": 0,
-      "explanation": "'狗' 在英语中是名词'dog'。例如 'a dog' 指'狗'这一事物，常作主语或宾语。因此对应的英文单词应选'dog'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "explanation": "gold 意为“金色”，颜色词，也可指黄金，如 a gold medal。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级上册"
     },
     {
       "stem": "cat 的中文意思是？",
       "options": [
-        "鸟",
-        "鱼",
-        "兔子",
-        "猫"
-      ],
-      "correct_index": 3,
-      "explanation": "'cat' 是名词，意思是'猫'。例如 'a cat' 指'猫'这一事物，常作主语或宾语。所以问它的中文意思时应选'猫'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'猫'对应的英文单词是？",
-      "options": [
-        "bird",
-        "cat",
-        "fish",
-        "rabbit"
-      ],
-      "correct_index": 1,
-      "explanation": "'猫' 在英语中是名词'cat'。例如 'a cat' 指'猫'这一事物，常作主语或宾语。因此对应的英文单词应选'cat'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "bird 的中文意思是？",
-      "options": [
-        "鸟",
-        "鱼",
-        "兔子",
-        "熊猫"
-      ],
-      "correct_index": 0,
-      "explanation": "'bird' 是名词，意思是'鸟'。例如 'a bird' 指'鸟'这一事物，常作主语或宾语。所以问它的中文意思时应选'鸟'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'鸟'对应的英文单词是？",
-      "options": [
-        "fish",
-        "rabbit",
-        "bird",
-        "panda"
+        "狐狸",
+        "猪",
+        "猫",
+        "鱼"
       ],
       "correct_index": 2,
-      "explanation": "'鸟' 在英语中是名词'bird'。例如 'a bird' 指'鸟'这一事物，常作主语或宾语。因此对应的英文单词应选'bird'。",
+      "explanation": "cat 意为“猫”，常见宠物，如 a lovely cat。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "fish 的中文意思是？",
+      "stem": "狗对应的英文单词是？",
       "options": [
-        "兔子",
-        "鱼",
-        "熊猫",
-        "猴子"
-      ],
-      "correct_index": 1,
-      "explanation": "'fish' 是名词，意思是'鱼'。例如 'a fish' 指'鱼'这一事物，常作主语或宾语。所以问它的中文意思时应选'鱼'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'鱼'对应的英文单词是？",
-      "options": [
-        "rabbit",
-        "panda",
         "monkey",
-        "fish"
+        "cow",
+        "panda",
+        "dog"
       ],
       "correct_index": 3,
-      "explanation": "'鱼' 在英语中是名词'fish'。例如 'a fish' 指'鱼'这一事物，常作主语或宾语。因此对应的英文单词应选'fish'。",
+      "explanation": "dog 意为“狗”，常见宠物，如 a big dog。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
       "stem": "rabbit 的中文意思是？",
       "options": [
-        "熊猫",
-        "猴子",
         "兔子",
-        "老虎"
-      ],
-      "correct_index": 2,
-      "explanation": "'rabbit' 是名词，意思是'兔子'。例如 'a rabbit' 指'兔子'这一事物，常作主语或宾语。所以问它的中文意思时应选'兔子'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'兔子'对应的英文单词是？",
-      "options": [
-        "rabbit",
-        "panda",
-        "monkey",
-        "tiger"
-      ],
-      "correct_index": 0,
-      "explanation": "'兔子' 在英语中是名词'rabbit'。例如 'a rabbit' 指'兔子'这一事物，常作主语或宾语。因此对应的英文单词应选'rabbit'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "panda 的中文意思是？",
-      "options": [
-        "猴子",
-        "老虎",
-        "大象",
-        "熊猫"
-      ],
-      "correct_index": 3,
-      "explanation": "'panda' 是名词，意思是'熊猫'。例如 'a panda' 指'熊猫'这一事物，常作主语或宾语。所以问它的中文意思时应选'熊猫'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'熊猫'对应的英文单词是？",
-      "options": [
-        "monkey",
-        "panda",
-        "tiger",
-        "elephant"
-      ],
-      "correct_index": 1,
-      "explanation": "'熊猫' 在英语中是名词'panda'。例如 'a panda' 指'熊猫'这一事物，常作主语或宾语。因此对应的英文单词应选'panda'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "monkey 的中文意思是？",
-      "options": [
-        "猴子",
-        "老虎",
-        "大象",
+        "狼",
+        "长颈鹿",
         "狮子"
       ],
       "correct_index": 0,
-      "explanation": "'monkey' 是名词，意思是'猴子'。例如 'a monkey' 指'猴子'这一事物，常作主语或宾语。所以问它的中文意思时应选'猴子'。",
+      "explanation": "rabbit 意为“兔子”，常见动物，如 a white rabbit。",
       "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "'猴子'对应的英文单词是？",
+      "stem": "熊猫对应的英文单词是？",
       "options": [
-        "tiger",
-        "elephant",
-        "monkey",
-        "lion"
+        "bird",
+        "dog",
+        "panda",
+        "zebra"
       ],
       "correct_index": 2,
-      "explanation": "'猴子' 在英语中是名词'monkey'。例如 'a monkey' 指'猴子'这一事物，常作主语或宾语。因此对应的英文单词应选'monkey'。",
+      "explanation": "panda 意为“熊猫”，中国国宝，如 a cute panda。",
       "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
       "stem": "tiger 的中文意思是？",
       "options": [
         "大象",
         "老虎",
-        "狮子",
-        "鸭子"
+        "熊",
+        "鸟"
       ],
       "correct_index": 1,
-      "explanation": "'tiger' 是名词，意思是'老虎'。例如 'a tiger' 指'老虎'这一事物，常作主语或宾语。所以问它的中文意思时应选'老虎'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'老虎'对应的英文单词是？",
-      "options": [
-        "elephant",
-        "lion",
-        "duck",
-        "tiger"
-      ],
-      "correct_index": 3,
-      "explanation": "'老虎' 在英语中是名词'tiger'。例如 'a tiger' 指'老虎'这一事物，常作主语或宾语。因此对应的英文单词应选'tiger'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "elephant 的中文意思是？",
-      "options": [
-        "狮子",
-        "鸭子",
-        "大象",
-        "猪"
-      ],
-      "correct_index": 2,
-      "explanation": "'elephant' 是名词，意思是'大象'。例如 'a elephant' 指'大象'这一事物，常作主语或宾语。所以问它的中文意思时应选'大象'。",
+      "explanation": "tiger 意为“老虎”，大型猫科动物，如 a strong tiger。",
       "difficulty": 3,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "'大象'对应的英文单词是？",
+      "stem": "狮子对应的英文单词是？",
       "options": [
-        "elephant",
         "lion",
-        "duck",
-        "pig"
+        "elephant",
+        "tiger",
+        "zebra"
       ],
       "correct_index": 0,
-      "explanation": "'大象' 在英语中是名词'elephant'。例如 'a elephant' 指'大象'这一事物，常作主语或宾语。因此对应的英文单词应选'elephant'。",
+      "explanation": "lion 意为“狮子”，草原动物，如 a big lion。",
       "difficulty": 3,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "lion 的中文意思是？",
+      "stem": "monkey 的中文意思是？",
       "options": [
-        "鸭子",
-        "猪",
-        "狗",
-        "狮子"
+        "小鸡",
+        "老虎",
+        "熊",
+        "猴子"
       ],
       "correct_index": 3,
-      "explanation": "'lion' 是名词，意思是'狮子'。例如 'a lion' 指'狮子'这一事物，常作主语或宾语。所以问它的中文意思时应选'狮子'。",
+      "explanation": "monkey 意为“猴子”，活泼的动物，如 a clever monkey。",
       "difficulty": 3,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "'狮子'对应的英文单词是？",
+      "stem": "大象对应的英文单词是？",
       "options": [
-        "duck",
+        "wolf",
+        "panda",
         "lion",
-        "pig",
-        "dog"
+        "elephant"
+      ],
+      "correct_index": 3,
+      "explanation": "elephant 意为“大象”，体型很大的动物，如 a big elephant。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "bear 的中文意思是？",
+      "options": [
+        "狐狸",
+        "熊",
+        "蛇",
+        "马"
       ],
       "correct_index": 1,
-      "explanation": "'狮子' 在英语中是名词'lion'。例如 'a lion' 指'狮子'这一事物，常作主语或宾语。因此对应的英文单词应选'lion'。",
+      "explanation": "bear 意为“熊”，大型动物，如 a brown bear。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "狼对应的英文单词是？",
+      "options": [
+        "wolf",
+        "bear",
+        "bird",
+        "fish"
+      ],
+      "correct_index": 0,
+      "explanation": "wolf 意为“狼”，群居动物，如 a big wolf。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "fox 的中文意思是？",
+      "options": [
+        "猴子",
+        "狐狸",
+        "熊猫",
+        "小鸡"
+      ],
+      "correct_index": 1,
+      "explanation": "fox 意为“狐狸”，机灵的动物，如 a clever fox。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "马对应的英文单词是？",
+      "options": [
+        "chicken",
+        "fish",
+        "bear",
+        "horse"
+      ],
+      "correct_index": 3,
+      "explanation": "horse 意为“马”，可骑乘的动物，如 a white horse。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "cow 的中文意思是？",
+      "options": [
+        "鹿",
+        "狮子",
+        "老虎",
+        "奶牛"
+      ],
+      "correct_index": 3,
+      "explanation": "cow 意为“奶牛”，农场动物，如 a black and white cow。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "猪对应的英文单词是？",
+      "options": [
+        "lion",
+        "monkey",
+        "tiger",
+        "pig"
+      ],
+      "correct_index": 3,
+      "explanation": "pig 意为“猪”，农场动物，如 a fat pig。",
       "difficulty": 3,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级下册"
     },
     {
       "stem": "duck 的中文意思是？",
       "options": [
+        "蛇",
         "鸭子",
-        "猪",
-        "狗",
-        "猫"
-      ],
-      "correct_index": 0,
-      "explanation": "'duck' 是名词，意思是'鸭子'。例如 'a duck' 指'鸭子'这一事物，常作主语或宾语。所以问它的中文意思时应选'鸭子'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'鸭子'对应的英文单词是？",
-      "options": [
-        "pig",
-        "dog",
-        "duck",
-        "cat"
-      ],
-      "correct_index": 2,
-      "explanation": "'鸭子' 在英语中是名词'duck'。例如 'a duck' 指'鸭子'这一事物，常作主语或宾语。因此对应的英文单词应选'duck'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "pig 的中文意思是？",
-      "options": [
-        "狗",
-        "猪",
-        "猫",
-        "鸟"
+        "猴子",
+        "鹿"
       ],
       "correct_index": 1,
-      "explanation": "'pig' 是名词，意思是'猪'。例如 'a pig' 指'猪'这一事物，常作主语或宾语。所以问它的中文意思时应选'猪'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "explanation": "duck 意为“鸭子”，常见家禽，如 a yellow duck。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "'猪'对应的英文单词是？",
+      "stem": "小鸡对应的英文单词是？",
       "options": [
-        "dog",
-        "cat",
+        "panda",
+        "chicken",
+        "snake",
+        "dog"
+      ],
+      "correct_index": 1,
+      "explanation": "chicken 意为“小鸡”，常见家禽，如 a little chicken。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "bird 的中文意思是？",
+      "options": [
+        "狮子",
+        "鸟",
+        "长颈鹿",
+        "兔子"
+      ],
+      "correct_index": 1,
+      "explanation": "bird 意为“鸟”，会飞的动物，如 a small bird。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "鱼对应的英文单词是？",
+      "options": [
+        "giraffe",
+        "deer",
         "bird",
-        "pig"
+        "fish"
       ],
       "correct_index": 3,
-      "explanation": "'猪' 在英语中是名词'pig'。例如 'a pig' 指'猪'这一事物，常作主语或宾语。因此对应的英文单词应选'pig'。",
+      "explanation": "fish 意为“鱼”，水中动物，如 a big fish。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "snake 的中文意思是？",
+      "options": [
+        "狐狸",
+        "猴子",
+        "蛇",
+        "猪"
+      ],
+      "correct_index": 2,
+      "explanation": "snake 意为“蛇”，爬行动物，如 a long snake。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "斑马对应的英文单词是？",
+      "options": [
+        "giraffe",
+        "zebra",
+        "wolf",
+        "lion"
+      ],
+      "correct_index": 1,
+      "explanation": "zebra 意为“斑马”，有黑白条纹的动物，如 a zebra。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "giraffe 的中文意思是？",
+      "options": [
+        "鹿",
+        "长颈鹿",
+        "兔子",
+        "老虎"
+      ],
+      "correct_index": 1,
+      "explanation": "giraffe 意为“长颈鹿”，脖子很长的动物，如 a tall giraffe。",
+      "difficulty": 7,
+      "subject": "英语",
+      "chapter": "五年级下册"
+    },
+    {
+      "stem": "鹿对应的英文单词是？",
+      "options": [
+        "deer",
+        "elephant",
+        "wolf",
+        "cat"
+      ],
+      "correct_index": 0,
+      "explanation": "deer 意为“鹿”，温顺的野生动物，如 a small deer。",
+      "difficulty": 7,
+      "subject": "英语",
+      "chapter": "六年级上册"
+    },
+    {
+      "stem": "rice 的中文意思是？",
+      "options": [
+        "面条",
+        "三明治",
+        "水",
+        "米饭"
+      ],
+      "correct_index": 3,
+      "explanation": "rice 意为“米饭”，常见主食，如 a bowl of rice。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "面条对应的英文单词是？",
+      "options": [
+        "dumpling",
+        "tea",
+        "beef",
+        "noodles"
+      ],
+      "correct_index": 3,
+      "explanation": "noodles 意为“面条”，常见食物，如 some noodles。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "bread 的中文意思是？",
+      "options": [
+        "咖啡",
+        "牛奶",
+        "面包",
+        "鸡蛋"
+      ],
+      "correct_index": 2,
+      "explanation": "bread 意为“面包”，常见食物，如 a piece of bread。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "鸡蛋对应的英文单词是？",
+      "options": [
+        "coffee",
+        "rice",
+        "egg",
+        "beef"
+      ],
+      "correct_index": 2,
+      "explanation": "egg 意为“鸡蛋”，常见食物，如 an egg。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "milk 的中文意思是？",
+      "options": [
+        "咖啡",
+        "牛奶",
+        "三明治",
+        "水"
+      ],
+      "correct_index": 1,
+      "explanation": "milk 意为“牛奶”，常见饮品，如 a glass of milk。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "水对应的英文单词是？",
+      "options": [
+        "egg",
+        "dumpling",
+        "water",
+        "candy"
+      ],
+      "correct_index": 2,
+      "explanation": "water 意为“水”，最常见饮品，如 a bottle of water。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "juice 的中文意思是？",
+      "options": [
+        "果汁",
+        "面包",
+        "面条",
+        "鸡蛋"
+      ],
+      "correct_index": 0,
+      "explanation": "juice 意为“果汁”，常见饮品，如 orange juice。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "茶对应的英文单词是？",
+      "options": [
+        "coffee",
+        "dumpling",
+        "tea",
+        "cake"
+      ],
+      "correct_index": 2,
+      "explanation": "tea 意为“茶”，常见饮品，如 a cup of tea。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "coffee 的中文意思是？",
+      "options": [
+        "牛奶",
+        "饺子",
+        "咖啡",
+        "汤"
+      ],
+      "correct_index": 2,
+      "explanation": "coffee 意为“咖啡”，常见饮品，如 a cup of coffee。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "蛋糕对应的英文单词是？",
+      "options": [
+        "sandwich",
+        "cake",
+        "tea",
+        "candy"
+      ],
+      "correct_index": 1,
+      "explanation": "cake 意为“蛋糕”，生日食物，如 a birthday cake。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "candy 的中文意思是？",
+      "options": [
+        "汤",
+        "蛋糕",
+        "糖果",
+        "三明治"
+      ],
+      "correct_index": 2,
+      "explanation": "candy 意为“糖果”，甜食，如 some candy。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "汉堡包对应的英文单词是？",
+      "options": [
+        "dumpling",
+        "tea",
+        "candy",
+        "hamburger"
+      ],
+      "correct_index": 3,
+      "explanation": "hamburger 意为“汉堡包”，快餐，如 a hamburger。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "sandwich 的中文意思是？",
+      "options": [
+        "水",
+        "三明治",
+        "汉堡包",
+        "咖啡"
+      ],
+      "correct_index": 1,
+      "explanation": "sandwich 意为“三明治”，快餐，如 a sandwich。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "牛肉对应的英文单词是？",
+      "options": [
+        "milk",
+        "beef",
+        "hamburger",
+        "bread"
+      ],
+      "correct_index": 1,
+      "explanation": "beef 意为“牛肉”，肉类食物，如 some beef。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "soup 的中文意思是？",
+      "options": [
+        "汤",
+        "牛肉",
+        "鸡蛋",
+        "牛奶"
+      ],
+      "correct_index": 0,
+      "explanation": "soup 意为“汤”，常见食物，如 a bowl of soup。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "饺子对应的英文单词是？",
+      "options": [
+        "soup",
+        "juice",
+        "rice",
+        "dumpling"
+      ],
+      "correct_index": 3,
+      "explanation": "dumpling 意为“饺子”，中国传统食物，如 some dumplings。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
     },
     {
       "stem": "apple 的中文意思是？",
       "options": [
-        "香蕉",
-        "梨",
         "苹果",
-        "葡萄"
-      ],
-      "correct_index": 2,
-      "explanation": "'apple' 是名词，意思是'苹果'。例如 'a apple' 指'苹果'这一事物，常作主语或宾语。所以问它的中文意思时应选'苹果'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'苹果'对应的英文单词是？",
-      "options": [
-        "apple",
-        "banana",
-        "pear",
-        "grape"
+        "猕猴桃",
+        "香蕉",
+        "西瓜"
       ],
       "correct_index": 0,
-      "explanation": "'苹果' 在英语中是名词'apple'。例如 'a apple' 指'苹果'这一事物，常作主语或宾语。因此对应的英文单词应选'apple'。",
+      "explanation": "apple 意为“苹果”，常见水果，如 an apple。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "banana 的中文意思是？",
+      "stem": "香蕉对应的英文单词是？",
       "options": [
-        "梨",
-        "葡萄",
-        "桃子",
-        "香蕉"
+        "cherry",
+        "strawberry",
+        "watermelon",
+        "banana"
       ],
       "correct_index": 3,
-      "explanation": "'banana' 是名词，意思是'香蕉'。例如 'a banana' 指'香蕉'这一事物，常作主语或宾语。所以问它的中文意思时应选'香蕉'。",
+      "explanation": "banana 意为“香蕉”，常见水果，如 a yellow banana。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'香蕉'对应的英文单词是？",
-      "options": [
-        "pear",
-        "banana",
-        "grape",
-        "peach"
-      ],
-      "correct_index": 1,
-      "explanation": "'香蕉' 在英语中是名词'banana'。例如 'a banana' 指'香蕉'这一事物，常作主语或宾语。因此对应的英文单词应选'banana'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
       "stem": "pear 的中文意思是？",
       "options": [
-        "梨",
+        "香蕉",
         "葡萄",
-        "桃子",
-        "西瓜"
-      ],
-      "correct_index": 0,
-      "explanation": "'pear' 是名词，意思是'梨'。例如 'a pear' 指'梨'这一事物，常作主语或宾语。所以问它的中文意思时应选'梨'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'梨'对应的英文单词是？",
-      "options": [
-        "grape",
-        "peach",
-        "pear",
-        "watermelon"
+        "梨",
+        "樱桃"
       ],
       "correct_index": 2,
-      "explanation": "'梨' 在英语中是名词'pear'。例如 'a pear' 指'梨'这一事物，常作主语或宾语。因此对应的英文单词应选'pear'。",
+      "explanation": "pear 意为“梨”，常见水果，如 a pear。",
       "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "grape 的中文意思是？",
+      "stem": "葡萄对应的英文单词是？",
       "options": [
-        "桃子",
-        "葡萄",
-        "西瓜",
-        "草莓"
+        "pineapple",
+        "grape",
+        "strawberry",
+        "peach"
       ],
       "correct_index": 1,
-      "explanation": "'grape' 是名词，意思是'葡萄'。例如 'a grape' 指'葡萄'这一事物，常作主语或宾语。所以问它的中文意思时应选'葡萄'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'葡萄'对应的英文单词是？",
-      "options": [
-        "peach",
-        "watermelon",
-        "strawberry",
-        "grape"
-      ],
-      "correct_index": 3,
-      "explanation": "'葡萄' 在英语中是名词'grape'。例如 'a grape' 指'葡萄'这一事物，常作主语或宾语。因此对应的英文单词应选'grape'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "explanation": "grape 意为“葡萄”，常见水果，如 purple grapes。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
       "stem": "peach 的中文意思是？",
       "options": [
-        "西瓜",
-        "草莓",
+        "樱桃",
         "桃子",
+        "草莓",
         "苹果"
       ],
-      "correct_index": 2,
-      "explanation": "'peach' 是名词，意思是'桃子'。例如 'a peach' 指'桃子'这一事物，常作主语或宾语。所以问它的中文意思时应选'桃子'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'桃子'对应的英文单词是？",
-      "options": [
-        "peach",
-        "watermelon",
-        "strawberry",
-        "apple"
-      ],
-      "correct_index": 0,
-      "explanation": "'桃子' 在英语中是名词'peach'。例如 'a peach' 指'桃子'这一事物，常作主语或宾语。因此对应的英文单词应选'peach'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "watermelon 的中文意思是？",
-      "options": [
-        "草莓",
-        "苹果",
-        "香蕉",
-        "西瓜"
-      ],
-      "correct_index": 3,
-      "explanation": "'watermelon' 是名词，意思是'西瓜'。例如 'a watermelon' 指'西瓜'这一事物，常作主语或宾语。所以问它的中文意思时应选'西瓜'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'西瓜'对应的英文单词是？",
-      "options": [
-        "strawberry",
-        "watermelon",
-        "apple",
-        "banana"
-      ],
       "correct_index": 1,
-      "explanation": "'西瓜' 在英语中是名词'watermelon'。例如 'a watermelon' 指'西瓜'这一事物，常作主语或宾语。因此对应的英文单词应选'watermelon'。",
+      "explanation": "peach 意为“桃子”，常见水果，如 a peach。",
       "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "西瓜对应的英文单词是？",
+      "options": [
+        "banana",
+        "mango",
+        "watermelon",
+        "pear"
+      ],
+      "correct_index": 2,
+      "explanation": "watermelon 意为“西瓜”，夏天常见水果，如 a big watermelon。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
       "stem": "strawberry 的中文意思是？",
       "options": [
         "草莓",
-        "苹果",
         "香蕉",
-        "梨"
+        "西瓜",
+        "猕猴桃"
       ],
       "correct_index": 0,
-      "explanation": "'strawberry' 是名词，意思是'草莓'。例如 'a strawberry' 指'草莓'这一事物，常作主语或宾语。所以问它的中文意思时应选'草莓'。",
+      "explanation": "strawberry 意为“草莓”，常见水果，如 a red strawberry。",
       "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
-      "stem": "'草莓'对应的英文单词是？",
+      "stem": "芒果对应的英文单词是？",
       "options": [
-        "apple",
-        "banana",
-        "strawberry",
+        "watermelon",
+        "mango",
+        "cherry",
+        "lemon"
+      ],
+      "correct_index": 1,
+      "explanation": "mango 意为“芒果”，热带水果，如 a mango。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "lemon 的中文意思是？",
+      "options": [
+        "葡萄",
+        "西瓜",
+        "柠檬",
+        "菠萝"
+      ],
+      "correct_index": 2,
+      "explanation": "lemon 意为“柠檬”，酸味水果，如 a yellow lemon。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "樱桃对应的英文单词是？",
+      "options": [
+        "peach",
+        "cherry",
+        "watermelon",
+        "banana"
+      ],
+      "correct_index": 1,
+      "explanation": "cherry 意为“樱桃”，小颗水果，如 red cherries。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "pineapple 的中文意思是？",
+      "options": [
+        "梨",
+        "西瓜",
+        "菠萝",
+        "葡萄"
+      ],
+      "correct_index": 2,
+      "explanation": "pineapple 意为“菠萝”，热带水果，如 a pineapple。",
+      "difficulty": 7,
+      "subject": "英语",
+      "chapter": "五年级下册"
+    },
+    {
+      "stem": "猕猴桃对应的英文单词是？",
+      "options": [
+        "kiwi",
+        "grape",
+        "mango",
         "pear"
       ],
-      "correct_index": 2,
-      "explanation": "'草莓' 在英语中是名词'strawberry'。例如 'a strawberry' 指'草莓'这一事物，常作主语或宾语。因此对应的英文单词应选'strawberry'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "father 的中文意思是？",
-      "options": [
-        "母亲",
-        "父亲",
-        "兄弟",
-        "姐妹"
-      ],
-      "correct_index": 1,
-      "explanation": "'father' 是名词，意思是'父亲'。例如 'a father' 指'父亲'这一事物，常作主语或宾语。所以问它的中文意思时应选'父亲'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'父亲'对应的英文单词是？",
-      "options": [
-        "mother",
-        "brother",
-        "sister",
-        "father"
-      ],
-      "correct_index": 3,
-      "explanation": "'父亲' 在英语中是名词'father'。例如 'a father' 指'父亲'这一事物，常作主语或宾语。因此对应的英文单词应选'father'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "mother 的中文意思是？",
-      "options": [
-        "兄弟",
-        "姐妹",
-        "母亲",
-        "祖父"
-      ],
-      "correct_index": 2,
-      "explanation": "'mother' 是名词，意思是'母亲'。例如 'a mother' 指'母亲'这一事物，常作主语或宾语。所以问它的中文意思时应选'母亲'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'母亲'对应的英文单词是？",
-      "options": [
-        "mother",
-        "brother",
-        "sister",
-        "grandfather"
-      ],
       "correct_index": 0,
-      "explanation": "'母亲' 在英语中是名词'mother'。例如 'a mother' 指'母亲'这一事物，常作主语或宾语。因此对应的英文单词应选'mother'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "brother 的中文意思是？",
-      "options": [
-        "姐妹",
-        "祖父",
-        "祖母",
-        "兄弟"
-      ],
-      "correct_index": 3,
-      "explanation": "'brother' 是名词，意思是'兄弟'。例如 'a brother' 指'兄弟'这一事物，常作主语或宾语。所以问它的中文意思时应选'兄弟'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'兄弟'对应的英文单词是？",
-      "options": [
-        "sister",
-        "brother",
-        "grandfather",
-        "grandmother"
-      ],
-      "correct_index": 1,
-      "explanation": "'兄弟' 在英语中是名词'brother'。例如 'a brother' 指'兄弟'这一事物，常作主语或宾语。因此对应的英文单词应选'brother'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "sister 的中文意思是？",
-      "options": [
-        "姐妹",
-        "祖父",
-        "祖母",
-        "父亲"
-      ],
-      "correct_index": 0,
-      "explanation": "'sister' 是名词，意思是'姐妹'。例如 'a sister' 指'姐妹'这一事物，常作主语或宾语。所以问它的中文意思时应选'姐妹'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'姐妹'对应的英文单词是？",
-      "options": [
-        "grandfather",
-        "grandmother",
-        "sister",
-        "father"
-      ],
-      "correct_index": 2,
-      "explanation": "'姐妹' 在英语中是名词'sister'。例如 'a sister' 指'姐妹'这一事物，常作主语或宾语。因此对应的英文单词应选'sister'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "grandfather 的中文意思是？",
-      "options": [
-        "祖母",
-        "祖父",
-        "父亲",
-        "母亲"
-      ],
-      "correct_index": 1,
-      "explanation": "'grandfather' 是名词，意思是'祖父'。例如 'a grandfather' 指'祖父'这一事物，常作主语或宾语。所以问它的中文意思时应选'祖父'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'祖父'对应的英文单词是？",
-      "options": [
-        "grandmother",
-        "father",
-        "mother",
-        "grandfather"
-      ],
-      "correct_index": 3,
-      "explanation": "'祖父' 在英语中是名词'grandfather'。例如 'a grandfather' 指'祖父'这一事物，常作主语或宾语。因此对应的英文单词应选'grandfather'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "grandmother 的中文意思是？",
-      "options": [
-        "父亲",
-        "母亲",
-        "祖母",
-        "兄弟"
-      ],
-      "correct_index": 2,
-      "explanation": "'grandmother' 是名词，意思是'祖母'。例如 'a grandmother' 指'祖母'这一事物，常作主语或宾语。所以问它的中文意思时应选'祖母'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'祖母'对应的英文单词是？",
-      "options": [
-        "grandmother",
-        "father",
-        "mother",
-        "brother"
-      ],
-      "correct_index": 0,
-      "explanation": "'祖母' 在英语中是名词'grandmother'。例如 'a grandmother' 指'祖母'这一事物，常作主语或宾语。因此对应的英文单词应选'grandmother'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "explanation": "kiwi 意为“猕猴桃”，常见水果，如 a kiwi fruit。",
+      "difficulty": 7,
+      "subject": "英语",
+      "chapter": "六年级上册"
     },
     {
       "stem": "head 的中文意思是？",
       "options": [
+        "头",
+        "嘴",
         "脸",
-        "眼睛",
-        "耳朵",
-        "头"
-      ],
-      "correct_index": 3,
-      "explanation": "'head' 是名词，意思是'头'。例如 'a head' 指'头'这一事物，常作主语或宾语。所以问它的中文意思时应选'头'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'头'对应的英文单词是？",
-      "options": [
-        "face",
-        "head",
-        "eye",
-        "ear"
-      ],
-      "correct_index": 1,
-      "explanation": "'头' 在英语中是名词'head'。例如 'a head' 指'头'这一事物，常作主语或宾语。因此对应的英文单词应选'head'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "face 的中文意思是？",
-      "options": [
-        "脸",
-        "眼睛",
-        "耳朵",
-        "鼻子"
+        "脖子"
       ],
       "correct_index": 0,
-      "explanation": "'face' 是名词，意思是'脸'。例如 'a face' 指'脸'这一事物，常作主语或宾语。所以问它的中文意思时应选'脸'。",
+      "explanation": "head 意为“头”，身体部位，如 a big head。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "'脸'对应的英文单词是？",
+      "stem": "脸对应的英文单词是？",
       "options": [
-        "eye",
-        "ear",
-        "face",
-        "nose"
+        "shoulder",
+        "head",
+        "mouth",
+        "face"
       ],
-      "correct_index": 2,
-      "explanation": "'脸' 在英语中是名词'face'。例如 'a face' 指'脸'这一事物，常作主语或宾语。因此对应的英文单词应选'face'。",
+      "correct_index": 3,
+      "explanation": "face 意为“脸”，身体部位，如 a round face。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
       "stem": "eye 的中文意思是？",
       "options": [
-        "耳朵",
-        "眼睛",
         "鼻子",
-        "嘴"
-      ],
-      "correct_index": 1,
-      "explanation": "'eye' 是名词，意思是'眼睛'。例如 'a eye' 指'眼睛'这一事物，常作主语或宾语。所以问它的中文意思时应选'眼睛'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'眼睛'对应的英文单词是？",
-      "options": [
-        "ear",
-        "nose",
-        "mouth",
-        "eye"
+        "耳朵",
+        "手臂",
+        "眼睛"
       ],
       "correct_index": 3,
-      "explanation": "'眼睛' 在英语中是名词'eye'。例如 'a eye' 指'眼睛'这一事物，常作主语或宾语。因此对应的英文单词应选'eye'。",
+      "explanation": "eye 意为“眼睛”，身体部位，如 two big eyes。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "ear 的中文意思是？",
-      "options": [
-        "鼻子",
-        "嘴",
-        "耳朵",
-        "手"
-      ],
-      "correct_index": 2,
-      "explanation": "'ear' 是名词，意思是'耳朵'。例如 'a ear' 指'耳朵'这一事物，常作主语或宾语。所以问它的中文意思时应选'耳朵'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'耳朵'对应的英文单词是？",
+      "stem": "耳朵对应的英文单词是？",
       "options": [
         "ear",
-        "nose",
-        "mouth",
-        "hand"
+        "face",
+        "hair",
+        "shoulder"
       ],
       "correct_index": 0,
-      "explanation": "'耳朵' 在英语中是名词'ear'。例如 'a ear' 指'耳朵'这一事物，常作主语或宾语。因此对应的英文单词应选'ear'。",
+      "explanation": "ear 意为“耳朵”，身体部位，如 two small ears。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
       "stem": "nose 的中文意思是？",
       "options": [
-        "嘴",
-        "手",
-        "脚",
-        "鼻子"
-      ],
-      "correct_index": 3,
-      "explanation": "'nose' 是名词，意思是'鼻子'。例如 'a nose' 指'鼻子'这一事物，常作主语或宾语。所以问它的中文意思时应选'鼻子'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'鼻子'对应的英文单词是？",
-      "options": [
-        "mouth",
-        "nose",
-        "hand",
-        "foot"
-      ],
-      "correct_index": 1,
-      "explanation": "'鼻子' 在英语中是名词'nose'。例如 'a nose' 指'鼻子'这一事物，常作主语或宾语。因此对应的英文单词应选'nose'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "mouth 的中文意思是？",
-      "options": [
-        "嘴",
-        "手",
-        "脚",
-        "胳膊"
-      ],
-      "correct_index": 0,
-      "explanation": "'mouth' 是名词，意思是'嘴'。例如 'a mouth' 指'嘴'这一事物，常作主语或宾语。所以问它的中文意思时应选'嘴'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'嘴'对应的英文单词是？",
-      "options": [
-        "hand",
-        "foot",
-        "mouth",
-        "arm"
+        "头发",
+        "腿",
+        "鼻子",
+        "脚"
       ],
       "correct_index": 2,
-      "explanation": "'嘴' 在英语中是名词'mouth'。例如 'a mouth' 指'嘴'这一事物，常作主语或宾语。因此对应的英文单词应选'mouth'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "explanation": "nose 意为“鼻子”，身体部位，如 a long nose。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "hand 的中文意思是？",
+      "stem": "嘴对应的英文单词是？",
       "options": [
-        "脚",
-        "手",
-        "胳膊",
-        "腿"
-      ],
-      "correct_index": 1,
-      "explanation": "'hand' 是名词，意思是'手'。例如 'a hand' 指'手'这一事物，常作主语或宾语。所以问它的中文意思时应选'手'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'手'对应的英文单词是？",
-      "options": [
-        "foot",
-        "arm",
+        "hair",
         "leg",
-        "hand"
+        "shoulder",
+        "mouth"
       ],
       "correct_index": 3,
-      "explanation": "'手' 在英语中是名词'hand'。例如 'a hand' 指'手'这一事物，常作主语或宾语。因此对应的英文单词应选'hand'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "explanation": "mouth 意为“嘴”，身体部位，如 a big mouth。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "foot 的中文意思是？",
+      "stem": "tooth 的中文意思是？",
       "options": [
-        "胳膊",
         "腿",
-        "脚",
+        "眼睛",
+        "牙齿",
         "头"
       ],
       "correct_index": 2,
-      "explanation": "'foot' 是名词，意思是'脚'。例如 'a foot' 指'脚'这一事物，常作主语或宾语。所以问它的中文意思时应选'脚'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "explanation": "tooth 意为“牙齿”，身体部位，如 white teeth。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "'脚'对应的英文单词是？",
+      "stem": "头发对应的英文单词是？",
       "options": [
-        "foot",
+        "hair",
         "arm",
-        "leg",
+        "ear",
         "head"
       ],
       "correct_index": 0,
-      "explanation": "'脚' 在英语中是名词'foot'。例如 'a foot' 指'脚'这一事物，常作主语或宾语。因此对应的英文单词应选'foot'。",
+      "explanation": "hair 意为“头发”，身体部位，如 long hair。",
       "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "neck 的中文意思是？",
+      "options": [
+        "脖子",
+        "腿",
+        "耳朵",
+        "头"
+      ],
+      "correct_index": 0,
+      "explanation": "neck 意为“脖子”，身体部位，如 a long neck。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "肩膀对应的英文单词是？",
+      "options": [
+        "nose",
+        "ear",
+        "shoulder",
+        "neck"
+      ],
+      "correct_index": 2,
+      "explanation": "shoulder 意为“肩膀”，身体部位，如 broad shoulders。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "四年级下册"
     },
     {
       "stem": "arm 的中文意思是？",
       "options": [
-        "腿",
-        "头",
+        "手臂",
+        "鼻子",
         "脸",
-        "胳膊"
+        "嘴"
       ],
-      "correct_index": 3,
-      "explanation": "'arm' 是名词，意思是'胳膊'。例如 'a arm' 指'胳膊'这一事物，常作主语或宾语。所以问它的中文意思时应选'胳膊'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "correct_index": 0,
+      "explanation": "arm 意为“手臂”，身体部位，如 a strong arm。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "'胳膊'对应的英文单词是？",
+      "stem": "手对应的英文单词是？",
       "options": [
-        "leg",
-        "arm",
+        "hand",
+        "neck",
         "head",
-        "face"
+        "foot"
       ],
-      "correct_index": 1,
-      "explanation": "'胳膊' 在英语中是名词'arm'。例如 'a arm' 指'胳膊'这一事物，常作主语或宾语。因此对应的英文单词应选'arm'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "correct_index": 0,
+      "explanation": "hand 意为“手”，身体部位，如 two hands。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
       "stem": "leg 的中文意思是？",
       "options": [
+        "脖子",
         "腿",
-        "头",
-        "脸",
-        "眼睛"
+        "眼睛",
+        "手臂"
       ],
-      "correct_index": 0,
-      "explanation": "'leg' 是名词，意思是'腿'。例如 'a leg' 指'腿'这一事物，常作主语或宾语。所以问它的中文意思时应选'腿'。",
+      "correct_index": 1,
+      "explanation": "leg 意为“腿”，身体部位，如 long legs。",
       "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "'腿'对应的英文单词是？",
+      "stem": "脚对应的英文单词是？",
       "options": [
-        "head",
-        "face",
-        "leg",
+        "arm",
+        "hand",
+        "foot",
         "eye"
       ],
       "correct_index": 2,
-      "explanation": "'腿' 在英语中是名词'leg'。例如 'a leg' 指'腿'这一事物，常作主语或宾语。因此对应的英文单词应选'leg'。",
+      "explanation": "foot 意为“脚”，身体部位，如 a small foot。",
       "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "father 的中文意思是？",
+      "options": [
+        "女儿",
+        "父亲",
+        "祖母",
+        "叔叔"
+      ],
+      "correct_index": 1,
+      "explanation": "father 意为“父亲”，家庭成员，如 my father。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "母亲对应的英文单词是？",
+      "options": [
+        "baby",
+        "daughter",
+        "aunt",
+        "mother"
+      ],
+      "correct_index": 3,
+      "explanation": "mother 意为“母亲”，家庭成员，如 my mother。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "grandfather 的中文意思是？",
+      "options": [
+        "儿子",
+        "堂表兄弟姐妹",
+        "母亲",
+        "祖父"
+      ],
+      "correct_index": 3,
+      "explanation": "grandfather 意为“祖父”，家庭成员，如 my grandfather。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "祖母对应的英文单词是？",
+      "options": [
+        "son",
+        "daughter",
+        "grandmother",
+        "brother"
+      ],
+      "correct_index": 2,
+      "explanation": "grandmother 意为“祖母”，家庭成员，如 my grandmother。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "brother 的中文意思是？",
+      "options": [
+        "父亲",
+        "兄弟",
+        "婴儿",
+        "姐妹"
+      ],
+      "correct_index": 1,
+      "explanation": "brother 意为“兄弟”，家庭成员，如 my brother。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "姐妹对应的英文单词是？",
+      "options": [
+        "cousin",
+        "daughter",
+        "grandmother",
+        "sister"
+      ],
+      "correct_index": 3,
+      "explanation": "sister 意为“姐妹”，家庭成员，如 my sister。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "uncle 的中文意思是？",
+      "options": [
+        "堂表兄弟姐妹",
+        "叔叔",
+        "儿子",
+        "婴儿"
+      ],
+      "correct_index": 1,
+      "explanation": "uncle 意为“叔叔”，家庭成员，如 my uncle。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "阿姨对应的英文单词是？",
+      "options": [
+        "aunt",
+        "sister",
+        "mother",
+        "baby"
+      ],
+      "correct_index": 0,
+      "explanation": "aunt 意为“阿姨”，家庭成员，如 my aunt。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "cousin 的中文意思是？",
+      "options": [
+        "堂表兄弟姐妹",
+        "阿姨",
+        "兄弟",
+        "父亲"
+      ],
+      "correct_index": 0,
+      "explanation": "cousin 意为“堂表兄弟姐妹”，家庭成员，如 my cousin。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级下册"
+    },
+    {
+      "stem": "儿子对应的英文单词是？",
+      "options": [
+        "brother",
+        "son",
+        "cousin",
+        "daughter"
+      ],
+      "correct_index": 1,
+      "explanation": "son 意为“儿子”，家庭成员，如 their son。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "daughter 的中文意思是？",
+      "options": [
+        "儿子",
+        "堂表兄弟姐妹",
+        "祖母",
+        "女儿"
+      ],
+      "correct_index": 3,
+      "explanation": "daughter 意为“女儿”，家庭成员，如 their daughter。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "婴儿对应的英文单词是？",
+      "options": [
+        "baby",
+        "brother",
+        "father",
+        "grandmother"
+      ],
+      "correct_index": 0,
+      "explanation": "baby 意为“婴儿”，家庭成员，如 a little baby。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "pen 的中文意思是？",
+      "options": [
+        "黑板",
+        "钢笔",
+        "蜡笔",
+        "橡皮"
+      ],
+      "correct_index": 1,
+      "explanation": "pen 意为“钢笔”，学习用品，如 a new pen。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "铅笔对应的英文单词是？",
+      "options": [
+        "pen",
+        "pencil",
+        "desk",
+        "eraser"
+      ],
+      "correct_index": 1,
+      "explanation": "pencil 意为“铅笔”，学习用品，如 a long pencil。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
     },
     {
       "stem": "book 的中文意思是？",
       "options": [
         "钢笔",
         "书",
-        "铅笔",
-        "尺子"
+        "橡皮",
+        "椅子"
       ],
       "correct_index": 1,
-      "explanation": "'book' 是名词，意思是'书'。例如 'a book' 指'书'这一事物，常作主语或宾语。所以问它的中文意思时应选'书'。",
+      "explanation": "book 意为“书”，学习用品，如 an English book。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "二年级下册"
     },
     {
-      "stem": "'书'对应的英文单词是？",
+      "stem": "书包对应的英文单词是？",
       "options": [
-        "pen",
-        "pencil",
-        "ruler",
-        "book"
-      ],
-      "correct_index": 3,
-      "explanation": "'书' 在英语中是名词'book'。例如 'a book' 指'书'这一事物，常作主语或宾语。因此对应的英文单词应选'book'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "pen 的中文意思是？",
-      "options": [
-        "铅笔",
-        "尺子",
-        "钢笔",
-        "橡皮"
-      ],
-      "correct_index": 2,
-      "explanation": "'pen' 是名词，意思是'钢笔'。例如 'a pen' 指'钢笔'这一事物，常作主语或宾语。所以问它的中文意思时应选'钢笔'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'钢笔'对应的英文单词是？",
-      "options": [
-        "pen",
-        "pencil",
-        "ruler",
-        "eraser"
-      ],
-      "correct_index": 0,
-      "explanation": "'钢笔' 在英语中是名词'pen'。例如 'a pen' 指'钢笔'这一事物，常作主语或宾语。因此对应的英文单词应选'pen'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "pencil 的中文意思是？",
-      "options": [
-        "尺子",
-        "橡皮",
-        "书包",
-        "铅笔"
-      ],
-      "correct_index": 3,
-      "explanation": "'pencil' 是名词，意思是'铅笔'。例如 'a pencil' 指'铅笔'这一事物，常作主语或宾语。所以问它的中文意思时应选'铅笔'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'铅笔'对应的英文单词是？",
-      "options": [
-        "ruler",
-        "pencil",
         "eraser",
+        "book",
+        "chair",
         "bag"
       ],
-      "correct_index": 1,
-      "explanation": "'铅笔' 在英语中是名词'pencil'。例如 'a pencil' 指'铅笔'这一事物，常作主语或宾语。因此对应的英文单词应选'pencil'。",
+      "correct_index": 3,
+      "explanation": "bag 意为“书包”，学习用品，如 a new bag。",
       "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
       "stem": "ruler 的中文意思是？",
       "options": [
+        "书",
+        "课桌",
         "尺子",
-        "橡皮",
-        "书包",
-        "课桌"
+        "铅笔"
       ],
-      "correct_index": 0,
-      "explanation": "'ruler' 是名词，意思是'尺子'。例如 'a ruler' 指'尺子'这一事物，常作主语或宾语。所以问它的中文意思时应选'尺子'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "correct_index": 2,
+      "explanation": "ruler 意为“尺子”，学习用品，如 a long ruler。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "'尺子'对应的英文单词是？",
+      "stem": "橡皮对应的英文单词是？",
       "options": [
         "eraser",
-        "bag",
         "ruler",
-        "desk"
-      ],
-      "correct_index": 2,
-      "explanation": "'尺子' 在英语中是名词'ruler'。例如 'a ruler' 指'尺子'这一事物，常作主语或宾语。因此对应的英文单词应选'ruler'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "eraser 的中文意思是？",
-      "options": [
-        "书包",
-        "橡皮",
-        "课桌",
-        "椅子"
-      ],
-      "correct_index": 1,
-      "explanation": "'eraser' 是名词，意思是'橡皮'。例如 'a eraser' 指'橡皮'这一事物，常作主语或宾语。所以问它的中文意思时应选'橡皮'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'橡皮'对应的英文单词是？",
-      "options": [
-        "bag",
-        "desk",
-        "chair",
-        "eraser"
-      ],
-      "correct_index": 3,
-      "explanation": "'橡皮' 在英语中是名词'eraser'。例如 'a eraser' 指'橡皮'这一事物，常作主语或宾语。因此对应的英文单词应选'eraser'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "bag 的中文意思是？",
-      "options": [
-        "课桌",
-        "椅子",
-        "书包",
-        "书"
-      ],
-      "correct_index": 2,
-      "explanation": "'bag' 是名词，意思是'书包'。例如 'a bag' 指'书包'这一事物，常作主语或宾语。所以问它的中文意思时应选'书包'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'书包'对应的英文单词是？",
-      "options": [
-        "bag",
-        "desk",
-        "chair",
-        "book"
+        "book",
+        "notebook"
       ],
       "correct_index": 0,
-      "explanation": "'书包' 在英语中是名词'bag'。例如 'a bag' 指'书包'这一事物，常作主语或宾语。因此对应的英文单词应选'bag'。",
-      "difficulty": 1,
-      "chapter": "三年级",
-      "subject": "英语"
+      "explanation": "eraser 意为“橡皮”，学习用品，如 a small eraser。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "crayon 的中文意思是？",
+      "options": [
+        "教室",
+        "铅笔",
+        "黑板",
+        "蜡笔"
+      ],
+      "correct_index": 3,
+      "explanation": "crayon 意为“蜡笔”，学习用品，如 a red crayon。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "笔记本对应的英文单词是？",
+      "options": [
+        "notebook",
+        "book",
+        "desk",
+        "ruler"
+      ],
+      "correct_index": 0,
+      "explanation": "notebook 意为“笔记本”，学习用品，如 a new notebook。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
       "stem": "desk 的中文意思是？",
       "options": [
-        "椅子",
-        "书",
-        "钢笔",
-        "课桌"
-      ],
-      "correct_index": 3,
-      "explanation": "'desk' 是名词，意思是'课桌'。例如 'a desk' 指'课桌'这一事物，常作主语或宾语。所以问它的中文意思时应选'课桌'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'课桌'对应的英文单词是？",
-      "options": [
-        "chair",
-        "desk",
-        "book",
-        "pen"
+        "教室",
+        "课桌",
+        "铅笔",
+        "书包"
       ],
       "correct_index": 1,
-      "explanation": "'课桌' 在英语中是名词'desk'。例如 'a desk' 指'课桌'这一事物，常作主语或宾语。因此对应的英文单词应选'desk'。",
+      "explanation": "desk 意为“课桌”，教室物品，如 a clean desk。",
       "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "chair 的中文意思是？",
+      "stem": "椅子对应的英文单词是？",
       "options": [
-        "椅子",
-        "书",
-        "钢笔",
-        "铅笔"
-      ],
-      "correct_index": 0,
-      "explanation": "'chair' 是名词，意思是'椅子'。例如 'a chair' 指'椅子'这一事物，常作主语或宾语。所以问它的中文意思时应选'椅子'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'椅子'对应的英文单词是？",
-      "options": [
-        "book",
+        "eraser",
         "pen",
-        "chair",
-        "pencil"
-      ],
-      "correct_index": 2,
-      "explanation": "'椅子' 在英语中是名词'chair'。例如 'a chair' 指'椅子'这一事物，常作主语或宾语。因此对应的英文单词应选'chair'。",
-      "difficulty": 2,
-      "chapter": "三年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "rice 的中文意思是？",
-      "options": [
-        "面包",
-        "米饭",
-        "鸡蛋",
-        "牛奶"
-      ],
-      "correct_index": 1,
-      "explanation": "'rice' 是名词，意思是'米饭'。例如 'a rice' 指'米饭'这一事物，常作主语或宾语。所以问它的中文意思时应选'米饭'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'米饭'对应的英文单词是？",
-      "options": [
-        "bread",
-        "egg",
-        "milk",
-        "rice"
+        "desk",
+        "chair"
       ],
       "correct_index": 3,
-      "explanation": "'米饭' 在英语中是名词'rice'。例如 'a rice' 指'米饭'这一事物，常作主语或宾语。因此对应的英文单词应选'rice'。",
+      "explanation": "chair 意为“椅子”，教室物品，如 a small chair。",
       "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "bread 的中文意思是？",
+      "stem": "blackboard 的中文意思是？",
       "options": [
-        "鸡蛋",
-        "牛奶",
-        "面包",
-        "水"
-      ],
-      "correct_index": 2,
-      "explanation": "'bread' 是名词，意思是'面包'。例如 'a bread' 指'面包'这一事物，常作主语或宾语。所以问它的中文意思时应选'面包'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'面包'对应的英文单词是？",
-      "options": [
-        "bread",
-        "egg",
-        "milk",
-        "water"
+        "黑板",
+        "蜡笔",
+        "书",
+        "教室"
       ],
       "correct_index": 0,
-      "explanation": "'面包' 在英语中是名词'bread'。例如 'a bread' 指'面包'这一事物，常作主语或宾语。因此对应的英文单词应选'bread'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "egg 的中文意思是？",
-      "options": [
-        "牛奶",
-        "水",
-        "果汁",
-        "鸡蛋"
-      ],
-      "correct_index": 3,
-      "explanation": "'egg' 是名词，意思是'鸡蛋'。例如 'a egg' 指'鸡蛋'这一事物，常作主语或宾语。所以问它的中文意思时应选'鸡蛋'。",
-      "difficulty": 1,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'鸡蛋'对应的英文单词是？",
-      "options": [
-        "milk",
-        "egg",
-        "water",
-        "juice"
-      ],
-      "correct_index": 1,
-      "explanation": "'鸡蛋' 在英语中是名词'egg'。例如 'a egg' 指'鸡蛋'这一事物，常作主语或宾语。因此对应的英文单词应选'egg'。",
-      "difficulty": 1,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "milk 的中文意思是？",
-      "options": [
-        "牛奶",
-        "水",
-        "果汁",
-        "蛋糕"
-      ],
-      "correct_index": 0,
-      "explanation": "'milk' 是名词，意思是'牛奶'。例如 'a milk' 指'牛奶'这一事物，常作主语或宾语。所以问它的中文意思时应选'牛奶'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'牛奶'对应的英文单词是？",
-      "options": [
-        "water",
-        "juice",
-        "milk",
-        "cake"
-      ],
-      "correct_index": 2,
-      "explanation": "'牛奶' 在英语中是名词'milk'。例如 'a milk' 指'牛奶'这一事物，常作主语或宾语。因此对应的英文单词应选'milk'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "water 的中文意思是？",
-      "options": [
-        "果汁",
-        "水",
-        "蛋糕",
-        "面条"
-      ],
-      "correct_index": 1,
-      "explanation": "'water' 是名词，意思是'水'。例如 'a water' 指'水'这一事物，常作主语或宾语。所以问它的中文意思时应选'水'。",
-      "difficulty": 1,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'水'对应的英文单词是？",
-      "options": [
-        "juice",
-        "cake",
-        "noodles",
-        "water"
-      ],
-      "correct_index": 3,
-      "explanation": "'水' 在英语中是名词'water'。例如 'a water' 指'水'这一事物，常作主语或宾语。因此对应的英文单词应选'water'。",
-      "difficulty": 1,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "juice 的中文意思是？",
-      "options": [
-        "蛋糕",
-        "面条",
-        "果汁",
-        "米饭"
-      ],
-      "correct_index": 2,
-      "explanation": "'juice' 是名词，意思是'果汁'。例如 'a juice' 指'果汁'这一事物，常作主语或宾语。所以问它的中文意思时应选'果汁'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'果汁'对应的英文单词是？",
-      "options": [
-        "juice",
-        "cake",
-        "noodles",
-        "rice"
-      ],
-      "correct_index": 0,
-      "explanation": "'果汁' 在英语中是名词'juice'。例如 'a juice' 指'果汁'这一事物，常作主语或宾语。因此对应的英文单词应选'juice'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "cake 的中文意思是？",
-      "options": [
-        "面条",
-        "米饭",
-        "面包",
-        "蛋糕"
-      ],
-      "correct_index": 3,
-      "explanation": "'cake' 是名词，意思是'蛋糕'。例如 'a cake' 指'蛋糕'这一事物，常作主语或宾语。所以问它的中文意思时应选'蛋糕'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'蛋糕'对应的英文单词是？",
-      "options": [
-        "noodles",
-        "cake",
-        "rice",
-        "bread"
-      ],
-      "correct_index": 1,
-      "explanation": "'蛋糕' 在英语中是名词'cake'。例如 'a cake' 指'蛋糕'这一事物，常作主语或宾语。因此对应的英文单词应选'cake'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "noodles 的中文意思是？",
-      "options": [
-        "面条",
-        "米饭",
-        "面包",
-        "鸡蛋"
-      ],
-      "correct_index": 0,
-      "explanation": "'noodles' 是名词，意思是'面条'。例如 'a noodles' 指'面条'这一事物，常作主语或宾语。所以问它的中文意思时应选'面条'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'面条'对应的英文单词是？",
-      "options": [
-        "rice",
-        "bread",
-        "noodles",
-        "egg"
-      ],
-      "correct_index": 2,
-      "explanation": "'面条' 在英语中是名词'noodles'。例如 'a noodles' 指'面条'这一事物，常作主语或宾语。因此对应的英文单词应选'noodles'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "tomato 的中文意思是？",
-      "options": [
-        "土豆",
-        "西红柿",
-        "胡萝卜",
-        "洋葱"
-      ],
-      "correct_index": 1,
-      "explanation": "'tomato' 是名词，意思是'西红柿'。例如 'a tomato' 指'西红柿'这一事物，常作主语或宾语。所以问它的中文意思时应选'西红柿'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'西红柿'对应的英文单词是？",
-      "options": [
-        "potato",
-        "carrot",
-        "onion",
-        "tomato"
-      ],
-      "correct_index": 3,
-      "explanation": "'西红柿' 在英语中是名词'tomato'。例如 'a tomato' 指'西红柿'这一事物，常作主语或宾语。因此对应的英文单词应选'tomato'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "potato 的中文意思是？",
-      "options": [
-        "胡萝卜",
-        "洋葱",
-        "土豆",
-        "西红柿"
-      ],
-      "correct_index": 2,
-      "explanation": "'potato' 是名词，意思是'土豆'。例如 'a potato' 指'土豆'这一事物，常作主语或宾语。所以问它的中文意思时应选'土豆'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'土豆'对应的英文单词是？",
-      "options": [
-        "potato",
-        "carrot",
-        "onion",
-        "tomato"
-      ],
-      "correct_index": 0,
-      "explanation": "'土豆' 在英语中是名词'potato'。例如 'a potato' 指'土豆'这一事物，常作主语或宾语。因此对应的英文单词应选'potato'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "carrot 的中文意思是？",
-      "options": [
-        "洋葱",
-        "西红柿",
-        "土豆",
-        "胡萝卜"
-      ],
-      "correct_index": 3,
-      "explanation": "'carrot' 是名词，意思是'胡萝卜'。例如 'a carrot' 指'胡萝卜'这一事物，常作主语或宾语。所以问它的中文意思时应选'胡萝卜'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'胡萝卜'对应的英文单词是？",
-      "options": [
-        "onion",
-        "carrot",
-        "tomato",
-        "potato"
-      ],
-      "correct_index": 1,
-      "explanation": "'胡萝卜' 在英语中是名词'carrot'。例如 'a carrot' 指'胡萝卜'这一事物，常作主语或宾语。因此对应的英文单词应选'carrot'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "onion 的中文意思是？",
-      "options": [
-        "洋葱",
-        "西红柿",
-        "土豆",
-        "胡萝卜"
-      ],
-      "correct_index": 0,
-      "explanation": "'onion' 是名词，意思是'洋葱'。例如 'a onion' 指'洋葱'这一事物，常作主语或宾语。所以问它的中文意思时应选'洋葱'。",
+      "explanation": "blackboard 意为“黑板”，教室物品，如 a big blackboard。",
       "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
-      "stem": "'洋葱'对应的英文单词是？",
+      "stem": "教室对应的英文单词是？",
       "options": [
-        "tomato",
-        "potato",
-        "onion",
-        "carrot"
-      ],
-      "correct_index": 2,
-      "explanation": "'洋葱' 在英语中是名词'onion'。例如 'a onion' 指'洋葱'这一事物，常作主语或宾语。因此对应的英文单词应选'onion'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "shirt 的中文意思是？",
-      "options": [
-        "连衣裙",
-        "衬衫",
-        "裙子",
-        "外套"
-      ],
-      "correct_index": 1,
-      "explanation": "'shirt' 是名词，意思是'衬衫'。例如 'a shirt' 指'衬衫'这一事物，常作主语或宾语。所以问它的中文意思时应选'衬衫'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'衬衫'对应的英文单词是？",
-      "options": [
-        "dress",
-        "skirt",
-        "coat",
-        "shirt"
+        "ruler",
+        "bag",
+        "pencil",
+        "classroom"
       ],
       "correct_index": 3,
-      "explanation": "'衬衫' 在英语中是名词'shirt'。例如 'a shirt' 指'衬衫'这一事物，常作主语或宾语。因此对应的英文单词应选'shirt'。",
+      "explanation": "classroom 意为“教室”，学习场所，如 a big classroom。",
       "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "one 的中文意思是？",
+      "options": [
+        "十二",
+        "一",
+        "六",
+        "三"
+      ],
+      "correct_index": 1,
+      "explanation": "one 意为“一”，数字，如 one book。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级上册"
+    },
+    {
+      "stem": "二对应的英文单词是？",
+      "options": [
+        "seven",
+        "ten",
+        "five",
+        "two"
+      ],
+      "correct_index": 3,
+      "explanation": "two 意为“二”，数字，如 two cats。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级上册"
+    },
+    {
+      "stem": "three 的中文意思是？",
+      "options": [
+        "三",
+        "八",
+        "五",
+        "九"
+      ],
+      "correct_index": 0,
+      "explanation": "three 意为“三”，数字，如 three apples。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级上册"
+    },
+    {
+      "stem": "四对应的英文单词是？",
+      "options": [
+        "five",
+        "four",
+        "two",
+        "eleven"
+      ],
+      "correct_index": 1,
+      "explanation": "four 意为“四”，数字，如 four pens。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级上册"
+    },
+    {
+      "stem": "five 的中文意思是？",
+      "options": [
+        "四",
+        "五",
+        "十二",
+        "一"
+      ],
+      "correct_index": 1,
+      "explanation": "five 意为“五”，数字，如 five birds。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级上册"
+    },
+    {
+      "stem": "六对应的英文单词是？",
+      "options": [
+        "seven",
+        "six",
+        "eight",
+        "ten"
+      ],
+      "correct_index": 1,
+      "explanation": "six 意为“六”，数字，如 six students。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级上册"
+    },
+    {
+      "stem": "seven 的中文意思是？",
+      "options": [
+        "八",
+        "十一",
+        "九",
+        "七"
+      ],
+      "correct_index": 3,
+      "explanation": "seven 意为“七”，数字，如 seven days。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "八对应的英文单词是？",
+      "options": [
+        "one",
+        "three",
+        "eleven",
+        "eight"
+      ],
+      "correct_index": 3,
+      "explanation": "eight 意为“八”，数字，如 eight eggs。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "nine 的中文意思是？",
+      "options": [
+        "十",
+        "三",
+        "九",
+        "十二"
+      ],
+      "correct_index": 2,
+      "explanation": "nine 意为“九”，数字，如 nine boys。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "十对应的英文单词是？",
+      "options": [
+        "seven",
+        "ten",
+        "four",
+        "six"
+      ],
+      "correct_index": 1,
+      "explanation": "ten 意为“十”，数字，如 ten fingers。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "eleven 的中文意思是？",
+      "options": [
+        "五",
+        "十一",
+        "十二",
+        "七"
+      ],
+      "correct_index": 1,
+      "explanation": "eleven 意为“十一”，数字，如 eleven books。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "十二对应的英文单词是？",
+      "options": [
+        "twelve",
+        "two",
+        "ten",
+        "eight"
+      ],
+      "correct_index": 0,
+      "explanation": "twelve 意为“十二”，数字，如 twelve months。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
       "stem": "dress 的中文意思是？",
       "options": [
-        "裙子",
-        "外套",
+        "夹克",
+        "裤子",
         "连衣裙",
-        "毛衣"
+        "短裙"
       ],
       "correct_index": 2,
-      "explanation": "'dress' 是名词，意思是'连衣裙'。例如 'a dress' 指'连衣裙'这一事物，常作主语或宾语。所以问它的中文意思时应选'连衣裙'。",
+      "explanation": "dress 意为“连衣裙”，女装，如 a new dress。",
       "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "'连衣裙'对应的英文单词是？",
+      "stem": "短裙对应的英文单词是？",
       "options": [
-        "dress",
         "skirt",
-        "coat",
-        "sweater"
+        "T-shirt",
+        "shorts",
+        "dress"
       ],
       "correct_index": 0,
-      "explanation": "'连衣裙' 在英语中是名词'dress'。例如 'a dress' 指'连衣裙'这一事物，常作主语或宾语。因此对应的英文单词应选'dress'。",
+      "explanation": "skirt 意为“短裙”，女装，如 a pink skirt。",
       "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "skirt 的中文意思是？",
+      "stem": "T-shirt 的中文意思是？",
       "options": [
-        "外套",
-        "毛衣",
-        "鞋",
-        "裙子"
-      ],
-      "correct_index": 3,
-      "explanation": "'skirt' 是名词，意思是'裙子'。例如 'a skirt' 指'裙子'这一事物，常作主语或宾语。所以问它的中文意思时应选'裙子'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'裙子'对应的英文单词是？",
-      "options": [
-        "coat",
-        "skirt",
-        "sweater",
-        "shoes"
+        "帽子",
+        "T恤衫",
+        "短裤",
+        "袜子"
       ],
       "correct_index": 1,
-      "explanation": "'裙子' 在英语中是名词'skirt'。例如 'a skirt' 指'裙子'这一事物，常作主语或宾语。因此对应的英文单词应选'skirt'。",
+      "explanation": "T-shirt 意为“T恤衫”，常见服装，如 a white T-shirt。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "衬衫对应的英文单词是？",
+      "options": [
+        "jacket",
+        "shirt",
+        "hat",
+        "shorts"
+      ],
+      "correct_index": 1,
+      "explanation": "shirt 意为“衬衫”，常见服装，如 a blue shirt。",
       "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
       "stem": "coat 的中文意思是？",
       "options": [
-        "外套",
-        "毛衣",
-        "鞋",
-        "袜子"
+        "围巾",
+        "连衣裙",
+        "短裤",
+        "外套"
       ],
-      "correct_index": 0,
-      "explanation": "'coat' 是名词，意思是'外套'。例如 'a coat' 指'外套'这一事物，常作主语或宾语。所以问它的中文意思时应选'外套'。",
+      "correct_index": 3,
+      "explanation": "coat 意为“外套”，常见服装，如 a warm coat。",
       "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
-      "stem": "'外套'对应的英文单词是？",
+      "stem": "夹克对应的英文单词是？",
       "options": [
-        "sweater",
-        "shoes",
-        "coat",
-        "socks"
+        "jacket",
+        "skirt",
+        "shorts",
+        "T-shirt"
       ],
-      "correct_index": 2,
-      "explanation": "'外套' 在英语中是名词'coat'。例如 'a coat' 指'外套'这一事物，常作主语或宾语。因此对应的英文单词应选'coat'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "correct_index": 0,
+      "explanation": "jacket 意为“夹克”，常见服装，如 a black jacket。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
     },
     {
       "stem": "sweater 的中文意思是？",
       "options": [
-        "鞋",
+        "夹克",
+        "袜子",
         "毛衣",
-        "袜子",
-        "帽子"
-      ],
-      "correct_index": 1,
-      "explanation": "'sweater' 是名词，意思是'毛衣'。例如 'a sweater' 指'毛衣'这一事物，常作主语或宾语。所以问它的中文意思时应选'毛衣'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'毛衣'对应的英文单词是？",
-      "options": [
-        "shoes",
-        "socks",
-        "hat",
-        "sweater"
-      ],
-      "correct_index": 3,
-      "explanation": "'毛衣' 在英语中是名词'sweater'。例如 'a sweater' 指'毛衣'这一事物，常作主语或宾语。因此对应的英文单词应选'sweater'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "shoes 的中文意思是？",
-      "options": [
-        "袜子",
-        "帽子",
-        "鞋",
-        "衬衫"
+        "裤子"
       ],
       "correct_index": 2,
-      "explanation": "'shoes' 是名词，意思是'鞋'。例如 'a shoes' 指'鞋'这一事物，常作主语或宾语。所以问它的中文意思时应选'鞋'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "explanation": "sweater 意为“毛衣”，保暖服装，如 a red sweater。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
     },
     {
-      "stem": "'鞋'对应的英文单词是？",
+      "stem": "裤子对应的英文单词是？",
       "options": [
-        "shoes",
-        "socks",
-        "hat",
-        "shirt"
+        "shirt",
+        "coat",
+        "dress",
+        "pants"
+      ],
+      "correct_index": 3,
+      "explanation": "pants 意为“裤子”，常见服装，如 long pants。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "shorts 的中文意思是？",
+      "options": [
+        "短裤",
+        "袜子",
+        "连衣裙",
+        "短裙"
       ],
       "correct_index": 0,
-      "explanation": "'鞋' 在英语中是名词'shoes'。例如 'a shoes' 指'鞋'这一事物，常作主语或宾语。因此对应的英文单词应选'shoes'。",
+      "explanation": "shorts 意为“短裤”，常见服装，如 blue shorts。",
       "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "鞋对应的英文单词是？",
+      "options": [
+        "shorts",
+        "shoes",
+        "coat",
+        "sweater"
+      ],
+      "correct_index": 1,
+      "explanation": "shoes 意为“鞋”，常见服饰，如 new shoes。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
       "stem": "socks 的中文意思是？",
       "options": [
-        "帽子",
-        "衬衫",
-        "连衣裙",
-        "袜子"
+        "夹克",
+        "靴子",
+        "袜子",
+        "短裙"
       ],
-      "correct_index": 3,
-      "explanation": "'socks' 是名词，意思是'袜子'。例如 'a socks' 指'袜子'这一事物，常作主语或宾语。所以问它的中文意思时应选'袜子'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
+      "correct_index": 2,
+      "explanation": "socks 意为“袜子”，常见服饰，如 white socks。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
-      "stem": "'袜子'对应的英文单词是？",
+      "stem": "帽子对应的英文单词是？",
       "options": [
+        "shorts",
         "hat",
-        "socks",
-        "shirt",
-        "dress"
+        "skirt",
+        "scarf"
       ],
       "correct_index": 1,
-      "explanation": "'袜子' 在英语中是名词'socks'。例如 'a socks' 指'袜子'这一事物，常作主语或宾语。因此对应的英文单词应选'socks'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
+      "explanation": "hat 意为“帽子”，常见服饰，如 a big hat。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "hat 的中文意思是？",
+      "stem": "scarf 的中文意思是？",
       "options": [
-        "帽子",
-        "衬衫",
-        "连衣裙",
-        "裙子"
-      ],
-      "correct_index": 0,
-      "explanation": "'hat' 是名词，意思是'帽子'。例如 'a hat' 指'帽子'这一事物，常作主语或宾语。所以问它的中文意思时应选'帽子'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'帽子'对应的英文单词是？",
-      "options": [
-        "shirt",
-        "dress",
-        "hat",
-        "skirt"
+        "外套",
+        "毛衣",
+        "围巾",
+        "短裙"
       ],
       "correct_index": 2,
-      "explanation": "'帽子' 在英语中是名词'hat'。例如 'a hat' 指'帽子'这一事物，常作主语或宾语。因此对应的英文单词应选'hat'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "explanation": "scarf 意为“围巾”，保暖服饰，如 a long scarf。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
     },
     {
-      "stem": "Monday 的中文意思是？",
+      "stem": "靴子对应的英文单词是？",
       "options": [
-        "星期二",
-        "星期一",
-        "星期三",
-        "星期四"
+        "scarf",
+        "boots",
+        "shorts",
+        "coat"
       ],
       "correct_index": 1,
-      "explanation": "'Monday' 是名词，意思是'星期一'。例如 'a Monday' 指'星期一'这一事物，常作主语或宾语。所以问它的中文意思时应选'星期一'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
+      "explanation": "boots 意为“靴子”，常见服饰，如 new boots。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级下册"
     },
     {
-      "stem": "'星期一'对应的英文单词是？",
+      "stem": "sunny 的中文意思是？",
       "options": [
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Monday"
-      ],
-      "correct_index": 3,
-      "explanation": "'星期一' 在英语中是名词'Monday'。例如 'a Monday' 指'星期一'这一事物，常作主语或宾语。因此对应的英文单词应选'Monday'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "Tuesday 的中文意思是？",
-      "options": [
-        "星期三",
-        "星期四",
-        "星期二",
-        "星期五"
+        "冬天",
+        "暖和的",
+        "晴朗的",
+        "炎热的"
       ],
       "correct_index": 2,
-      "explanation": "'Tuesday' 是名词，意思是'星期二'。例如 'a Tuesday' 指'星期二'这一事物，常作主语或宾语。所以问它的中文意思时应选'星期二'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
+      "explanation": "sunny 意为“晴朗的”，天气形容词，如 a sunny day。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "'星期二'对应的英文单词是？",
+      "stem": "下雨的对应的英文单词是？",
       "options": [
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "correct_index": 0,
-      "explanation": "'星期二' 在英语中是名词'Tuesday'。例如 'a Tuesday' 指'星期二'这一事物，常作主语或宾语。因此对应的英文单词应选'Tuesday'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "Wednesday 的中文意思是？",
-      "options": [
-        "星期四",
-        "星期五",
-        "星期六",
-        "星期三"
-      ],
-      "correct_index": 3,
-      "explanation": "'Wednesday' 是名词，意思是'星期三'。例如 'a Wednesday' 指'星期三'这一事物，常作主语或宾语。所以问它的中文意思时应选'星期三'。",
-      "difficulty": 5,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'星期三'对应的英文单词是？",
-      "options": [
-        "Thursday",
-        "Wednesday",
-        "Friday",
-        "Saturday"
-      ],
-      "correct_index": 1,
-      "explanation": "'星期三' 在英语中是名词'Wednesday'。例如 'a Wednesday' 指'星期三'这一事物，常作主语或宾语。因此对应的英文单词应选'Wednesday'。",
-      "difficulty": 5,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "Thursday 的中文意思是？",
-      "options": [
-        "星期四",
-        "星期五",
-        "星期六",
-        "星期日"
-      ],
-      "correct_index": 0,
-      "explanation": "'Thursday' 是名词，意思是'星期四'。例如 'a Thursday' 指'星期四'这一事物，常作主语或宾语。所以问它的中文意思时应选'星期四'。",
-      "difficulty": 5,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'星期四'对应的英文单词是？",
-      "options": [
-        "Friday",
-        "Saturday",
-        "Thursday",
-        "Sunday"
-      ],
-      "correct_index": 2,
-      "explanation": "'星期四' 在英语中是名词'Thursday'。例如 'a Thursday' 指'星期四'这一事物，常作主语或宾语。因此对应的英文单词应选'Thursday'。",
-      "difficulty": 5,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "Friday 的中文意思是？",
-      "options": [
-        "星期六",
-        "星期五",
-        "星期日",
-        "星期一"
-      ],
-      "correct_index": 1,
-      "explanation": "'Friday' 是名词，意思是'星期五'。例如 'a Friday' 指'星期五'这一事物，常作主语或宾语。所以问它的中文意思时应选'星期五'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'星期五'对应的英文单词是？",
-      "options": [
-        "Saturday",
-        "Sunday",
-        "Monday",
-        "Friday"
-      ],
-      "correct_index": 3,
-      "explanation": "'星期五' 在英语中是名词'Friday'。例如 'a Friday' 指'星期五'这一事物，常作主语或宾语。因此对应的英文单词应选'Friday'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "Saturday 的中文意思是？",
-      "options": [
-        "星期日",
-        "星期一",
-        "星期六",
-        "星期二"
-      ],
-      "correct_index": 2,
-      "explanation": "'Saturday' 是名词，意思是'星期六'。例如 'a Saturday' 指'星期六'这一事物，常作主语或宾语。所以问它的中文意思时应选'星期六'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'星期六'对应的英文单词是？",
-      "options": [
-        "Saturday",
-        "Sunday",
-        "Monday",
-        "Tuesday"
-      ],
-      "correct_index": 0,
-      "explanation": "'星期六' 在英语中是名词'Saturday'。例如 'a Saturday' 指'星期六'这一事物，常作主语或宾语。因此对应的英文单词应选'Saturday'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "Sunday 的中文意思是？",
-      "options": [
-        "星期一",
-        "星期二",
-        "星期三",
-        "星期日"
-      ],
-      "correct_index": 3,
-      "explanation": "'Sunday' 是名词，意思是'星期日'。例如 'a Sunday' 指'星期日'这一事物，常作主语或宾语。所以问它的中文意思时应选'星期日'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'星期日'对应的英文单词是？",
-      "options": [
-        "Monday",
-        "Sunday",
-        "Tuesday",
-        "Wednesday"
-      ],
-      "correct_index": 1,
-      "explanation": "'星期日' 在英语中是名词'Sunday'。例如 'a Sunday' 指'星期日'这一事物，常作主语或宾语。因此对应的英文单词应选'Sunday'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "spring 的中文意思是？",
-      "options": [
-        "春天",
-        "夏天",
-        "秋天",
-        "冬天"
-      ],
-      "correct_index": 0,
-      "explanation": "'spring' 是名词，意思是'春天'。例如 'a spring' 指'春天'这一事物，常作主语或宾语。所以问它的中文意思时应选'春天'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'春天'对应的英文单词是？",
-      "options": [
-        "summer",
+        "snowy",
+        "cool",
         "autumn",
+        "rainy"
+      ],
+      "correct_index": 3,
+      "explanation": "rainy 意为“下雨的”，天气形容词，如 a rainy day。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "cloudy 的中文意思是？",
+      "options": [
+        "多云的",
+        "炎热的",
+        "夏天",
+        "雨"
+      ],
+      "correct_index": 0,
+      "explanation": "cloudy 意为“多云的”，天气形容词，如 a cloudy sky。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "有风的对应的英文单词是？",
+      "options": [
+        "weather",
+        "snow",
+        "sunny",
+        "windy"
+      ],
+      "correct_index": 3,
+      "explanation": "windy 意为“有风的”，天气形容词，如 a windy day。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "snowy 的中文意思是？",
+      "options": [
+        "冬天",
+        "天气",
+        "下雪的",
+        "晴朗的"
+      ],
+      "correct_index": 2,
+      "explanation": "snowy 意为“下雪的”，天气形容词，如 a snowy day。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "暖和的对应的英文单词是？",
+      "options": [
         "spring",
+        "snowy",
+        "winter",
+        "warm"
+      ],
+      "correct_index": 3,
+      "explanation": "warm 意为“暖和的”，天气形容词，如 warm clothes。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "hot 的中文意思是？",
+      "options": [
+        "炎热的",
+        "暖和的",
+        "春天",
+        "天气"
+      ],
+      "correct_index": 0,
+      "explanation": "hot 意为“炎热的”，天气形容词，如 a hot day。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "凉爽的对应的英文单词是？",
+      "options": [
+        "weather",
+        "warm",
+        "cool",
         "winter"
       ],
       "correct_index": 2,
-      "explanation": "'春天' 在英语中是名词'spring'。例如 'a spring' 指'春天'这一事物，常作主语或宾语。因此对应的英文单词应选'spring'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "explanation": "cool 意为“凉爽的”，天气形容词，如 a cool autumn。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "cold 的中文意思是？",
+      "options": [
+        "夏天",
+        "凉爽的",
+        "寒冷的",
+        "雪"
+      ],
+      "correct_index": 2,
+      "explanation": "cold 意为“寒冷的”，天气形容词，如 a cold winter。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "春天对应的英文单词是？",
+      "options": [
+        "cloudy",
+        "spring",
+        "warm",
+        "snowy"
+      ],
+      "correct_index": 1,
+      "explanation": "spring 意为“春天”，季节，如 in spring。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
       "stem": "summer 的中文意思是？",
       "options": [
-        "秋天",
+        "炎热的",
+        "多云的",
         "夏天",
-        "冬天",
-        "春天"
-      ],
-      "correct_index": 1,
-      "explanation": "'summer' 是名词，意思是'夏天'。例如 'a summer' 指'夏天'这一事物，常作主语或宾语。所以问它的中文意思时应选'夏天'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'夏天'对应的英文单词是？",
-      "options": [
-        "autumn",
-        "winter",
-        "spring",
-        "summer"
-      ],
-      "correct_index": 3,
-      "explanation": "'夏天' 在英语中是名词'summer'。例如 'a summer' 指'夏天'这一事物，常作主语或宾语。因此对应的英文单词应选'summer'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "autumn 的中文意思是？",
-      "options": [
-        "冬天",
-        "春天",
-        "秋天",
-        "夏天"
+        "雪"
       ],
       "correct_index": 2,
-      "explanation": "'autumn' 是名词，意思是'秋天'。例如 'a autumn' 指'秋天'这一事物，常作主语或宾语。所以问它的中文意思时应选'秋天'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
+      "explanation": "summer 意为“夏天”，季节，如 in summer。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "'秋天'对应的英文单词是？",
+      "stem": "秋天对应的英文单词是？",
       "options": [
+        "cloudy",
         "autumn",
-        "winter",
-        "spring",
-        "summer"
+        "windy",
+        "cool"
       ],
-      "correct_index": 0,
-      "explanation": "'秋天' 在英语中是名词'autumn'。例如 'a autumn' 指'秋天'这一事物，常作主语或宾语。因此对应的英文单词应选'autumn'。",
-      "difficulty": 4,
-      "chapter": "四年级",
-      "subject": "英语"
+      "correct_index": 1,
+      "explanation": "autumn 意为“秋天”，季节，如 in autumn。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
       "stem": "winter 的中文意思是？",
       "options": [
+        "冬天",
         "春天",
-        "夏天",
-        "秋天",
-        "冬天"
+        "炎热的",
+        "有风的"
       ],
-      "correct_index": 3,
-      "explanation": "'winter' 是名词，意思是'冬天'。例如 'a winter' 指'冬天'这一事物，常作主语或宾语。所以问它的中文意思时应选'冬天'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "correct_index": 0,
+      "explanation": "winter 意为“冬天”，季节，如 in winter。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "'冬天'对应的英文单词是？",
+      "stem": "天气对应的英文单词是？",
       "options": [
+        "windy",
         "spring",
-        "winter",
-        "summer",
-        "autumn"
+        "weather",
+        "snowy"
+      ],
+      "correct_index": 2,
+      "explanation": "weather 意为“天气”，话题词，如 the weather today。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "rain 的中文意思是？",
+      "options": [
+        "暖和的",
+        "雨",
+        "夏天",
+        "晴朗的"
       ],
       "correct_index": 1,
-      "explanation": "'冬天' 在英语中是名词'winter'。例如 'a winter' 指'冬天'这一事物，常作主语或宾语。因此对应的英文单词应选'winter'。",
+      "explanation": "rain 意为“雨”，天气名词，如 heavy rain。",
       "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "雪对应的英文单词是？",
+      "options": [
+        "autumn",
+        "snow",
+        "sunny",
+        "cold"
+      ],
+      "correct_index": 1,
+      "explanation": "snow 意为“雪”，天气名词，如 white snow。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
       "stem": "Chinese 的中文意思是？",
       "options": [
+        "体育",
         "语文",
-        "英语",
-        "数学",
+        "计算机",
         "音乐"
       ],
-      "correct_index": 0,
-      "explanation": "'Chinese' 是名词，意思是'语文'。例如 'a Chinese' 指'语文'这一事物，常作主语或宾语。所以问它的中文意思时应选'语文'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
+      "correct_index": 1,
+      "explanation": "Chinese 意为“语文”，学科名称，如 a Chinese book。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
-      "stem": "'语文'对应的英文单词是？",
+      "stem": "英语对应的英文单词是？",
       "options": [
+        "science",
+        "geography",
         "English",
-        "math",
-        "Chinese",
-        "music"
+        "PE"
       ],
       "correct_index": 2,
-      "explanation": "'语文' 在英语中是名词'Chinese'。例如 'a Chinese' 指'语文'这一事物，常作主语或宾语。因此对应的英文单词应选'Chinese'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "English 的中文意思是？",
-      "options": [
-        "数学",
-        "英语",
-        "音乐",
-        "美术"
-      ],
-      "correct_index": 1,
-      "explanation": "'English' 是名词，意思是'英语'。例如 'a English' 指'英语'这一事物，常作主语或宾语。所以问它的中文意思时应选'英语'。",
+      "explanation": "English 意为“英语”，学科名称，如 an English class。",
       "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'英语'对应的英文单词是？",
-      "options": [
-        "math",
-        "music",
-        "art",
-        "English"
-      ],
-      "correct_index": 3,
-      "explanation": "'英语' 在英语中是名词'English'。例如 'a English' 指'英语'这一事物，常作主语或宾语。因此对应的英文单词应选'English'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
       "stem": "math 的中文意思是？",
       "options": [
-        "音乐",
-        "美术",
-        "数学",
-        "科学"
-      ],
-      "correct_index": 2,
-      "explanation": "'math' 是名词，意思是'数学'。例如 'a math' 指'数学'这一事物，常作主语或宾语。所以问它的中文意思时应选'数学'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'数学'对应的英文单词是？",
-      "options": [
-        "math",
-        "music",
-        "art",
-        "science"
-      ],
-      "correct_index": 0,
-      "explanation": "'数学' 在英语中是名词'math'。例如 'a math' 指'数学'这一事物，常作主语或宾语。因此对应的英文单词应选'math'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "music 的中文意思是？",
-      "options": [
-        "美术",
-        "科学",
         "语文",
+        "科学",
+        "数学",
         "音乐"
       ],
-      "correct_index": 3,
-      "explanation": "'music' 是名词，意思是'音乐'。例如 'a music' 指'音乐'这一事物，常作主语或宾语。所以问它的中文意思时应选'音乐'。",
+      "correct_index": 2,
+      "explanation": "math 意为“数学”，学科名称，如 a math problem。",
       "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
-      "stem": "'音乐'对应的英文单词是？",
+      "stem": "音乐对应的英文单词是？",
       "options": [
-        "art",
+        "computer",
         "music",
-        "science",
-        "Chinese"
+        "Chinese",
+        "PE"
       ],
       "correct_index": 1,
-      "explanation": "'音乐' 在英语中是名词'music'。例如 'a music' 指'音乐'这一事物，常作主语或宾语。因此对应的英文单词应选'music'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
+      "explanation": "music 意为“音乐”，学科名称，如 a music lesson。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
       "stem": "art 的中文意思是？",
       "options": [
         "美术",
-        "科学",
-        "语文",
-        "英语"
+        "历史",
+        "音乐",
+        "科学"
       ],
       "correct_index": 0,
-      "explanation": "'art' 是名词，意思是'美术'。例如 'a art' 指'美术'这一事物，常作主语或宾语。所以问它的中文意思时应选'美术'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
+      "explanation": "art 意为“美术”，学科名称，如 an art class。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "'美术'对应的英文单词是？",
+      "stem": "体育对应的英文单词是？",
       "options": [
-        "science",
+        "PE",
         "Chinese",
-        "art",
-        "English"
+        "history",
+        "computer"
       ],
-      "correct_index": 2,
-      "explanation": "'美术' 在英语中是名词'art'。例如 'a art' 指'美术'这一事物，常作主语或宾语。因此对应的英文单词应选'art'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
+      "correct_index": 0,
+      "explanation": "PE 意为“体育”，学科名称，如 a PE class。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
     },
     {
       "stem": "science 的中文意思是？",
       "options": [
-        "语文",
+        "美术",
         "科学",
-        "英语",
-        "数学"
+        "体育",
+        "语文"
       ],
       "correct_index": 1,
-      "explanation": "'science' 是名词，意思是'科学'。例如 'a science' 指'科学'这一事物，常作主语或宾语。所以问它的中文意思时应选'科学'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
+      "explanation": "science 意为“科学”，学科名称，如 a science book。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
     },
     {
-      "stem": "'科学'对应的英文单词是？",
+      "stem": "历史对应的英文单词是？",
       "options": [
         "Chinese",
+        "geography",
+        "history",
+        "math"
+      ],
+      "correct_index": 2,
+      "explanation": "history 意为“历史”，学科名称，如 a history class。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级下册"
+    },
+    {
+      "stem": "geography 的中文意思是？",
+      "options": [
+        "英语",
+        "地理",
+        "数学",
+        "音乐"
+      ],
+      "correct_index": 1,
+      "explanation": "geography 意为“地理”，学科名称，如 a geography book。",
+      "difficulty": 8,
+      "subject": "英语",
+      "chapter": "六年级上册"
+    },
+    {
+      "stem": "计算机对应的英文单词是？",
+      "options": [
+        "art",
+        "computer",
         "English",
-        "math",
-        "science"
-      ],
-      "correct_index": 3,
-      "explanation": "'科学' 在英语中是名词'science'。例如 'a science' 指'科学'这一事物，常作主语或宾语。因此对应的英文单词应选'science'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "doctor 的中文意思是？",
-      "options": [
-        "护士",
-        "司机",
-        "医生",
-        "农民"
-      ],
-      "correct_index": 2,
-      "explanation": "'doctor' 是名词，意思是'医生'。例如 'a doctor' 指'医生'这一事物，常作主语或宾语。所以问它的中文意思时应选'医生'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'医生'对应的英文单词是？",
-      "options": [
-        "doctor",
-        "nurse",
-        "driver",
-        "farmer"
-      ],
-      "correct_index": 0,
-      "explanation": "'医生' 在英语中是名词'doctor'。例如 'a doctor' 指'医生'这一事物，常作主语或宾语。因此对应的英文单词应选'doctor'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "nurse 的中文意思是？",
-      "options": [
-        "司机",
-        "农民",
-        "工人",
-        "护士"
-      ],
-      "correct_index": 3,
-      "explanation": "'nurse' 是名词，意思是'护士'。例如 'a nurse' 指'护士'这一事物，常作主语或宾语。所以问它的中文意思时应选'护士'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'护士'对应的英文单词是？",
-      "options": [
-        "driver",
-        "nurse",
-        "farmer",
-        "worker"
+        "math"
       ],
       "correct_index": 1,
-      "explanation": "'护士' 在英语中是名词'nurse'。例如 'a nurse' 指'护士'这一事物，常作主语或宾语。因此对应的英文单词应选'nurse'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "driver 的中文意思是？",
-      "options": [
-        "司机",
-        "农民",
-        "工人",
-        "警察"
-      ],
-      "correct_index": 0,
-      "explanation": "'driver' 是名词，意思是'司机'。例如 'a driver' 指'司机'这一事物，常作主语或宾语。所以问它的中文意思时应选'司机'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'司机'对应的英文单词是？",
-      "options": [
-        "farmer",
-        "worker",
-        "driver",
-        "policeman"
-      ],
-      "correct_index": 2,
-      "explanation": "'司机' 在英语中是名词'driver'。例如 'a driver' 指'司机'这一事物，常作主语或宾语。因此对应的英文单词应选'driver'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "farmer 的中文意思是？",
-      "options": [
-        "工人",
-        "农民",
-        "警察",
-        "厨师"
-      ],
-      "correct_index": 1,
-      "explanation": "'farmer' 是名词，意思是'农民'。例如 'a farmer' 指'农民'这一事物，常作主语或宾语。所以问它的中文意思时应选'农民'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'农民'对应的英文单词是？",
-      "options": [
-        "worker",
-        "policeman",
-        "cook",
-        "farmer"
-      ],
-      "correct_index": 3,
-      "explanation": "'农民' 在英语中是名词'farmer'。例如 'a farmer' 指'农民'这一事物，常作主语或宾语。因此对应的英文单词应选'farmer'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "worker 的中文意思是？",
-      "options": [
-        "警察",
-        "厨师",
-        "工人",
-        "歌手"
-      ],
-      "correct_index": 2,
-      "explanation": "'worker' 是名词，意思是'工人'。例如 'a worker' 指'工人'这一事物，常作主语或宾语。所以问它的中文意思时应选'工人'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'工人'对应的英文单词是？",
-      "options": [
-        "worker",
-        "policeman",
-        "cook",
-        "singer"
-      ],
-      "correct_index": 0,
-      "explanation": "'工人' 在英语中是名词'worker'。例如 'a worker' 指'工人'这一事物，常作主语或宾语。因此对应的英文单词应选'worker'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "policeman 的中文意思是？",
-      "options": [
-        "厨师",
-        "歌手",
-        "医生",
-        "警察"
-      ],
-      "correct_index": 3,
-      "explanation": "'policeman' 是名词，意思是'警察'。例如 'a policeman' 指'警察'这一事物，常作主语或宾语。所以问它的中文意思时应选'警察'。",
+      "explanation": "computer 意为“计算机”，学科或设备词，如 a computer room。",
       "difficulty": 5,
-      "chapter": "五年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "五年级上册"
     },
     {
-      "stem": "'警察'对应的英文单词是？",
+      "stem": "run 的中文意思是？",
       "options": [
-        "cook",
-        "policeman",
-        "singer",
-        "doctor"
-      ],
-      "correct_index": 1,
-      "explanation": "'警察' 在英语中是名词'policeman'。例如 'a policeman' 指'警察'这一事物，常作主语或宾语。因此对应的英文单词应选'policeman'。",
-      "difficulty": 5,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "cook 的中文意思是？",
-      "options": [
-        "厨师",
-        "歌手",
-        "医生",
-        "护士"
-      ],
-      "correct_index": 0,
-      "explanation": "'cook' 是名词，意思是'厨师'。例如 'a cook' 指'厨师'这一事物，常作主语或宾语。所以问它的中文意思时应选'厨师'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'厨师'对应的英文单词是？",
-      "options": [
-        "singer",
-        "doctor",
-        "cook",
-        "nurse"
+        "排球",
+        "唱歌",
+        "跑",
+        "乒乓球"
       ],
       "correct_index": 2,
-      "explanation": "'厨师' 在英语中是名词'cook'。例如 'a cook' 指'厨师'这一事物，常作主语或宾语。因此对应的英文单词应选'cook'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
+      "explanation": "run 意为“跑”，动作词，如 run fast。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
     },
     {
-      "stem": "singer 的中文意思是？",
+      "stem": "跳对应的英文单词是？",
       "options": [
-        "医生",
-        "歌手",
-        "护士",
-        "司机"
+        "football",
+        "jump",
+        "walk",
+        "draw"
       ],
       "correct_index": 1,
-      "explanation": "'singer' 是名词，意思是'歌手'。例如 'a singer' 指'歌手'这一事物，常作主语或宾语。所以问它的中文意思时应选'歌手'。",
-      "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'歌手'对应的英文单词是？",
-      "options": [
-        "doctor",
-        "nurse",
-        "driver",
-        "singer"
-      ],
-      "correct_index": 3,
-      "explanation": "'歌手' 在英语中是名词'singer'。例如 'a singer' 指'歌手'这一事物，常作主语或宾语。因此对应的英文单词应选'singer'。",
-      "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "park 的中文意思是？",
-      "options": [
-        "动物园",
-        "图书馆",
-        "公园",
-        "医院"
-      ],
-      "correct_index": 2,
-      "explanation": "'park' 是名词，意思是'公园'。例如 'a park' 指'公园'这一事物，常作主语或宾语。所以问它的中文意思时应选'公园'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'公园'对应的英文单词是？",
-      "options": [
-        "park",
-        "zoo",
-        "library",
-        "hospital"
-      ],
-      "correct_index": 0,
-      "explanation": "'公园' 在英语中是名词'park'。例如 'a park' 指'公园'这一事物，常作主语或宾语。因此对应的英文单词应选'park'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "zoo 的中文意思是？",
-      "options": [
-        "图书馆",
-        "医院",
-        "超市",
-        "动物园"
-      ],
-      "correct_index": 3,
-      "explanation": "'zoo' 是名词，意思是'动物园'。例如 'a zoo' 指'动物园'这一事物，常作主语或宾语。所以问它的中文意思时应选'动物园'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'动物园'对应的英文单词是？",
-      "options": [
-        "library",
-        "zoo",
-        "hospital",
-        "supermarket"
-      ],
-      "correct_index": 1,
-      "explanation": "'动物园' 在英语中是名词'zoo'。例如 'a zoo' 指'动物园'这一事物，常作主语或宾语。因此对应的英文单词应选'zoo'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "library 的中文意思是？",
-      "options": [
-        "图书馆",
-        "医院",
-        "超市",
-        "餐馆"
-      ],
-      "correct_index": 0,
-      "explanation": "'library' 是名词，意思是'图书馆'。例如 'a library' 指'图书馆'这一事物，常作主语或宾语。所以问它的中文意思时应选'图书馆'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'图书馆'对应的英文单词是？",
-      "options": [
-        "hospital",
-        "supermarket",
-        "library",
-        "restaurant"
-      ],
-      "correct_index": 2,
-      "explanation": "'图书馆' 在英语中是名词'library'。例如 'a library' 指'图书馆'这一事物，常作主语或宾语。因此对应的英文单词应选'library'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "hospital 的中文意思是？",
-      "options": [
-        "超市",
-        "医院",
-        "餐馆",
-        "电影院"
-      ],
-      "correct_index": 1,
-      "explanation": "'hospital' 是名词，意思是'医院'。例如 'a hospital' 指'医院'这一事物，常作主语或宾语。所以问它的中文意思时应选'医院'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'医院'对应的英文单词是？",
-      "options": [
-        "supermarket",
-        "restaurant",
-        "cinema",
-        "hospital"
-      ],
-      "correct_index": 3,
-      "explanation": "'医院' 在英语中是名词'hospital'。例如 'a hospital' 指'医院'这一事物，常作主语或宾语。因此对应的英文单词应选'hospital'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "supermarket 的中文意思是？",
-      "options": [
-        "餐馆",
-        "电影院",
-        "超市",
-        "银行"
-      ],
-      "correct_index": 2,
-      "explanation": "'supermarket' 是名词，意思是'超市'。例如 'a supermarket' 指'超市'这一事物，常作主语或宾语。所以问它的中文意思时应选'超市'。",
-      "difficulty": 5,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'超市'对应的英文单词是？",
-      "options": [
-        "supermarket",
-        "restaurant",
-        "cinema",
-        "bank"
-      ],
-      "correct_index": 0,
-      "explanation": "'超市' 在英语中是名词'supermarket'。例如 'a supermarket' 指'超市'这一事物，常作主语或宾语。因此对应的英文单词应选'supermarket'。",
-      "difficulty": 5,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "restaurant 的中文意思是？",
-      "options": [
-        "电影院",
-        "银行",
-        "公园",
-        "餐馆"
-      ],
-      "correct_index": 3,
-      "explanation": "'restaurant' 是名词，意思是'餐馆'。例如 'a restaurant' 指'餐馆'这一事物，常作主语或宾语。所以问它的中文意思时应选'餐馆'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'餐馆'对应的英文单词是？",
-      "options": [
-        "cinema",
-        "restaurant",
-        "bank",
-        "park"
-      ],
-      "correct_index": 1,
-      "explanation": "'餐馆' 在英语中是名词'restaurant'。例如 'a restaurant' 指'餐馆'这一事物，常作主语或宾语。因此对应的英文单词应选'restaurant'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "cinema 的中文意思是？",
-      "options": [
-        "电影院",
-        "银行",
-        "公园",
-        "动物园"
-      ],
-      "correct_index": 0,
-      "explanation": "'cinema' 是名词，意思是'电影院'。例如 'a cinema' 指'电影院'这一事物，常作主语或宾语。所以问它的中文意思时应选'电影院'。",
-      "difficulty": 4,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'电影院'对应的英文单词是？",
-      "options": [
-        "bank",
-        "park",
-        "cinema",
-        "zoo"
-      ],
-      "correct_index": 2,
-      "explanation": "'电影院' 在英语中是名词'cinema'。例如 'a cinema' 指'电影院'这一事物，常作主语或宾语。因此对应的英文单词应选'cinema'。",
-      "difficulty": 4,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "bank 的中文意思是？",
-      "options": [
-        "公园",
-        "银行",
-        "动物园",
-        "图书馆"
-      ],
-      "correct_index": 1,
-      "explanation": "'bank' 是名词，意思是'银行'。例如 'a bank' 指'银行'这一事物，常作主语或宾语。所以问它的中文意思时应选'银行'。",
-      "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'银行'对应的英文单词是？",
-      "options": [
-        "park",
-        "zoo",
-        "library",
-        "bank"
-      ],
-      "correct_index": 3,
-      "explanation": "'银行' 在英语中是名词'bank'。例如 'a bank' 指'银行'这一事物，常作主语或宾语。因此对应的英文单词应选'bank'。",
-      "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "bus 的中文意思是？",
-      "options": [
-        "小汽车",
-        "自行车",
-        "公共汽车",
-        "火车"
-      ],
-      "correct_index": 2,
-      "explanation": "'bus' 是名词，意思是'公共汽车'。例如 'a bus' 指'公共汽车'这一事物，常作主语或宾语。所以问它的中文意思时应选'公共汽车'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'公共汽车'对应的英文单词是？",
-      "options": [
-        "bus",
-        "car",
-        "bike",
-        "train"
-      ],
-      "correct_index": 0,
-      "explanation": "'公共汽车' 在英语中是名词'bus'。例如 'a bus' 指'公共汽车'这一事物，常作主语或宾语。因此对应的英文单词应选'bus'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "car 的中文意思是？",
-      "options": [
-        "自行车",
-        "火车",
-        "飞机",
-        "小汽车"
-      ],
-      "correct_index": 3,
-      "explanation": "'car' 是名词，意思是'小汽车'。例如 'a car' 指'小汽车'这一事物，常作主语或宾语。所以问它的中文意思时应选'小汽车'。",
-      "difficulty": 2,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'小汽车'对应的英文单词是？",
-      "options": [
-        "bike",
-        "car",
-        "train",
-        "plane"
-      ],
-      "correct_index": 1,
-      "explanation": "'小汽车' 在英语中是名词'car'。例如 'a car' 指'小汽车'这一事物，常作主语或宾语。因此对应的英文单词应选'car'。",
-      "difficulty": 2,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "bike 的中文意思是？",
-      "options": [
-        "自行车",
-        "火车",
-        "飞机",
-        "轮船"
-      ],
-      "correct_index": 0,
-      "explanation": "'bike' 是名词，意思是'自行车'。例如 'a bike' 指'自行车'这一事物，常作主语或宾语。所以问它的中文意思时应选'自行车'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'自行车'对应的英文单词是？",
-      "options": [
-        "train",
-        "plane",
-        "bike",
-        "ship"
-      ],
-      "correct_index": 2,
-      "explanation": "'自行车' 在英语中是名词'bike'。例如 'a bike' 指'自行车'这一事物，常作主语或宾语。因此对应的英文单词应选'bike'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "train 的中文意思是？",
-      "options": [
-        "飞机",
-        "火车",
-        "轮船",
-        "地铁"
-      ],
-      "correct_index": 1,
-      "explanation": "'train' 是名词，意思是'火车'。例如 'a train' 指'火车'这一事物，常作主语或宾语。所以问它的中文意思时应选'火车'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'火车'对应的英文单词是？",
-      "options": [
-        "plane",
-        "ship",
-        "subway",
-        "train"
-      ],
-      "correct_index": 3,
-      "explanation": "'火车' 在英语中是名词'train'。例如 'a train' 指'火车'这一事物，常作主语或宾语。因此对应的英文单词应选'train'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "plane 的中文意思是？",
-      "options": [
-        "轮船",
-        "地铁",
-        "飞机",
-        "出租车"
-      ],
-      "correct_index": 2,
-      "explanation": "'plane' 是名词，意思是'飞机'。例如 'a plane' 指'飞机'这一事物，常作主语或宾语。所以问它的中文意思时应选'飞机'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'飞机'对应的英文单词是？",
-      "options": [
-        "plane",
-        "ship",
-        "subway",
-        "taxi"
-      ],
-      "correct_index": 0,
-      "explanation": "'飞机' 在英语中是名词'plane'。例如 'a plane' 指'飞机'这一事物，常作主语或宾语。因此对应的英文单词应选'plane'。",
-      "difficulty": 3,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "ship 的中文意思是？",
-      "options": [
-        "地铁",
-        "出租车",
-        "公共汽车",
-        "轮船"
-      ],
-      "correct_index": 3,
-      "explanation": "'ship' 是名词，意思是'轮船'。例如 'a ship' 指'轮船'这一事物，常作主语或宾语。所以问它的中文意思时应选'轮船'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'轮船'对应的英文单词是？",
-      "options": [
-        "subway",
-        "ship",
-        "taxi",
-        "bus"
-      ],
-      "correct_index": 1,
-      "explanation": "'轮船' 在英语中是名词'ship'。例如 'a ship' 指'轮船'这一事物，常作主语或宾语。因此对应的英文单词应选'ship'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "subway 的中文意思是？",
-      "options": [
-        "地铁",
-        "出租车",
-        "公共汽车",
-        "小汽车"
-      ],
-      "correct_index": 0,
-      "explanation": "'subway' 是名词，意思是'地铁'。例如 'a subway' 指'地铁'这一事物，常作主语或宾语。所以问它的中文意思时应选'地铁'。",
-      "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'地铁'对应的英文单词是？",
-      "options": [
-        "taxi",
-        "bus",
-        "subway",
-        "car"
-      ],
-      "correct_index": 2,
-      "explanation": "'地铁' 在英语中是名词'subway'。例如 'a subway' 指'地铁'这一事物，常作主语或宾语。因此对应的英文单词应选'subway'。",
-      "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "taxi 的中文意思是？",
-      "options": [
-        "公共汽车",
-        "出租车",
-        "小汽车",
-        "自行车"
-      ],
-      "correct_index": 1,
-      "explanation": "'taxi' 是名词，意思是'出租车'。例如 'a taxi' 指'出租车'这一事物，常作主语或宾语。所以问它的中文意思时应选'出租车'。",
-      "difficulty": 4,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'出租车'对应的英文单词是？",
-      "options": [
-        "bus",
-        "car",
-        "bike",
-        "taxi"
-      ],
-      "correct_index": 3,
-      "explanation": "'出租车' 在英语中是名词'taxi'。例如 'a taxi' 指'出租车'这一事物，常作主语或宾语。因此对应的英文单词应选'taxi'。",
-      "difficulty": 4,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "eat 的中文意思是？",
-      "options": [
-        "喝",
-        "睡觉",
-        "吃",
-        "读"
-      ],
-      "correct_index": 2,
-      "explanation": "'eat' 是动词，意思是'吃'。例如 'I eat every day' 意为'我每天吃'，在句中作谓语。所以问它的中文意思时应选'吃'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'吃'对应的英文单词是？",
-      "options": [
-        "eat",
-        "drink",
-        "sleep",
-        "read"
-      ],
-      "correct_index": 0,
-      "explanation": "'吃' 在英语中是动词'eat'。例如 'I eat every day' 意为'我每天吃'，在句中作谓语。因此对应的英文单词应选'eat'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "drink 的中文意思是？",
-      "options": [
-        "睡觉",
-        "读",
-        "写",
-        "喝"
-      ],
-      "correct_index": 3,
-      "explanation": "'drink' 是动词，意思是'喝'。例如 'I drink every day' 意为'我每天喝'，在句中作谓语。所以问它的中文意思时应选'喝'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'喝'对应的英文单词是？",
-      "options": [
-        "sleep",
-        "drink",
-        "read",
-        "write"
-      ],
-      "correct_index": 1,
-      "explanation": "'喝' 在英语中是动词'drink'。例如 'I drink every day' 意为'我每天喝'，在句中作谓语。因此对应的英文单词应选'drink'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "sleep 的中文意思是？",
-      "options": [
-        "睡觉",
-        "读",
-        "写",
-        "玩"
-      ],
-      "correct_index": 0,
-      "explanation": "'sleep' 是动词，意思是'睡觉'。例如 'I sleep every day' 意为'我每天睡觉'，在句中作谓语。所以问它的中文意思时应选'睡觉'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'睡觉'对应的英文单词是？",
-      "options": [
-        "read",
-        "write",
-        "sleep",
-        "play"
-      ],
-      "correct_index": 2,
-      "explanation": "'睡觉' 在英语中是动词'sleep'。例如 'I sleep every day' 意为'我每天睡觉'，在句中作谓语。因此对应的英文单词应选'sleep'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "read 的中文意思是？",
-      "options": [
-        "写",
-        "读",
-        "玩",
-        "喜欢"
-      ],
-      "correct_index": 1,
-      "explanation": "'read' 是动词，意思是'读'。例如 'I read every day' 意为'我每天读'，在句中作谓语。所以问它的中文意思时应选'读'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'读'对应的英文单词是？",
-      "options": [
-        "write",
-        "play",
-        "like",
-        "read"
-      ],
-      "correct_index": 3,
-      "explanation": "'读' 在英语中是动词'read'。例如 'I read every day' 意为'我每天读'，在句中作谓语。因此对应的英文单词应选'read'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "write 的中文意思是？",
-      "options": [
-        "玩",
-        "喜欢",
-        "写",
-        "去"
-      ],
-      "correct_index": 2,
-      "explanation": "'write' 是动词，意思是'写'。例如 'I write every day' 意为'我每天写'，在句中作谓语。所以问它的中文意思时应选'写'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'写'对应的英文单词是？",
-      "options": [
-        "write",
-        "play",
-        "like",
-        "go"
-      ],
-      "correct_index": 0,
-      "explanation": "'写' 在英语中是动词'write'。例如 'I write every day' 意为'我每天写'，在句中作谓语。因此对应的英文单词应选'write'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "play 的中文意思是？",
-      "options": [
-        "喜欢",
-        "去",
-        "来",
-        "玩"
-      ],
-      "correct_index": 3,
-      "explanation": "'play' 是动词，意思是'玩'。例如 'I play every day' 意为'我每天玩'，在句中作谓语。所以问它的中文意思时应选'玩'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'玩'对应的英文单词是？",
-      "options": [
-        "like",
-        "play",
-        "go",
-        "come"
-      ],
-      "correct_index": 1,
-      "explanation": "'玩' 在英语中是动词'play'。例如 'I play every day' 意为'我每天玩'，在句中作谓语。因此对应的英文单词应选'play'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "like 的中文意思是？",
-      "options": [
-        "喜欢",
-        "去",
-        "来",
-        "看见"
-      ],
-      "correct_index": 0,
-      "explanation": "'like' 是动词，意思是'喜欢'。例如 'I like every day' 意为'我每天喜欢'，在句中作谓语。所以问它的中文意思时应选'喜欢'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'喜欢'对应的英文单词是？",
-      "options": [
-        "go",
-        "come",
-        "like",
-        "see"
-      ],
-      "correct_index": 2,
-      "explanation": "'喜欢' 在英语中是动词'like'。例如 'I like every day' 意为'我每天喜欢'，在句中作谓语。因此对应的英文单词应选'like'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "go 的中文意思是？",
-      "options": [
-        "来",
-        "去",
-        "看见",
-        "游泳"
-      ],
-      "correct_index": 1,
-      "explanation": "'go' 是动词，意思是'去'。例如 'I go every day' 意为'我每天去'，在句中作谓语。所以问它的中文意思时应选'去'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'去'对应的英文单词是？",
-      "options": [
-        "come",
-        "see",
-        "swim",
-        "go"
-      ],
-      "correct_index": 3,
-      "explanation": "'去' 在英语中是动词'go'。例如 'I go every day' 意为'我每天去'，在句中作谓语。因此对应的英文单词应选'go'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "come 的中文意思是？",
-      "options": [
-        "看见",
-        "游泳",
-        "来",
-        "跑步"
-      ],
-      "correct_index": 2,
-      "explanation": "'come' 是动词，意思是'来'。例如 'I come every day' 意为'我每天来'，在句中作谓语。所以问它的中文意思时应选'来'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'来'对应的英文单词是？",
-      "options": [
-        "come",
-        "see",
-        "swim",
-        "run"
-      ],
-      "correct_index": 0,
-      "explanation": "'来' 在英语中是动词'come'。例如 'I come every day' 意为'我每天来'，在句中作谓语。因此对应的英文单词应选'come'。",
-      "difficulty": 2,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "see 的中文意思是？",
-      "options": [
-        "游泳",
-        "跑步",
-        "吃",
-        "看见"
-      ],
-      "correct_index": 3,
-      "explanation": "'see' 是动词，意思是'看见'。例如 'I see every day' 意为'我每天看见'，在句中作谓语。所以问它的中文意思时应选'看见'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'看见'对应的英文单词是？",
-      "options": [
-        "swim",
-        "see",
-        "run",
-        "eat"
-      ],
-      "correct_index": 1,
-      "explanation": "'看见' 在英语中是动词'see'。例如 'I see every day' 意为'我每天看见'，在句中作谓语。因此对应的英文单词应选'see'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "explanation": "jump 意为“跳”，动作词，如 jump high。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
     },
     {
       "stem": "swim 的中文意思是？",
       "options": [
         "游泳",
-        "跑步",
+        "骑",
+        "棒球",
+        "读"
+      ],
+      "correct_index": 0,
+      "explanation": "swim 意为“游泳”，动作词，如 swim in the sea。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "足球对应的英文单词是？",
+      "options": [
+        "sing",
+        "tennis",
+        "read",
+        "football"
+      ],
+      "correct_index": 3,
+      "explanation": "football 意为“足球”，球类运动，如 play football。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "basketball 的中文意思是？",
+      "options": [
+        "篮球",
+        "跳",
+        "爬",
+        "读"
+      ],
+      "correct_index": 0,
+      "explanation": "basketball 意为“篮球”，球类运动，如 play basketball。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "排球对应的英文单词是？",
+      "options": [
+        "tennis",
+        "volleyball",
+        "read",
+        "ride"
+      ],
+      "correct_index": 1,
+      "explanation": "volleyball 意为“排球”，球类运动，如 play volleyball。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "baseball 的中文意思是？",
+      "options": [
+        "跳",
+        "棒球",
+        "跳舞",
+        "跑"
+      ],
+      "correct_index": 1,
+      "explanation": "baseball 意为“棒球”，球类运动，如 play baseball。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级下册"
+    },
+    {
+      "stem": "乒乓球对应的英文单词是？",
+      "options": [
+        "football",
+        "read",
+        "ping-pong",
+        "sing"
+      ],
+      "correct_index": 2,
+      "explanation": "ping-pong 意为“乒乓球”，球类运动，如 play ping-pong。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "tennis 的中文意思是？",
+      "options": [
+        "网球",
+        "排球",
+        "跳舞",
+        "唱歌"
+      ],
+      "correct_index": 0,
+      "explanation": "tennis 意为“网球”，球类运动，如 play tennis。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "骑对应的英文单词是？",
+      "options": [
+        "baseball",
+        "ride",
+        "walk",
+        "tennis"
+      ],
+      "correct_index": 1,
+      "explanation": "ride 意为“骑”，动作词，如 ride a bike。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "walk 的中文意思是？",
+      "options": [
+        "走",
+        "读",
+        "跑",
+        "网球"
+      ],
+      "correct_index": 0,
+      "explanation": "walk 意为“走”，动作词，如 walk to school。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "爬对应的英文单词是？",
+      "options": [
+        "dance",
+        "ride",
+        "climb",
+        "read"
+      ],
+      "correct_index": 2,
+      "explanation": "climb 意为“爬”，动作词，如 climb a hill。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "dance 的中文意思是？",
+      "options": [
+        "唱歌",
+        "网球",
+        "走",
+        "跳舞"
+      ],
+      "correct_index": 3,
+      "explanation": "dance 意为“跳舞”，动作词，如 dance well。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "唱歌对应的英文单词是？",
+      "options": [
+        "dance",
+        "swim",
+        "tennis",
+        "sing"
+      ],
+      "correct_index": 3,
+      "explanation": "sing 意为“唱歌”，动作词，如 sing a song。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "draw 的中文意思是？",
+      "options": [
+        "跳",
+        "走",
+        "画画",
+        "唱歌"
+      ],
+      "correct_index": 2,
+      "explanation": "draw 意为“画画”，动作词，如 draw a picture。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "读对应的英文单词是？",
+      "options": [
+        "baseball",
+        "read",
+        "sing",
+        "football"
+      ],
+      "correct_index": 1,
+      "explanation": "read 意为“读”，动作词，如 read a book。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "bus 的中文意思是？",
+      "options": [
+        "小汽车",
+        "机场",
+        "火车",
+        "公共汽车"
+      ],
+      "correct_index": 3,
+      "explanation": "bus 意为“公共汽车”，交通工具，如 take a bus。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "小汽车对应的英文单词是？",
+      "options": [
+        "truck",
+        "bus",
+        "car",
+        "station"
+      ],
+      "correct_index": 2,
+      "explanation": "car 意为“小汽车”，交通工具，如 a new car。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "taxi 的中文意思是？",
+      "options": [
+        "轮船",
+        "公共汽车",
+        "出租车",
+        "小汽车"
+      ],
+      "correct_index": 2,
+      "explanation": "taxi 意为“出租车”，交通工具，如 take a taxi。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "火车对应的英文单词是？",
+      "options": [
+        "train",
+        "subway",
+        "truck",
+        "car"
+      ],
+      "correct_index": 0,
+      "explanation": "train 意为“火车”，交通工具，如 by train。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "plane 的中文意思是？",
+      "options": [
+        "轮船",
+        "小汽车",
+        "车站",
+        "飞机"
+      ],
+      "correct_index": 3,
+      "explanation": "plane 意为“飞机”，交通工具，如 by plane。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "轮船对应的英文单词是？",
+      "options": [
+        "station",
+        "taxi",
+        "boat",
+        "ship"
+      ],
+      "correct_index": 3,
+      "explanation": "ship 意为“轮船”，交通工具，如 a big ship。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "boat 的中文意思是？",
+      "options": [
+        "小船",
+        "出租车",
+        "公共汽车",
+        "车站"
+      ],
+      "correct_index": 0,
+      "explanation": "boat 意为“小船”，交通工具，如 a small boat。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "地铁对应的英文单词是？",
+      "options": [
+        "plane",
+        "bus",
+        "ship",
+        "subway"
+      ],
+      "correct_index": 3,
+      "explanation": "subway 意为“地铁”，交通工具，如 take the subway。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "motorbike 的中文意思是？",
+      "options": [
+        "飞机",
+        "机场",
+        "摩托车",
+        "小船"
+      ],
+      "correct_index": 2,
+      "explanation": "motorbike 意为“摩托车”，交通工具，如 ride a motorbike。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级下册"
+    },
+    {
+      "stem": "卡车对应的英文单词是？",
+      "options": [
+        "plane",
+        "station",
+        "subway",
+        "truck"
+      ],
+      "correct_index": 3,
+      "explanation": "truck 意为“卡车”，交通工具，如 a big truck。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "airport 的中文意思是？",
+      "options": [
+        "摩托车",
+        "机场",
+        "小汽车",
+        "小船"
+      ],
+      "correct_index": 1,
+      "explanation": "airport 意为“机场”，交通场所，如 at the airport。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "六年级上册"
+    },
+    {
+      "stem": "车站对应的英文单词是？",
+      "options": [
+        "station",
+        "ship",
+        "plane",
+        "truck"
+      ],
+      "correct_index": 0,
+      "explanation": "station 意为“车站”，交通场所，如 at the station。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级下册"
+    },
+    {
+      "stem": "morning 的中文意思是？",
+      "options": [
+        "星期",
+        "早晨",
+        "年",
+        "晚餐"
+      ],
+      "correct_index": 1,
+      "explanation": "morning 意为“早晨”，时间词，如 in the morning。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "下午对应的英文单词是？",
+      "options": [
+        "hour",
+        "dinner",
+        "afternoon",
+        "yesterday"
+      ],
+      "correct_index": 2,
+      "explanation": "afternoon 意为“下午”，时间词，如 in the afternoon。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "evening 的中文意思是？",
+      "options": [
+        "晚餐",
+        "年",
+        "傍晚",
+        "下午"
+      ],
+      "correct_index": 2,
+      "explanation": "evening 意为“傍晚”，时间词，如 in the evening。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "夜晚对应的英文单词是？",
+      "options": [
+        "morning",
+        "week",
+        "today",
+        "night"
+      ],
+      "correct_index": 3,
+      "explanation": "night 意为“夜晚”，时间词，如 at night。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "today 的中文意思是？",
+      "options": [
+        "早晨",
+        "傍晚",
+        "分钟",
+        "今天"
+      ],
+      "correct_index": 3,
+      "explanation": "today 意为“今天”，时间词，如 today's weather。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "明天对应的英文单词是？",
+      "options": [
+        "afternoon",
+        "morning",
+        "minute",
+        "tomorrow"
+      ],
+      "correct_index": 3,
+      "explanation": "tomorrow 意为“明天”，时间词，如 see you tomorrow。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "yesterday 的中文意思是？",
+      "options": [
+        "小时",
+        "昨天",
+        "星期",
+        "分钟"
+      ],
+      "correct_index": 1,
+      "explanation": "yesterday 意为“昨天”，时间词，如 yesterday morning。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "星期对应的英文单词是？",
+      "options": [
+        "tomorrow",
+        "month",
+        "week",
+        "afternoon"
+      ],
+      "correct_index": 2,
+      "explanation": "week 意为“星期”，时间词，如 a busy week。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "month 的中文意思是？",
+      "options": [
+        "早晨",
+        "月份",
+        "傍晚",
+        "年"
+      ],
+      "correct_index": 1,
+      "explanation": "month 意为“月份”，时间词，如 this month。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "年对应的英文单词是？",
+      "options": [
+        "morning",
+        "tomorrow",
+        "yesterday",
+        "year"
+      ],
+      "correct_index": 3,
+      "explanation": "year 意为“年”，时间词，如 a new year。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "hour 的中文意思是？",
+      "options": [
+        "年",
+        "小时",
+        "傍晚",
+        "晚餐"
+      ],
+      "correct_index": 1,
+      "explanation": "hour 意为“小时”，时间单位，如 an hour。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "分钟对应的英文单词是？",
+      "options": [
+        "year",
+        "today",
+        "minute",
+        "yesterday"
+      ],
+      "correct_index": 2,
+      "explanation": "minute 意为“分钟”，时间单位，如 ten minutes。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "breakfast 的中文意思是？",
+      "options": [
+        "小时",
+        "月份",
+        "早餐",
+        "年"
+      ],
+      "correct_index": 2,
+      "explanation": "breakfast 意为“早餐”，三餐，如 have breakfast。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "晚餐对应的英文单词是？",
+      "options": [
+        "today",
+        "evening",
+        "tomorrow",
+        "dinner"
+      ],
+      "correct_index": 3,
+      "explanation": "dinner 意为“晚餐”，三餐，如 have dinner。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "teacher 的中文意思是？",
+      "options": [
+        "教师",
+        "厨师",
+        "司机",
+        "工人"
+      ],
+      "correct_index": 0,
+      "explanation": "teacher 意为“教师”，职业，如 a good teacher。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "学生对应的英文单词是？",
+      "options": [
+        "farmer",
+        "student",
+        "nurse",
+        "teacher"
+      ],
+      "correct_index": 1,
+      "explanation": "student 意为“学生”，身份词，如 a new student。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "doctor 的中文意思是？",
+      "options": [
+        "医生",
+        "警察",
+        "工程师",
+        "科学家"
+      ],
+      "correct_index": 0,
+      "explanation": "doctor 意为“医生”，职业，如 a kind doctor。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "护士对应的英文单词是？",
+      "options": [
+        "nurse",
+        "driver",
+        "student",
+        "policeman"
+      ],
+      "correct_index": 0,
+      "explanation": "nurse 意为“护士”，职业，如 a busy nurse。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "driver 的中文意思是？",
+      "options": [
+        "警察",
+        "司机",
+        "厨师",
+        "工程师"
+      ],
+      "correct_index": 1,
+      "explanation": "driver 意为“司机”，职业，如 a careful driver。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "农民对应的英文单词是？",
+      "options": [
+        "driver",
+        "student",
+        "farmer",
+        "worker"
+      ],
+      "correct_index": 2,
+      "explanation": "farmer 意为“农民”，职业，如 a hard-working farmer。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "worker 的中文意思是？",
+      "options": [
+        "工人",
+        "警察",
+        "工程师",
+        "护士"
+      ],
+      "correct_index": 0,
+      "explanation": "worker 意为“工人”，职业，如 a factory worker。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "厨师对应的英文单词是？",
+      "options": [
+        "student",
+        "cook",
+        "policeman",
+        "farmer"
+      ],
+      "correct_index": 1,
+      "explanation": "cook 意为“厨师”，职业，如 a good cook。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "policeman 的中文意思是？",
+      "options": [
+        "警察",
+        "科学家",
+        "工人",
+        "护士"
+      ],
+      "correct_index": 0,
+      "explanation": "policeman 意为“警察”，职业，如 a brave policeman。",
+      "difficulty": 7,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "工程师对应的英文单词是？",
+      "options": [
+        "worker",
+        "engineer",
+        "cook",
+        "nurse"
+      ],
+      "correct_index": 1,
+      "explanation": "engineer 意为“工程师”，职业，如 a clever engineer。",
+      "difficulty": 8,
+      "subject": "英语",
+      "chapter": "五年级下册"
+    },
+    {
+      "stem": "scientist 的中文意思是？",
+      "options": [
+        "艺术家",
+        "医生",
+        "科学家",
+        "工人"
+      ],
+      "correct_index": 2,
+      "explanation": "scientist 意为“科学家”，职业，如 a famous scientist。",
+      "difficulty": 9,
+      "subject": "英语",
+      "chapter": "六年级上册"
+    },
+    {
+      "stem": "艺术家对应的英文单词是？",
+      "options": [
+        "cook",
+        "nurse",
+        "policeman",
+        "artist"
+      ],
+      "correct_index": 3,
+      "explanation": "artist 意为“艺术家”，职业，如 a great artist。",
+      "difficulty": 10,
+      "subject": "英语",
+      "chapter": "六年级下册"
+    },
+    {
+      "stem": "home 的中文意思是？",
+      "options": [
+        "操场",
+        "学校",
+        "家",
+        "房子"
+      ],
+      "correct_index": 2,
+      "explanation": "home 意为“家”，生活场所，如 go home。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "房子对应的英文单词是？",
+      "options": [
+        "house",
+        "park",
+        "hospital",
+        "zoo"
+      ],
+      "correct_index": 0,
+      "explanation": "house 意为“房子”，建筑，如 a big house。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "school 的中文意思是？",
+      "options": [
+        "房子",
+        "学校",
+        "医院",
+        "公园"
+      ],
+      "correct_index": 1,
+      "explanation": "school 意为“学校”，学习场所，如 at school。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "公园对应的英文单词是？",
+      "options": [
+        "school",
+        "library",
+        "hospital",
+        "park"
+      ],
+      "correct_index": 3,
+      "explanation": "park 意为“公园”，休闲场所，如 in the park。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "zoo 的中文意思是？",
+      "options": [
+        "家",
+        "动物园",
+        "农场",
+        "电影院"
+      ],
+      "correct_index": 1,
+      "explanation": "zoo 意为“动物园”，游玩场所，如 go to the zoo。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "商店对应的英文单词是？",
+      "options": [
+        "shop",
+        "hospital",
+        "village",
+        "cinema"
+      ],
+      "correct_index": 0,
+      "explanation": "shop 意为“商店”，购物场所，如 a small shop。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "hospital 的中文意思是？",
+      "options": [
+        "房子",
+        "餐馆",
+        "医院",
+        "操场"
+      ],
+      "correct_index": 2,
+      "explanation": "hospital 意为“医院”，公共场所，如 a big hospital。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "银行对应的英文单词是？",
+      "options": [
+        "bank",
+        "farm",
+        "park",
+        "village"
+      ],
+      "correct_index": 0,
+      "explanation": "bank 意为“银行”，公共场所，如 near the bank。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "library 的中文意思是？",
+      "options": [
+        "动物园",
+        "图书馆",
+        "医院",
+        "银行"
+      ],
+      "correct_index": 1,
+      "explanation": "library 意为“图书馆”，学习场所，如 in the library。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "操场对应的英文单词是？",
+      "options": [
+        "park",
+        "playground",
+        "school",
+        "bank"
+      ],
+      "correct_index": 1,
+      "explanation": "playground 意为“操场”，学校场所，如 on the playground。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "cinema 的中文意思是？",
+      "options": [
+        "公园",
+        "农场",
+        "电影院",
+        "动物园"
+      ],
+      "correct_index": 2,
+      "explanation": "cinema 意为“电影院”，娱乐场所，如 at the cinema。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "餐馆对应的英文单词是？",
+      "options": [
+        "restaurant",
+        "library",
+        "bank",
+        "playground"
+      ],
+      "correct_index": 0,
+      "explanation": "restaurant 意为“餐馆”，就餐场所，如 a Chinese restaurant。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "五年级下册"
+    },
+    {
+      "stem": "farm 的中文意思是？",
+      "options": [
+        "农场",
+        "图书馆",
+        "商店",
+        "房子"
+      ],
+      "correct_index": 0,
+      "explanation": "farm 意为“农场”，场所，如 on the farm。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "村庄对应的英文单词是？",
+      "options": [
+        "farm",
+        "park",
+        "home",
+        "village"
+      ],
+      "correct_index": 3,
+      "explanation": "village 意为“村庄”，居住地，如 a small village。",
+      "difficulty": 6,
+      "subject": "英语",
+      "chapter": "六年级上册"
+    },
+    {
+      "stem": "mountain 的中文意思是？",
+      "options": [
+        "星星",
+        "月亮",
+        "山",
+        "大海"
+      ],
+      "correct_index": 2,
+      "explanation": "mountain 意为“山”，自然景观，如 a high mountain。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "河流对应的英文单词是？",
+      "options": [
+        "lake",
+        "river",
+        "sun",
+        "grass"
+      ],
+      "correct_index": 1,
+      "explanation": "river 意为“河流”，自然景观，如 a long river。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "sea 的中文意思是？",
+      "options": [
+        "花",
+        "草",
+        "树",
+        "大海"
+      ],
+      "correct_index": 3,
+      "explanation": "sea 意为“大海”，自然景观，如 the blue sea。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "湖泊对应的英文单词是？",
+      "options": [
+        "river",
+        "sun",
+        "lake",
+        "sky"
+      ],
+      "correct_index": 2,
+      "explanation": "lake 意为“湖泊”，自然景观，如 a big lake。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "forest 的中文意思是？",
+      "options": [
+        "森林",
+        "草",
+        "月亮",
+        "田地"
+      ],
+      "correct_index": 0,
+      "explanation": "forest 意为“森林”，自然景观，如 a thick forest。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "树对应的英文单词是？",
+      "options": [
+        "flower",
+        "beach",
+        "tree",
+        "sky"
+      ],
+      "correct_index": 2,
+      "explanation": "tree 意为“树”，植物，如 a tall tree。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "flower 的中文意思是？",
+      "options": [
+        "太阳",
+        "花",
+        "天空",
+        "叶子"
+      ],
+      "correct_index": 1,
+      "explanation": "flower 意为“花”，植物，如 a beautiful flower。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "草对应的英文单词是？",
+      "options": [
+        "sea",
+        "grass",
+        "field",
+        "lake"
+      ],
+      "correct_index": 1,
+      "explanation": "grass 意为“草”，植物，如 green grass。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "leaf 的中文意思是？",
+      "options": [
+        "湖泊",
+        "海滩",
+        "月亮",
+        "叶子"
+      ],
+      "correct_index": 3,
+      "explanation": "leaf 意为“叶子”，植物部分，如 a green leaf。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "天空对应的英文单词是？",
+      "options": [
+        "moon",
+        "sea",
+        "forest",
+        "sky"
+      ],
+      "correct_index": 3,
+      "explanation": "sky 意为“天空”，自然景观，如 the blue sky。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "star 的中文意思是？",
+      "options": [
+        "太阳",
+        "星星",
+        "大海",
+        "湖泊"
+      ],
+      "correct_index": 1,
+      "explanation": "star 意为“星星”，天体，如 many stars。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "月亮对应的英文单词是？",
+      "options": [
+        "moon",
+        "sea",
+        "tree",
+        "lake"
+      ],
+      "correct_index": 0,
+      "explanation": "moon 意为“月亮”，天体，如 the bright moon。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "sun 的中文意思是？",
+      "options": [
+        "树",
+        "湖泊",
+        "花",
+        "太阳"
+      ],
+      "correct_index": 3,
+      "explanation": "sun 意为“太阳”，天体，如 the hot sun。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "田地对应的英文单词是？",
+      "options": [
+        "mountain",
+        "field",
+        "leaf",
+        "star"
+      ],
+      "correct_index": 1,
+      "explanation": "field 意为“田地”，农田，如 a green field。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "beach 的中文意思是？",
+      "options": [
+        "树",
+        "叶子",
+        "海滩",
+        "草"
+      ],
+      "correct_index": 2,
+      "explanation": "beach 意为“海滩”，自然景观，如 on the beach。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级下册"
+    },
+    {
+      "stem": "岛屿对应的英文单词是？",
+      "options": [
+        "field",
+        "beach",
+        "mountain",
+        "island"
+      ],
+      "correct_index": 3,
+      "explanation": "island 意为“岛屿”，自然景观，如 a small island。",
+      "difficulty": 9,
+      "subject": "英语",
+      "chapter": "六年级下册"
+    },
+    {
+      "stem": "happy 的中文意思是？",
+      "options": [
+        "饥饿的",
+        "高兴的",
+        "长的",
+        "胖的"
+      ],
+      "correct_index": 1,
+      "explanation": "happy 意为“高兴的”，情绪形容词，如 a happy child。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "悲伤的对应的英文单词是？",
+      "options": [
+        "hungry",
+        "sad",
+        "tall",
+        "cute"
+      ],
+      "correct_index": 1,
+      "explanation": "sad 意为“悲伤的”，情绪形容词，如 a sad story。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "angry 的中文意思是？",
+      "options": [
+        "生气的",
+        "瘦的",
+        "高兴的",
+        "旧的"
+      ],
+      "correct_index": 0,
+      "explanation": "angry 意为“生气的”，情绪形容词，如 an angry man。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "疲倦的对应的英文单词是？",
+      "options": [
+        "short",
+        "hungry",
+        "tired",
+        "angry"
+      ],
+      "correct_index": 2,
+      "explanation": "tired 意为“疲倦的”，状态形容词，如 a tired worker。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "hungry 的中文意思是？",
+      "options": [
+        "饥饿的",
+        "长的",
+        "短的",
+        "聪明的"
+      ],
+      "correct_index": 0,
+      "explanation": "hungry 意为“饥饿的”，状态形容词，如 a hungry cat。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "口渴的对应的英文单词是？",
+      "options": [
+        "happy",
+        "tired",
+        "thirsty",
+        "tall"
+      ],
+      "correct_index": 2,
+      "explanation": "thirsty 意为“口渴的”，状态形容词，如 a thirsty boy。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "big 的中文意思是？",
+      "options": [
+        "大的",
+        "高的",
+        "疲倦的",
+        "高兴的"
+      ],
+      "correct_index": 0,
+      "explanation": "big 意为“大的”，大小形容词，如 a big bag。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级上册"
+    },
+    {
+      "stem": "小的对应的英文单词是？",
+      "options": [
+        "tired",
+        "small",
+        "thin",
+        "sad"
+      ],
+      "correct_index": 1,
+      "explanation": "small 意为“小的”，大小形容词，如 a small dog。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级上册"
+    },
+    {
+      "stem": "long 的中文意思是？",
+      "options": [
+        "长的",
+        "胖的",
+        "可爱的",
+        "短的"
+      ],
+      "correct_index": 0,
+      "explanation": "long 意为“长的”，长度形容词，如 a long ruler。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "短的对应的英文单词是？",
+      "options": [
+        "short",
+        "thirsty",
+        "cute",
+        "small"
+      ],
+      "correct_index": 0,
+      "explanation": "short 意为“短的”，长度形容词，如 a short pencil。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "tall 的中文意思是？",
+      "options": [
+        "高兴的",
+        "口渴的",
+        "高的",
+        "可爱的"
+      ],
+      "correct_index": 2,
+      "explanation": "tall 意为“高的”，身高形容词，如 a tall boy。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "胖的对应的英文单词是？",
+      "options": [
+        "fat",
+        "happy",
+        "young",
+        "small"
+      ],
+      "correct_index": 0,
+      "explanation": "fat 意为“胖的”，外形形容词，如 a fat pig。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "thin 的中文意思是？",
+      "options": [
+        "饥饿的",
+        "新的",
+        "瘦的",
+        "小的"
+      ],
+      "correct_index": 2,
+      "explanation": "thin 意为“瘦的”，外形形容词，如 a thin girl。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "新的对应的英文单词是？",
+      "options": [
+        "old",
+        "beautiful",
+        "new",
+        "thirsty"
+      ],
+      "correct_index": 2,
+      "explanation": "new 意为“新的”，新旧形容词，如 a new book。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "old 的中文意思是？",
+      "options": [
+        "口渴的",
+        "旧的",
+        "饥饿的",
+        "长的"
+      ],
+      "correct_index": 1,
+      "explanation": "old 意为“旧的”，新旧形容词，如 an old bag。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "年轻的对应的英文单词是？",
+      "options": [
+        "new",
+        "young",
+        "sad",
+        "old"
+      ],
+      "correct_index": 1,
+      "explanation": "young 意为“年轻的”，年龄形容词，如 a young teacher。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "beautiful 的中文意思是？",
+      "options": [
+        "年轻的",
+        "生气的",
+        "可爱的",
+        "美丽的"
+      ],
+      "correct_index": 3,
+      "explanation": "beautiful 意为“美丽的”，外貌形容词，如 a beautiful flower。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "可爱的对应的英文单词是？",
+      "options": [
+        "tall",
+        "young",
+        "cute",
+        "angry"
+      ],
+      "correct_index": 2,
+      "explanation": "cute 意为“可爱的”，外貌形容词，如 a cute panda。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "funny 的中文意思是？",
+      "options": [
+        "瘦的",
+        "长的",
+        "饥饿的",
+        "有趣的"
+      ],
+      "correct_index": 3,
+      "explanation": "funny 意为“有趣的”，性格形容词，如 a funny story。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "聪明的对应的英文单词是？",
+      "options": [
+        "clever",
+        "beautiful",
+        "tired",
+        "angry"
+      ],
+      "correct_index": 0,
+      "explanation": "clever 意为“聪明的”，性格形容词，如 a clever monkey。",
+      "difficulty": 5,
+      "subject": "英语",
+      "chapter": "五年级上册"
+    },
+    {
+      "stem": "go 的中文意思是？",
+      "options": [
+        "去",
+        "有",
+        "做",
+        "写"
+      ],
+      "correct_index": 0,
+      "explanation": "go 意为“去”，常用动词，如 go to school。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "来对应的英文单词是？",
+      "options": [
+        "come",
+        "help",
+        "want",
+        "do"
+      ],
+      "correct_index": 0,
+      "explanation": "come 意为“来”，常用动词，如 come here。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "eat 的中文意思是？",
+      "options": [
+        "说",
+        "做",
+        "吃",
+        "有"
+      ],
+      "correct_index": 2,
+      "explanation": "eat 意为“吃”，常用动词，如 eat an apple。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "喝对应的英文单词是？",
+      "options": [
+        "go",
+        "open",
+        "drink",
+        "give"
+      ],
+      "correct_index": 2,
+      "explanation": "drink 意为“喝”，常用动词，如 drink water。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "see 的中文意思是？",
+      "options": [
+        "给",
+        "去",
+        "说",
+        "看见"
+      ],
+      "correct_index": 3,
+      "explanation": "see 意为“看见”，常用动词，如 see a bird。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "看对应的英文单词是？",
+      "options": [
+        "look",
+        "listen",
+        "hear",
+        "eat"
+      ],
+      "correct_index": 0,
+      "explanation": "look 意为“看”，常用动词，如 look at the board。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "hear 的中文意思是？",
+      "options": [
+        "去",
+        "听见",
+        "给",
+        "坐"
+      ],
+      "correct_index": 1,
+      "explanation": "hear 意为“听见”，常用动词，如 hear a sound。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "听对应的英文单词是？",
+      "options": [
+        "like",
+        "speak",
+        "listen",
+        "make"
+      ],
+      "correct_index": 2,
+      "explanation": "listen 意为“听”，常用动词，如 listen to music。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "speak 的中文意思是？",
+      "options": [
+        "喝",
+        "听",
+        "睡觉",
+        "说"
+      ],
+      "correct_index": 3,
+      "explanation": "speak 意为“说”，常用动词，如 speak English。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "交谈对应的英文单词是？",
+      "options": [
+        "do",
+        "look",
+        "take",
+        "talk"
+      ],
+      "correct_index": 3,
+      "explanation": "talk 意为“交谈”，常用动词，如 talk with friends。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "write 的中文意思是？",
+      "options": [
+        "听",
+        "写",
         "吃",
         "喝"
       ],
-      "correct_index": 0,
-      "explanation": "'swim' 是动词，意思是'游泳'。例如 'I swim every day' 意为'我每天游泳'，在句中作谓语。所以问它的中文意思时应选'游泳'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'游泳'对应的英文单词是？",
-      "options": [
-        "run",
-        "eat",
-        "swim",
-        "drink"
-      ],
-      "correct_index": 2,
-      "explanation": "'游泳' 在英语中是动词'swim'。例如 'I swim every day' 意为'我每天游泳'，在句中作谓语。因此对应的英文单词应选'swim'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "run 的中文意思是？",
-      "options": [
-        "吃",
-        "跑步",
-        "喝",
-        "睡觉"
-      ],
       "correct_index": 1,
-      "explanation": "'run' 是动词，意思是'跑步'。例如 'I run every day' 意为'我每天跑步'，在句中作谓语。所以问它的中文意思时应选'跑步'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
+      "explanation": "write 意为“写”，常用动词，如 write a letter。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "'跑步'对应的英文单词是？",
+      "stem": "睡觉对应的英文单词是？",
       "options": [
-        "eat",
-        "drink",
+        "help",
         "sleep",
-        "run"
-      ],
-      "correct_index": 3,
-      "explanation": "'跑步' 在英语中是动词'run'。例如 'I run every day' 意为'我每天跑步'，在句中作谓语。因此对应的英文单词应选'run'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "what 的中文意思是？",
-      "options": [
-        "谁",
-        "哪里",
-        "什么",
-        "什么时候"
-      ],
-      "correct_index": 2,
-      "explanation": "'what' 是疑问词，意思是'什么'。例如 'what is it?' 用来提问以获取信息。所以问它的中文意思时应选'什么'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'什么'对应的英文单词是？",
-      "options": [
-        "what",
-        "who",
-        "where",
-        "when"
-      ],
-      "correct_index": 0,
-      "explanation": "'什么' 在英语中是疑问词'what'。例如 'what is it?' 用来提问以获取信息。因此对应的英文单词应选'what'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "who 的中文意思是？",
-      "options": [
-        "哪里",
-        "什么时候",
-        "什么",
-        "谁"
-      ],
-      "correct_index": 3,
-      "explanation": "'who' 是疑问词，意思是'谁'。例如 'who is it?' 用来提问以获取信息。所以问它的中文意思时应选'谁'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'谁'对应的英文单词是？",
-      "options": [
-        "where",
-        "who",
-        "when",
-        "what"
+        "listen",
+        "write"
       ],
       "correct_index": 1,
-      "explanation": "'谁' 在英语中是疑问词'who'。例如 'who is it?' 用来提问以获取信息。因此对应的英文单词应选'who'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
+      "explanation": "sleep 意为“睡觉”，常用动词，如 sleep well。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
     },
     {
-      "stem": "where 的中文意思是？",
+      "stem": "sit 的中文意思是？",
       "options": [
-        "哪里",
-        "什么时候",
-        "什么",
-        "谁"
-      ],
-      "correct_index": 0,
-      "explanation": "'where' 是疑问词，意思是'哪里'。例如 'where is it?' 用来提问以获取信息。所以问它的中文意思时应选'哪里'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'哪里'对应的英文单词是？",
-      "options": [
-        "when",
-        "what",
-        "where",
-        "who"
-      ],
-      "correct_index": 2,
-      "explanation": "'哪里' 在英语中是疑问词'where'。例如 'where is it?' 用来提问以获取信息。因此对应的英文单词应选'where'。",
-      "difficulty": 3,
-      "chapter": "四年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "when 的中文意思是？",
-      "options": [
-        "什么",
-        "什么时候",
-        "谁",
-        "哪里"
-      ],
-      "correct_index": 1,
-      "explanation": "'when' 是疑问词，意思是'什么时候'。例如 'when is it?' 用来提问以获取信息。所以问它的中文意思时应选'什么时候'。",
-      "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'什么时候'对应的英文单词是？",
-      "options": [
-        "what",
-        "who",
-        "where",
-        "when"
+        "去",
+        "睡觉",
+        "有",
+        "坐"
       ],
       "correct_index": 3,
-      "explanation": "'什么时候' 在英语中是疑问词'when'。例如 'when is it?' 用来提问以获取信息。因此对应的英文单词应选'when'。",
+      "explanation": "sit 意为“坐”，常用动词，如 sit down。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "站对应的英文单词是？",
+      "options": [
+        "help",
+        "take",
+        "go",
+        "stand"
+      ],
+      "correct_index": 3,
+      "explanation": "stand 意为“站”，常用动词，如 stand up。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "open 的中文意思是？",
+      "options": [
+        "拿",
+        "打开",
+        "喝",
+        "坐"
+      ],
+      "correct_index": 1,
+      "explanation": "open 意为“打开”，常用动词，如 open the door。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "关闭对应的英文单词是？",
+      "options": [
+        "drink",
+        "eat",
+        "close",
+        "open"
+      ],
+      "correct_index": 2,
+      "explanation": "close 意为“关闭”，常用动词，如 close the window。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "give 的中文意思是？",
+      "options": [
+        "给",
+        "来",
+        "关闭",
+        "看见"
+      ],
+      "correct_index": 0,
+      "explanation": "give 意为“给”，常用动词，如 give me a pen。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "拿对应的英文单词是？",
+      "options": [
+        "take",
+        "speak",
+        "hear",
+        "want"
+      ],
+      "correct_index": 0,
+      "explanation": "take 意为“拿”，常用动词，如 take a book。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "make 的中文意思是？",
+      "options": [
+        "打开",
+        "制作",
+        "看见",
+        "说"
+      ],
+      "correct_index": 1,
+      "explanation": "make 意为“制作”，常用动词，如 make a cake。",
       "difficulty": 4,
-      "chapter": "五年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "四年级下册"
+    },
+    {
+      "stem": "做对应的英文单词是？",
+      "options": [
+        "see",
+        "come",
+        "do",
+        "open"
+      ],
+      "correct_index": 2,
+      "explanation": "do 意为“做”，常用动词，如 do homework。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "have 的中文意思是？",
+      "options": [
+        "打开",
+        "喝",
+        "看",
+        "有"
+      ],
+      "correct_index": 3,
+      "explanation": "have 意为“有”，常用动词，如 have a pen。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "喜欢对应的英文单词是？",
+      "options": [
+        "sleep",
+        "like",
+        "do",
+        "eat"
+      ],
+      "correct_index": 1,
+      "explanation": "like 意为“喜欢”，常用动词，如 like apples。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级下册"
+    },
+    {
+      "stem": "want 的中文意思是？",
+      "options": [
+        "喜欢",
+        "想要",
+        "帮助",
+        "听见"
+      ],
+      "correct_index": 1,
+      "explanation": "want 意为“想要”，常用动词，如 want a toy。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "帮助对应的英文单词是？",
+      "options": [
+        "listen",
+        "drink",
+        "help",
+        "see"
+      ],
+      "correct_index": 2,
+      "explanation": "help 意为“帮助”，常用动词，如 help my mother。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
     },
     {
       "stem": "in 的中文意思是？",
       "options": [
-        "在上面",
-        "在下面",
-        "在里面",
-        "在后面"
+        "他",
+        "在…后面",
+        "在…里",
+        "我的"
       ],
       "correct_index": 2,
-      "explanation": "'in' 是介词，意思是'在里面'。例如 'in the box' 说明与盒子的位置关系。所以问它的中文意思时应选'在里面'。",
-      "difficulty": 4,
-      "chapter": "六年级",
-      "subject": "英语"
+      "explanation": "in 意为“在…里”，介词，如 in the box。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
     },
     {
-      "stem": "'在里面'对应的英文单词是？",
+      "stem": "在…上对应的英文单词是？",
       "options": [
-        "in",
+        "she",
+        "your",
         "on",
-        "under",
-        "behind"
+        "he"
       ],
-      "correct_index": 0,
-      "explanation": "'在里面' 在英语中是介词'in'。例如 'in the box' 说明与盒子的位置关系。因此对应的英文单词应选'in'。",
-      "difficulty": 4,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "on 的中文意思是？",
-      "options": [
-        "在下面",
-        "在后面",
-        "在里面",
-        "在上面"
-      ],
-      "correct_index": 3,
-      "explanation": "'on' 是介词，意思是'在上面'。例如 'on the box' 说明与盒子的位置关系。所以问它的中文意思时应选'在上面'。",
-      "difficulty": 4,
-      "chapter": "六年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'在上面'对应的英文单词是？",
-      "options": [
-        "under",
-        "on",
-        "behind",
-        "in"
-      ],
-      "correct_index": 1,
-      "explanation": "'在上面' 在英语中是介词'on'。例如 'on the box' 说明与盒子的位置关系。因此对应的英文单词应选'on'。",
-      "difficulty": 4,
-      "chapter": "六年级",
-      "subject": "英语"
+      "correct_index": 2,
+      "explanation": "on 意为“在…上”，介词，如 on the desk。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
     },
     {
       "stem": "under 的中文意思是？",
       "options": [
-        "在下面",
-        "在后面",
-        "在里面",
-        "在上面"
+        "在…旁边",
+        "在…下面",
+        "在…之间",
+        "在…里"
       ],
-      "correct_index": 0,
-      "explanation": "'under' 是介词，意思是'在下面'。例如 'under the box' 说明与盒子的位置关系。所以问它的中文意思时应选'在下面'。",
-      "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
+      "correct_index": 1,
+      "explanation": "under 意为“在…下面”，介词，如 under the chair。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
     },
     {
-      "stem": "'在下面'对应的英文单词是？",
+      "stem": "在…附近对应的英文单词是？",
       "options": [
-        "behind",
-        "in",
-        "under",
-        "on"
+        "near",
+        "they",
+        "he",
+        "behind"
       ],
-      "correct_index": 2,
-      "explanation": "'在下面' 在英语中是介词'under'。例如 'under the box' 说明与盒子的位置关系。因此对应的英文单词应选'under'。",
-      "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
+      "correct_index": 0,
+      "explanation": "near 意为“在…附近”，介词，如 near the park。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
       "stem": "behind 的中文意思是？",
       "options": [
-        "在里面",
-        "在后面",
-        "在上面",
-        "在下面"
+        "在…后面",
+        "你",
+        "从",
+        "在…附近"
       ],
-      "correct_index": 1,
-      "explanation": "'behind' 是介词，意思是'在后面'。例如 'behind the box' 说明与盒子的位置关系。所以问它的中文意思时应选'在后面'。",
-      "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
+      "correct_index": 0,
+      "explanation": "behind 意为“在…后面”，介词，如 behind the tree。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
     },
     {
-      "stem": "'在后面'对应的英文单词是？",
+      "stem": "在…旁边对应的英文单词是？",
       "options": [
-        "in",
-        "on",
         "under",
-        "behind"
+        "beside",
+        "your",
+        "with"
       ],
-      "correct_index": 3,
-      "explanation": "'在后面' 在英语中是介词'behind'。例如 'behind the box' 说明与盒子的位置关系。因此对应的英文单词应选'behind'。",
+      "correct_index": 1,
+      "explanation": "beside 意为“在…旁边”，介词，如 beside the door。",
       "difficulty": 5,
-      "chapter": "六年级",
-      "subject": "英语"
+      "subject": "英语",
+      "chapter": "五年级上册"
     },
     {
-      "stem": "get up 的中文意思是？",
+      "stem": "between 的中文意思是？",
       "options": [
-        "去上学",
-        "看电视",
-        "起床",
-        "做作业"
-      ],
-      "correct_index": 2,
-      "explanation": "'get up' 是动词短语，意思是'起床'。例如 'I get up at six' 意为'我六点起床'。所以问它的中文意思时应选'起床'。",
-      "difficulty": 8,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'起床'对应的英文单词是？",
-      "options": [
-        "get up",
-        "go to school",
-        "watch TV",
-        "do homework"
+        "在…之间",
+        "我们",
+        "在…后面",
+        "哪里"
       ],
       "correct_index": 0,
-      "explanation": "'起床' 在英语中是动词短语'get up'。例如 'I get up at six' 意为'我六点起床'。因此对应的英文单词应选'get up'。",
-      "difficulty": 8,
-      "chapter": "五年级",
-      "subject": "英语"
+      "explanation": "between 意为“在…之间”，介词，如 between two books。",
+      "difficulty": 7,
+      "subject": "英语",
+      "chapter": "五年级下册"
     },
     {
-      "stem": "go to school 的中文意思是？",
+      "stem": "和…一起对应的英文单词是？",
       "options": [
-        "看电视",
-        "做作业",
-        "起床",
-        "去上学"
-      ],
-      "correct_index": 3,
-      "explanation": "'go to school' 是动词短语，意思是'去上学'。例如 'I go to school at six' 意为'我六点去上学'。所以问它的中文意思时应选'去上学'。",
-      "difficulty": 8,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "'去上学'对应的英文单词是？",
-      "options": [
-        "watch TV",
-        "go to school",
-        "do homework",
-        "get up"
-      ],
-      "correct_index": 1,
-      "explanation": "'去上学' 在英语中是动词短语'go to school'。例如 'I go to school at six' 意为'我六点去上学'。因此对应的英文单词应选'go to school'。",
-      "difficulty": 8,
-      "chapter": "五年级",
-      "subject": "英语"
-    },
-    {
-      "stem": "watch TV 的中文意思是？",
-      "options": [
-        "看电视",
-        "做作业",
-        "起床",
-        "去上学"
+        "with",
+        "where",
+        "what",
+        "near"
       ],
       "correct_index": 0,
-      "explanation": "'watch TV' 是动词短语，意思是'看电视'。例如 'I watch TV at six' 意为'我六点看电视'。所以问它的中文意思时应选'看电视'。",
-      "difficulty": 8,
-      "chapter": "六年级",
-      "subject": "英语"
+      "explanation": "with 意为“和…一起”，介词，如 with my friend。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
     },
     {
-      "stem": "'看电视'对应的英文单词是？",
+      "stem": "from 的中文意思是？",
       "options": [
-        "do homework",
-        "get up",
-        "watch TV",
-        "go to school"
+        "从",
+        "他",
+        "和…一起",
+        "你"
       ],
-      "correct_index": 2,
-      "explanation": "'看电视' 在英语中是动词短语'watch TV'。例如 'I watch TV at six' 意为'我六点看电视'。因此对应的英文单词应选'watch TV'。",
-      "difficulty": 8,
-      "chapter": "六年级",
-      "subject": "英语"
+      "correct_index": 0,
+      "explanation": "from 意为“从”，介词，如 from China。",
+      "difficulty": 4,
+      "subject": "英语",
+      "chapter": "四年级下册"
     },
     {
-      "stem": "do homework 的中文意思是？",
+      "stem": "我对应的英文单词是？",
       "options": [
-        "起床",
-        "做作业",
-        "去上学",
-        "看电视"
+        "near",
+        "I",
+        "with",
+        "it"
       ],
       "correct_index": 1,
-      "explanation": "'do homework' 是动词短语，意思是'做作业'。例如 'I do homework at six' 意为'我六点做作业'。所以问它的中文意思时应选'做作业'。",
-      "difficulty": 9,
-      "chapter": "六年级",
-      "subject": "英语"
+      "explanation": "I 意为“我”，人称代词，如 I am a student。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
     },
     {
-      "stem": "'做作业'对应的英文单词是？",
+      "stem": "you 的中文意思是？",
       "options": [
-        "get up",
-        "go to school",
-        "watch TV",
-        "do homework"
+        "什么",
+        "在…上",
+        "你",
+        "他们"
+      ],
+      "correct_index": 2,
+      "explanation": "you 意为“你”，人称代词，如 you are right。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "他对应的英文单词是？",
+      "options": [
+        "your",
+        "you",
+        "under",
+        "he"
       ],
       "correct_index": 3,
-      "explanation": "'做作业' 在英语中是动词短语'do homework'。例如 'I do homework at six' 意为'我六点做作业'。因此对应的英文单词应选'do homework'。",
-      "difficulty": 9,
-      "chapter": "六年级",
-      "subject": "英语"
+      "explanation": "he 意为“他”，人称代词，如 he is my brother。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "she 的中文意思是？",
+      "options": [
+        "从",
+        "在…下面",
+        "哪里",
+        "她"
+      ],
+      "correct_index": 3,
+      "explanation": "she 意为“她”，人称代词，如 she is my sister。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "它对应的英文单词是？",
+      "options": [
+        "between",
+        "I",
+        "it",
+        "they"
+      ],
+      "correct_index": 2,
+      "explanation": "it 意为“它”，人称代词，如 it is a cat。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "we 的中文意思是？",
+      "options": [
+        "我们",
+        "你",
+        "他们",
+        "在…上"
+      ],
+      "correct_index": 0,
+      "explanation": "we 意为“我们”，人称代词，如 we are friends。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
+    },
+    {
+      "stem": "他们对应的英文单词是？",
+      "options": [
+        "they",
+        "it",
+        "under",
+        "in"
+      ],
+      "correct_index": 0,
+      "explanation": "they 意为“他们”，人称代词，如 they are happy。",
+      "difficulty": 3,
+      "subject": "英语",
+      "chapter": "四年级上册"
+    },
+    {
+      "stem": "my 的中文意思是？",
+      "options": [
+        "我的",
+        "在…下面",
+        "和…一起",
+        "在…旁边"
+      ],
+      "correct_index": 0,
+      "explanation": "my 意为“我的”，物主代词，如 my book。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "你的对应的英文单词是？",
+      "options": [
+        "between",
+        "with",
+        "your",
+        "from"
+      ],
+      "correct_index": 2,
+      "explanation": "your 意为“你的”，物主代词，如 your pen。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "what 的中文意思是？",
+      "options": [
+        "什么",
+        "你",
+        "在…之间",
+        "你的"
+      ],
+      "correct_index": 0,
+      "explanation": "what 意为“什么”，疑问词，如 What is this。",
+      "difficulty": 1,
+      "subject": "英语",
+      "chapter": "二年级下册"
+    },
+    {
+      "stem": "哪里对应的英文单词是？",
+      "options": [
+        "my",
+        "he",
+        "beside",
+        "where"
+      ],
+      "correct_index": 3,
+      "explanation": "where 意为“哪里”，疑问词，如 Where is my bag。",
+      "difficulty": 2,
+      "subject": "英语",
+      "chapter": "三年级上册"
     }
   ]
 }

@@ -15,7 +15,7 @@
         {"name": "强力攻击", "type": "power_attack", "power": 35, "description": "威力35，需答题（难度6-10）"},
         {"name": "天降甘露", "type": "heal_heaven", "power": 0, "description": "答题回血：答对回40%，答错回20%"},
         {"name": "沐浴回春", "type": "bloom", "power": 0, "description": "不答题，3回合每回合回10%血"},
-        {"name": "防御", "type": "defend", "power": 0, "description": "本回合受伤减半，不答题"},
+        {"name": "防御", "type": "defend", "power": 0, "description": "受伤减半1次，不答题"},
         {"name": "蓄力", "type": "charge", "power": 0, "description": "攻击+50%，持续2回合，不答题"},
         {"name": "吸血", "type": "lifesteal", "power": 0, "description": "2回合内答题吸血：答对60%/答错30%"},
         {"name": "狂暴", "type": "berserk", "power": 0, "description": "扣自身20%血，令对手跳过1回合"}
@@ -29,7 +29,7 @@
         {"name": "强力攻击", "type": "power_attack", "power": 35, "description": "威力35，需答题（难度6-10）"},
         {"name": "天降甘露", "type": "heal_heaven", "power": 0, "description": "答题回血：答对回40%，答错回20%"},
         {"name": "沐浴回春", "type": "bloom", "power": 0, "description": "不答题，3回合每回合回10%血"},
-        {"name": "防御", "type": "defend", "power": 0, "description": "本回合受伤减半，不答题"},
+        {"name": "防御", "type": "defend", "power": 0, "description": "受伤减半1次，不答题"},
         {"name": "蓄力", "type": "charge", "power": 0, "description": "攻击+50%，持续2回合，不答题"},
         {"name": "吸血", "type": "lifesteal", "power": 0, "description": "2回合内答题吸血：答对60%/答错30%"},
         {"name": "狂暴", "type": "berserk", "power": 0, "description": "扣自身20%血，令对手跳过1回合"}

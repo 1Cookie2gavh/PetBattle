@@ -4,6 +4,8 @@ from __future__ import annotations
 from datetime import datetime
 from pathlib import Path
 
+# v1.2.1：修复点击“游戏日志”崩溃——原代码用了 Qt.WindowType 却漏导入 Qt
+from PyQt6.QtCore import Qt
 from PyQt6.QtWidgets import (
     QDialog,
     QFileDialog,

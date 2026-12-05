@@ -66,14 +66,8 @@ class MainWindow(QMainWindow):
         pet_a = self._fresh_with_max_hp(self.pet_templates[0])
         pet_b = self._fresh_with_max_hp(self.pet_templates[1])
         self.battle = Battle(pet_a, pet_b, self.config)
-        # 2b) 恢复持久化的玩家名与宠物名
-        for side in ("A", "B"):
-            self.battle.set_player_name(side, self.store.get_player(side))
-            custom_name = self.store.get_pet_name(side)
-            if custom_name:
-                pet = (self.battle.state.pet_a if side == "A"
-                       else self.battle.state.pet_b)
-                pet.name = custom_name
+        # 2b) 恢复持久化的玩家名与宠物名（启动与重开共用同一逻辑）
+        self._apply_names_to_battle()
         self._busy = False  # 防止答题/动画/结算期间重复点技能
         self._pending_action: dict | None = None  # 当前正在表演的技能信息
 
@@ -118,6 +112,30 @@ class MainWindow(QMainWindow):
         pet.hp = self.max_hp
         return pet
 
+    def _pet_name_for(self, side_value: str) -> str:
+        """返回某侧应显示的宠物名：持久化自定义名优先，否则取当前所选宠物资源名。
+
+        v1.2.1 修复：换宠物时若用户没单独改过名，会把资源名（如“喷火龙”）
+        立即写入持久化；因此这里总能拿到与图标匹配的名字，重启不再回退默认。
+        """
+        custom = self.store.get_pet_name(side_value)
+        if custom:
+            return custom
+        asset = find_pet(self.pet_ids.get(side_value, ""))
+        if asset:
+            return asset.name
+        pet = (self.battle.state.pet_a if side_value == "A"
+               else self.battle.state.pet_b)
+        return pet.name
+
+    def _apply_names_to_battle(self) -> None:
+        """把持久化的玩家名 / 宠物名同步到当前战斗对象（启动与重开共用）。"""
+        for side in ("A", "B"):
+            self.battle.set_player_name(side, self.store.get_player(side))
+            pet = (self.battle.state.pet_a if side == "A"
+                   else self.battle.state.pet_b)
+            pet.name = self._pet_name_for(side)
+
     # ---------- 界面 ----------
 
     def _build_ui(self) -> None:
@@ -147,7 +165,12 @@ class MainWindow(QMainWindow):
         settings_button.setMinimumHeight(42)
         settings_button.clicked.connect(self._open_settings)
 
-        for b in (self.theme_button, restart_button, settings_button):
+        # v1.2.1：技能说明按钮全局只保留一个，放在主窗口右上角“设置”后面
+        help_button = QPushButton("📖 技能说明")
+        help_button.setMinimumHeight(42)
+        help_button.clicked.connect(self._show_skill_help)
+
+        for b in (self.theme_button, restart_button, settings_button, help_button):
             top_bar.addWidget(b)
         root.addLayout(top_bar)
 
@@ -192,10 +215,6 @@ class MainWindow(QMainWindow):
         self.panel_b = PlayerPanel(self.store.get_player("B"))
         self.panel_a.skill_clicked.connect(lambda s: self._on_skill(Side.A, s))
         self.panel_b.skill_clicked.connect(lambda s: self._on_skill(Side.B, s))
-        self.panel_a.player_name_committed.connect(
-            lambda text: self._on_player_title_changed(Side.A, text))
-        self.panel_b.player_name_committed.connect(
-            lambda text: self._on_player_title_changed(Side.B, text))
         self.panel_a.set_pet(self.battle.state.pet_a)
         self.panel_b.set_pet(self.battle.state.pet_b)
 
@@ -256,11 +275,13 @@ class MainWindow(QMainWindow):
         self._refresh()
 
     def _sync_player_titles(self) -> None:
-        """把当前玩家名刷新到两个面板标题和两个卡片标题。"""
+        """把当前玩家名刷新到两个宠物卡片标题。
+
+        v1.2.1：玩家名/宠物名/血量只在顶部宠物卡片展示，底部技能面板不再重复显示，
+        因此这里只更新卡片标题（面板已无 set_title）。
+        """
         name_a = self.battle._player("A")
         name_b = self.battle._player("B")
-        self.panel_a.set_title(f"玩家 {name_a}")
-        self.panel_b.set_title(f"玩家 {name_b}")
         self.pet_a_widget.set_title(f"{name_a} 的宠物")
         self.pet_b_widget.set_title(f"{name_b} 的宠物")
 
@@ -282,23 +303,23 @@ class MainWindow(QMainWindow):
             animator.set_pet_stem(stem)
 
     def _on_pet_changed(self, side_value: str, pet_id: str) -> None:
-        """设置窗里更换/上传宠物后回调：立即生效并持久化。"""
+        """设置窗里更换/上传宠物后回调：立即生效并持久化。
+
+        v1.2.1 修复：换宠物时把资源名（如“喷火龙/皮卡丘”）写进持久化宠物名，
+        保证图标与名字在重启后仍一致；之后用户若编辑名字，set_pet_name 会覆盖它。
+        """
         self.pet_ids[side_value] = pet_id
         self.store.set_pet_id(side_value, pet_id)
         side = Side(side_value)
         asset = find_pet(pet_id)
         widget = self.pet_a_widget if side == Side.A else self.pet_b_widget
-        # 换宠物时同步默认宠物名（若用户没改过名）
-        if asset and not self.store.get_pet_name(side_value):
-            if side == Side.A:
-                pet = self.battle.state.pet_a
-                panel = self.panel_a
-            else:
-                pet = self.battle.state.pet_b
-                panel = self.panel_b
+        if asset:
+            pet = (self.battle.state.pet_a if side == Side.A
+                   else self.battle.state.pet_b)
+            # 换宠物即采用该宠物的资源名，并立即持久化（图标/名字一致）
             pet.name = asset.name
             widget.set_pet_name(asset.name)
-            panel.set_pet(pet)
+            self.store.set_pet_name(side_value, asset.name)
         self._refresh_pet_images()
         self._sync_animator_stems()
         self._refresh()
@@ -347,14 +368,8 @@ class MainWindow(QMainWindow):
         pet_a = self._fresh_with_max_hp(self.pet_templates[0])
         pet_b = self._fresh_with_max_hp(self.pet_templates[1])
         self.battle.reset(pet_a, pet_b)  # reset 内部会随机先手并写日志
-        # 重开后恢复持久化的玩家名与宠物名
-        for side in ("A", "B"):
-            self.battle.set_player_name(side, self.store.get_player(side))
-            custom_name = self.store.get_pet_name(side)
-            if custom_name:
-                pet = (self.battle.state.pet_a if side == "A"
-                       else self.battle.state.pet_b)
-                pet.name = custom_name
+        # 重开后恢复持久化的玩家名与宠物名（与启动共用同一逻辑）
+        self._apply_names_to_battle()
         self.panel_a.set_pet(self.battle.state.pet_a)
         self.panel_b.set_pet(self.battle.state.pet_b)
         self._sync_player_titles()
@@ -493,6 +508,27 @@ class MainWindow(QMainWindow):
                 self, "游戏结束",
                 f"🏆 {winner} 获胜！\n\n点击“重新开始”再来一局。"
             )
+
+    # ---------- 技能说明（全局唯一） ----------
+
+    def _show_skill_help(self) -> None:
+        """右上角唯一的“技能说明”按钮：汇总当前双方宠物技能，统一格式展示。
+
+        v1.2.1：左右分区里的重复说明按钮已移除，说明统一走这里。
+        描述文本直接取自宠物数据（pets.json），与按钮/日志保持同一格式。
+        """
+        lines: list[str] = []
+        for side, panel in ((Side.A, self.panel_a), (Side.B, self.panel_b)):
+            name = self.store.get_player(side.value)
+            lines.append(f"【{name}】的技能：")
+            skills = panel.skill_list()
+            if not skills:
+                lines.append("  （暂无技能）")
+            for skill in skills:
+                lines.append(f"  ● {skill.name}：{skill.description}")
+            lines.append("")
+        text = "\n".join(lines).rstrip()
+        QMessageBox.information(self, "技能说明", text)
 
     # ---------- 设置入口 ----------
 
