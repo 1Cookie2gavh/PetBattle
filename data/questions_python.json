@@ -1,0 +1,909 @@
+{
+  "questions": [
+    {
+      "stem": "下列哪个是合法的 Python 变量名？",
+      "options": ["66a", "while", "_x_1", "True"],
+      "correct_index": 2,
+      "explanation": "变量名只能由字母、数字和下划线组成且不能以数字开头，同时不能是关键字；66a 以数字开头，while 是关键字，True 是布尔字面值，都不是合法变量名。",
+      "difficulty": 1,
+      "chapter": "变量与数据类型",
+      "subject": "Python"
+    },
+    {
+      "stem": "a = 5，执行 a = a + 3 后，a 的值是？",
+      "options": ["5", "3", "8", "53"],
+      "correct_index": 2,
+      "explanation": "赋值号右边先计算：a + 3 即 5 + 3 = 8，再把 8 赋给 a，所以 a 最终为 8，而不是把 5 和 3 拼接成 53。",
+      "difficulty": 2,
+      "chapter": "变量与数据类型",
+      "subject": "Python"
+    },
+    {
+      "stem": "Python 中 type(3.14) 的结果是？",
+      "options": ["int", "float", "str", "bool"],
+      "correct_index": 1,
+      "explanation": "3.14 是带小数点的数，在 Python 中属于浮点数类型 float；int 是整数，str 是字符串，bool 是布尔值。",
+      "difficulty": 2,
+      "chapter": "变量与数据类型",
+      "subject": "Python"
+    },
+    {
+      "stem": "print('3' + '4') 的输出是？",
+      "options": ["7", "34", "'34'", "出错"],
+      "correct_index": 1,
+      "explanation": "两个字符串用 + 相加表示拼接，得到字符串 '34'；print 输出字符串时不带引号，所以屏幕上是 34 而不是 7，也不会报错。",
+      "difficulty": 2,
+      "chapter": "运算符与表达式",
+      "subject": "Python"
+    },
+    {
+      "stem": "下列哪个不是 Python 的数据类型？",
+      "options": ["int", "float", "char", "str"],
+      "correct_index": 2,
+      "explanation": "Python 没有单独的字符类型 char，单个字符也用长度为 1 的字符串 str 表示；int、float、str 都是 Python 内置类型。",
+      "difficulty": 1,
+      "chapter": "变量与数据类型",
+      "subject": "Python"
+    },
+    {
+      "stem": "str(10) 的结果是什么类型？",
+      "options": ["int", "float", "str", "bool"],
+      "correct_index": 2,
+      "explanation": "str() 是类型转换函数，把括号里的数据转换成字符串，所以 str(10) 得到字符串 '10'，其类型是 str。",
+      "difficulty": 2,
+      "chapter": "类型转换",
+      "subject": "Python"
+    },
+    {
+      "stem": "变量名区分大小写，Name 和 name 是？",
+      "options": ["同一个变量", "两个不同变量", "语法错误", "自动合并"],
+      "correct_index": 1,
+      "explanation": "Python 的变量名严格区分大小写，首字母大写的 Name 和小写的 name 是两个完全独立的变量，不会冲突也不会合并。",
+      "difficulty": 1,
+      "chapter": "变量与数据类型",
+      "subject": "Python"
+    },
+    {
+      "stem": "print(1, 2, 3) 的输出是？",
+      "options": ["123", "1 2 3", "1,2,3", "出错"],
+      "correct_index": 1,
+      "explanation": "print 里用逗号分隔多个值时，默认用一个空格把它们隔开输出，因此结果是 1 2 3，既不会连成 123，也不会带逗号。",
+      "difficulty": 1,
+      "chapter": "输入输出",
+      "subject": "Python"
+    },
+    {
+      "stem": "input() 读入的数据默认是什么类型？",
+      "options": ["int", "float", "str", "自动判断"],
+      "correct_index": 2,
+      "explanation": "无论用户输入的是数字还是文字，input() 一律返回字符串 str，Python 不会自动判断并转换类型，需要时须手动转换。",
+      "difficulty": 2,
+      "chapter": "输入输出",
+      "subject": "Python"
+    },
+    {
+      "stem": "想让用户输入的整数参与数学运算，应该怎么写？",
+      "options": ["input()", "int(input())", "str(input())", "float(input()) 只能用于小数"],
+      "correct_index": 1,
+      "explanation": "input() 返回的是字符串，直接运算会出错或变成拼接；用 int() 包住 input() 才能把它转换成整数参与数学运算。",
+      "difficulty": 4,
+      "chapter": "类型转换",
+      "subject": "Python"
+    },
+    {
+      "stem": "int('3.14') 的结果是？",
+      "options": ["3", "3.14", "出错", "'3'"],
+      "correct_index": 2,
+      "explanation": "int() 只能转换表示整数的字符串，'3.14' 带有小数点，直接转换会抛出 ValueError；若想得到 3，需先转成 float 再取整。",
+      "difficulty": 5,
+      "chapter": "类型转换",
+      "subject": "Python"
+    },
+    {
+      "stem": "int(3.99) 的结果是？",
+      "options": ["4", "3", "3.99", "出错"],
+      "correct_index": 1,
+      "explanation": "int() 对浮点数采取截断取整，直接舍弃小数部分得到 3，而不是四舍五入的 4，也不是保留小数的 3.99。",
+      "difficulty": 4,
+      "chapter": "类型转换",
+      "subject": "Python"
+    },
+    {
+      "stem": "float('3') 的结果是？",
+      "options": ["3", "3.0", "'3.0'", "出错"],
+      "correct_index": 1,
+      "explanation": "float() 把字符串 '3' 转换成浮点数 3.0；由于转换结果是数值而非字符串，输出显示为 3.0 并带小数点。",
+      "difficulty": 3,
+      "chapter": "类型转换",
+      "subject": "Python"
+    },
+    {
+      "stem": "10 // 3 的结果是？",
+      "options": ["3.33", "3", "4", "1"],
+      "correct_index": 1,
+      "explanation": "// 是整除（地板除）运算符，只保留商的整数部分并向下取整，10 除以 3 商 3 余 1，所以结果为 3。",
+      "difficulty": 3,
+      "chapter": "运算符与表达式",
+      "subject": "Python"
+    },
+    {
+      "stem": "10 % 3 的结果是？",
+      "options": ["3", "1", "0", "3.33"],
+      "correct_index": 1,
+      "explanation": "% 是取余（求模）运算符，返回除法的余数；10 除以 3 商 3 余 1，因此 10 % 3 的结果是 1。",
+      "difficulty": 3,
+      "chapter": "运算符与表达式",
+      "subject": "Python"
+    },
+    {
+      "stem": "2 ** 3 的结果是？",
+      "options": ["6", "8", "9", "5"],
+      "correct_index": 1,
+      "explanation": "** 是幂运算符，表示乘方；2 ** 3 即 2 的 3 次方 = 2×2×2 = 8，不是 2×3=6 也不是 3×3=9。",
+      "difficulty": 3,
+      "chapter": "运算符与表达式",
+      "subject": "Python"
+    },
+    {
+      "stem": "7 / 2 的结果类型是？",
+      "options": ["int", "float", "str", "出错"],
+      "correct_index": 1,
+      "explanation": "在 Python 3 中，/ 是真除法，结果总是浮点数，即使能整除也是如此；7 / 2 得到 3.5，类型为 float。",
+      "difficulty": 5,
+      "chapter": "运算符与表达式",
+      "subject": "Python"
+    },
+    {
+      "stem": "保留两位小数输出变量 x，下列哪种写法正确？",
+      "options": ["print(x:2)", "print(f'{x:.2f}')", "print(x.2)", "print(round x)"],
+      "correct_index": 1,
+      "explanation": "f-string 中用格式说明符 :.2f 表示按浮点数格式保留两位小数；其余写法都不是合法的 Python 格式化输出语法。",
+      "difficulty": 5,
+      "chapter": "格式化输出",
+      "subject": "Python"
+    },
+    {
+      "stem": "round(3.567, 1) 的结果是？",
+      "options": ["3.5", "3.6", "3.57", "4"],
+      "correct_index": 1,
+      "explanation": "round(x, n) 把 x 四舍五入保留 n 位小数；3.567 保留一位小数，看第二位是 6 要进位，得到 3.6。",
+      "difficulty": 5,
+      "chapter": "类型转换",
+      "subject": "Python"
+    },
+    {
+      "stem": "100 - 25 * 3 % 4 的结果是？",
+      "options": ["1", "97", "25", "0"],
+      "correct_index": 1,
+      "explanation": "按运算符优先级，先算乘法 25 * 3 = 75，再算取余 75 % 4 = 3，最后做减法 100 - 3 = 97。",
+      "difficulty": 6,
+      "chapter": "运算符与表达式",
+      "subject": "Python"
+    },
+    {
+      "stem": "括号 () 在表达式中的作用是？",
+      "options": ["装饰", "改变运算优先级", "注释", "无作用"],
+      "correct_index": 1,
+      "explanation": "括号的优先级最高，用它括住一部分表达式可以让这部分先计算，从而改变运算顺序，例如 (1+2)*3 与 1+2*3 结果不同。",
+      "difficulty": 3,
+      "chapter": "运算符与表达式",
+      "subject": "Python"
+    },
+    {
+      "stem": "print(f'{10} + {20} = {10+20}') 的输出是？",
+      "options": ["10 + 20 = 30", "{10} + {20} = {30}", "出错", "10 + 20"],
+      "correct_index": 0,
+      "explanation": "f-string 会把花括号里的表达式求值后填入字符串：{10}、{20} 原样填 10 和 20，{10+20} 先算出 30 再填入，故输出 10 + 20 = 30。",
+      "difficulty": 5,
+      "chapter": "格式化输出",
+      "subject": "Python"
+    },
+    {
+      "stem": "n = 6784，要取出百位上的 7，正确的是？",
+      "options": ["n / 1000 % 100", "n % 1000 / 100", "n // 100 % 10", "n // 10 % 100 // 10"],
+      "correct_index": 2,
+      "explanation": "先用 n // 100 去掉个位和十位得到 67，再用 % 10 取末位得到 7；含 / 的写法会产生浮点数，不适合取整数数位。",
+      "difficulty": 6,
+      "chapter": "数位拆解",
+      "subject": "Python"
+    },
+    {
+      "stem": "n = 6784，要取出个位上的 4，正确的是？",
+      "options": ["n // 10", "n % 10", "n / 10", "n % 100"],
+      "correct_index": 1,
+      "explanation": "任何整数对 10 取余得到的就是它的个位数字；6784 % 10 = 4，而 n // 10 得到的是去掉个位后的 678。",
+      "difficulty": 3,
+      "chapter": "数位拆解",
+      "subject": "Python"
+    },
+    {
+      "stem": "n = 6784，要取出十位上的 8，正确的是？",
+      "options": ["n // 10 % 10", "n % 10 // 10", "n // 100", "n % 1000"],
+      "correct_index": 0,
+      "explanation": "先 n // 10 去掉个位得 678，再 % 10 取出末位即得原来的十位 8；若先 % 10 只能得到个位，顺序不能颠倒。",
+      "difficulty": 4,
+      "chapter": "数位拆解",
+      "subject": "Python"
+    },
+    {
+      "stem": "一个三位数 x，要得到它的百位，表达式是？",
+      "options": ["x % 100", "x // 100", "x / 100", "x % 10"],
+      "correct_index": 1,
+      "explanation": "三位数整除 100 后只剩百位数字，例如 456 // 100 = 4；而 x % 100 得到的是去掉百位后的后两位。",
+      "difficulty": 3,
+      "chapter": "数位拆解",
+      "subject": "Python"
+    },
+    {
+      "stem": "数位拆解中常用的两个运算符是？",
+      "options": ["+ 和 -", "* 和 /", "// 和 %", "** 和 =="],
+      "correct_index": 2,
+      "explanation": "整除 // 用于右移去掉末位，取余 % 用于取出末位，二者配合就能从低位到高位逐个拆出数字。",
+      "difficulty": 5,
+      "chapter": "数位拆解",
+      "subject": "Python"
+    },
+    {
+      "stem": "判断两个值是否相等，应使用？",
+      "options": ["=", "==", "!=", "<>"],
+      "correct_index": 1,
+      "explanation": "== 是比较运算符，用来判断两边的值是否相等并返回布尔值；单个 = 是赋值运算符，!= 表示不相等。",
+      "difficulty": 2,
+      "chapter": "运算符与表达式",
+      "subject": "Python"
+    },
+    {
+      "stem": "3 > 2 > 2 的值是？",
+      "options": ["True", "False", "出错", "2"],
+      "correct_index": 1,
+      "explanation": "Python 支持链式比较，3 > 2 > 2 等价于 (3 > 2) and (2 > 2)，前半为 True、后半为 False，所以整体为 False。",
+      "difficulty": 5,
+      "chapter": "运算符与表达式",
+      "subject": "Python"
+    },
+    {
+      "stem": "if 语句行末必须加什么符号？",
+      "options": [";", "#", ":", "?"],
+      "correct_index": 2,
+      "explanation": "Python 用冒号 : 标记一个代码块的开始，if 条件行末尾必须写冒号，下一行缩进部分才属于该分支。",
+      "difficulty": 3,
+      "chapter": "分支结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "if 语句中，条件成立时执行的代码需要？",
+      "options": ["用花括号包起来", "缩进", "加引号", "写在下一行且不缩进"],
+      "correct_index": 1,
+      "explanation": "Python 不用花括号而用缩进（通常 4 个空格）来表示代码块的归属，条件成立时才执行缩进的那几行。",
+      "difficulty": 3,
+      "chapter": "分支结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "10 < 20 and 10 < 5 的值是？",
+      "options": ["True", "False", "10", "出错"],
+      "correct_index": 1,
+      "explanation": "and 要求两边条件都为 True 结果才为 True；10 < 20 为真，但 10 < 5 为假，所以整体结果是 False。",
+      "difficulty": 4,
+      "chapter": "分支结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "下列哪个是关系运算符？",
+      "options": ["+", "=", ">=", "*"],
+      "correct_index": 2,
+      "explanation": ">= 表示大于等于，是比较大小的关系运算符；+ 和 * 是算术运算符，= 是赋值运算符。",
+      "difficulty": 3,
+      "chapter": "运算符与表达式",
+      "subject": "Python"
+    },
+    {
+      "stem": "多分支结构中，通常使用哪个关键字连接多个条件？",
+      "options": ["else if", "elif", "elseif", "switch"],
+      "correct_index": 1,
+      "explanation": "Python 用 elif（else if 的缩写）串联多个互斥条件；它没有 else if 或 elseif 写法，也没有 switch 语句。",
+      "difficulty": 4,
+      "chapter": "分支结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "if 和 else 的关系是？",
+      "options": ["必须同时出现", "else 可以单独使用", "else 必须和 if 或 elif 搭配", "没有关系"],
+      "correct_index": 2,
+      "explanation": "if 可以单独使用，但 else 表示“否则”的分支，必须与前面的 if 或 elif 配对，不能脱离它们单独出现。",
+      "difficulty": 4,
+      "chapter": "分支结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "嵌套分支是指？",
+      "options": ["多个 if 并列", "一个 if 里面包含另一个 if", "只能用 else", "循环里面放分支"],
+      "correct_index": 1,
+      "explanation": "嵌套分支是在一个 if 分支的内部再写 if 语句，用更深一层缩进表示；并列的多个 if 属于多分支而非嵌套。",
+      "difficulty": 6,
+      "chapter": "分支结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "判断成绩等级：≥90 为 A，≥60 为 B，否则为 C。下列结构最合适的是？",
+      "options": ["两个独立的 if", "if-elif-else", "只用 if", "while"],
+      "correct_index": 1,
+      "explanation": "这几个条件互斥且依次判断，用 if-elif-else 可以保证只走其中一个分支；多个独立 if 可能重复修改结果。",
+      "difficulty": 6,
+      "chapter": "分支结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "if 条件后面的表达式的值必须是？",
+      "options": ["字符串", "整数", "布尔值（True/False）", "浮点数"],
+      "correct_index": 2,
+      "explanation": "if 根据条件为真或假来决定是否执行分支，因此条件表达式最终要能得到布尔值 True 或 False（其他类型会按真假规则转换）。",
+      "difficulty": 4,
+      "chapter": "分支结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "range(5) 生成的数字是？",
+      "options": ["1,2,3,4,5", "0,1,2,3,4", "0,1,2,3,4,5", "1,2,3,4"],
+      "correct_index": 1,
+      "explanation": "range(n) 默认从 0 开始、步长为 1、到 n 之前结束（含头不含尾），所以 range(5) 产生 0、1、2、3、4 共 5 个数。",
+      "difficulty": 5,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "range(1, 10, 3) 生成的数字是？",
+      "options": ["1,4,7", "1,3,5,7,9", "1,4,7,10", "1,2,3"],
+      "correct_index": 0,
+      "explanation": "range(起点, 终点, 步长) 从 1 开始每次加 3，得到 1、4、7，下一个 10 已到终点（不含）故停止。",
+      "difficulty": 6,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "for i in range(3): 循环体执行几次？",
+      "options": ["2 次", "3 次", "4 次", "无限次"],
+      "correct_index": 1,
+      "explanation": "range(3) 生成 0、1、2 三个数，for 循环对每个数执行一次循环体，所以共执行 3 次。",
+      "difficulty": 5,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "range 函数包含起始值，但不包含什么？",
+      "options": ["步长", "结束值", "变量", "循环体"],
+      "correct_index": 1,
+      "explanation": "range 遵循“含头不含尾”规则：包含起始值，但不包含结束值，结束值只用来限定范围。",
+      "difficulty": 5,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "for i in range(2, 11, 2): 中 i 的取值是？",
+      "options": ["2,3,4,...,11", "2,4,6,8,10", "2,4,6,8,10,12", "1,2,3"],
+      "correct_index": 1,
+      "explanation": "从 2 开始每次加 2，得到 2、4、6、8、10；下一个 12 超过了结束值 11（且不含 11），循环停止。",
+      "difficulty": 6,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "range(5, 1, -1) 生成的数字是？",
+      "options": ["5,4,3,2", "5,4,3,2,1", "1,2,3,4,5", "出错"],
+      "correct_index": 0,
+      "explanation": "步长为 -1 表示递减，从 5 开始每次减 1，到结束值 1 之前停止（不含 1），故为 5、4、3、2。",
+      "difficulty": 6,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "for 循环适合什么场景？",
+      "options": ["次数未知的循环", "次数已知的循环", "只能用于字符串", "不能嵌套"],
+      "correct_index": 1,
+      "explanation": "for 循环通过遍历序列或 range 来迭代，适合循环次数已知或需要遍历容器元素的场景；次数未知更适合 while。",
+      "difficulty": 5,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "for 循环中，循环变量每次会自动？",
+      "options": ["清零", "取序列中的下一个值", "变成字符串", "停止"],
+      "correct_index": 1,
+      "explanation": "每执行一轮，循环变量会自动被赋为序列（或 range）中的下一个元素，无需手动更新。",
+      "difficulty": 5,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "计算 1 到 100 的和，累加器变量应该初始化为？",
+      "options": ["1", "100", "0", "随机数"],
+      "correct_index": 2,
+      "explanation": "累加器用来存放总和，初始值应为 0（加法的单位元），这样逐个加上各数后得到的才是正确总和。",
+      "difficulty": 6,
+      "chapter": "累加与计数",
+      "subject": "Python"
+    },
+    {
+      "stem": "s = 0，然后 for i in range(1, 4): s += i，s 最终是？",
+      "options": ["3", "6", "10", "1"],
+      "correct_index": 1,
+      "explanation": "range(1,4) 产生 1、2、3，s 依次累加：0+1+2+3 = 6，注意 range 不含结束值 4。",
+      "difficulty": 6,
+      "chapter": "累加与计数",
+      "subject": "Python"
+    },
+    {
+      "stem": "计数器变量通常用来做什么？",
+      "options": ["存储字符串", "记录次数", "排序", "画图"],
+      "correct_index": 1,
+      "explanation": "计数器从 0 开始，每遇到一次符合条件的事件就加 1，用来统计该事件发生的总次数。",
+      "difficulty": 5,
+      "chapter": "累加与计数",
+      "subject": "Python"
+    },
+    {
+      "stem": "s = 0，循环中 s = s + i 这种模式叫？",
+      "options": ["累加", "累乘", "交换", "取余"],
+      "correct_index": 0,
+      "explanation": "把每次的新值不断加到同一个变量上称为累加；若是 s = s * i 则称为累乘。",
+      "difficulty": 6,
+      "chapter": "累加与计数",
+      "subject": "Python"
+    },
+    {
+      "stem": "计算 1 到 10 中偶数的和，判断条件应写为？",
+      "options": ["i % 2 == 0", "i % 2 == 1", "i // 2 == 0", "i / 2 == 0"],
+      "correct_index": 0,
+      "explanation": "偶数能被 2 整除，即除以 2 余数为 0，所以用 i % 2 == 0 判断；i % 2 == 1 判断的是奇数。",
+      "difficulty": 6,
+      "chapter": "累加与计数",
+      "subject": "Python"
+    },
+    {
+      "stem": "while 循环适合什么场景？",
+      "options": ["次数已知", "次数未知，由条件控制", "只能循环 1 次", "不能嵌套"],
+      "correct_index": 1,
+      "explanation": "while 只要条件为 True 就继续执行，适合循环次数事先不确定、由条件控制的场景；次数已知通常用 for。",
+      "difficulty": 5,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "while 循环中，如果条件永远为 True，会发生什么？",
+      "options": ["自动停止", "死循环", "报错退出", "跳过循环"],
+      "correct_index": 1,
+      "explanation": "while 在条件为 True 时反复执行，若条件恒成立且没有 break，循环永不结束，形成死循环。",
+      "difficulty": 5,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "break 的作用是？",
+      "options": ["跳过本次循环", "终止整个循环", "重新开始循环", "暂停"],
+      "correct_index": 1,
+      "explanation": "break 会立即跳出并终止它所在的最近一层循环，循环后面的代码不再执行；跳过本次循环的是 continue。",
+      "difficulty": 6,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "continue 的作用是？",
+      "options": ["终止循环", "跳过本次循环剩余部分，进入下一次", "退出程序", "重新执行循环体"],
+      "correct_index": 1,
+      "explanation": "continue 只结束当前这一轮，跳过循环体内剩下的语句，直接回到循环开头判断并进入下一次迭代。",
+      "difficulty": 6,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "while 循环中，循环控制变量通常需要在哪里更新？",
+      "options": ["循环外面", "循环体内", "条件表达式里", "不需要更新"],
+      "correct_index": 1,
+      "explanation": "必须在循环体内改变控制变量，使条件最终能变为 False 而结束循环；否则条件恒成立会导致死循环。",
+      "difficulty": 6,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "break 通常和哪个语句搭配使用，实现满足条件时提前退出？",
+      "options": ["for 或 while 中的 if", "print", "input", "range"],
+      "correct_index": 0,
+      "explanation": "常见写法是在循环体内用 if 判断某个条件，一旦满足就执行 break 提前结束循环，例如找到目标元素时退出查找。",
+      "difficulty": 7,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "嵌套循环中，外层循环每执行一次，内层循环执行？",
+      "options": ["一次", "完整的一遍", "零次", "不确定"],
+      "correct_index": 1,
+      "explanation": "外层循环每迭代一次，都会进入内层循环并让它从头到尾完整执行一遍，因此总次数是内外层次数的乘积。",
+      "difficulty": 9,
+      "chapter": "嵌套循环",
+      "subject": "Python"
+    },
+    {
+      "stem": "用嵌套循环打印 3 行 4 列的 *，外层循环控制什么？",
+      "options": ["列数", "行数", "总个数", "什么都不控制"],
+      "correct_index": 1,
+      "explanation": "通常外层循环按行迭代，控制输出几行；内层循环按列迭代，控制每行输出几个星号。",
+      "difficulty": 9,
+      "chapter": "嵌套循环",
+      "subject": "Python"
+    },
+    {
+      "stem": "for i in range(3): for j in range(2): print('*') 一共打印几个 *？",
+      "options": ["5", "6", "3", "2"],
+      "correct_index": 1,
+      "explanation": "外层执行 3 次，每次内层完整执行 2 次，print 总共被调用 3 × 2 = 6 次，所以打印 6 个星号。",
+      "difficulty": 9,
+      "chapter": "嵌套循环",
+      "subject": "Python"
+    },
+    {
+      "stem": "嵌套循环中，如果内层使用了 break，它终止的是？",
+      "options": ["外层循环", "内层循环", "所有循环", "程序"],
+      "correct_index": 1,
+      "explanation": "break 只作用于它直接所在的最近一层循环，因此内层的 break 只跳出内层，外层循环仍会继续下一轮。",
+      "difficulty": 9,
+      "chapter": "嵌套循环",
+      "subject": "Python"
+    },
+    {
+      "stem": "打印 5 行，第 1 行 1 个 *，第 2 行 2 个，依此类推，最合适的结构是？",
+      "options": ["一个 for 加 print('*' * i)", "只能用 while", "不能用循环", "只能用 if"],
+      "correct_index": 0,
+      "explanation": "用 for 控制行数 i，字符串乘法 '*' * i 会生成 i 个星号，一行打印一次即可，无需内层循环，代码最简洁。",
+      "difficulty": 9,
+      "chapter": "嵌套循环",
+      "subject": "Python"
+    },
+    {
+      "stem": "用短除法拆解一个整数的各位数字，每次通常用哪个运算取末位？",
+      "options": ["// 10", "% 10", "/ 10", "** 10"],
+      "correct_index": 1,
+      "explanation": "整数对 10 取余即可得到当前的末位数字，这是短除法拆位中取位的关键运算。",
+      "difficulty": 6,
+      "chapter": "数位拆解",
+      "subject": "Python"
+    },
+    {
+      "stem": "短除法中，取出末位后，通常用哪个运算去掉末位？",
+      "options": ["% 10", "// 10", "/ 10", "* 10"],
+      "correct_index": 1,
+      "explanation": "整除 10 会舍弃末位、保留其余高位（如 123 // 10 = 12），这样下一轮就能继续取新的末位。",
+      "difficulty": 6,
+      "chapter": "数位拆解",
+      "subject": "Python"
+    },
+    {
+      "stem": "n = 12345，用 while n > 0 循环拆位，循环体里应该先做什么？",
+      "options": ["n = n // 10", "取出 n % 10", "n = n + 1", "print(n)"],
+      "correct_index": 1,
+      "explanation": "短除法必须先取末位 n % 10 进行处理，再执行 n = n // 10 去掉末位；若先去掉末位就会漏掉原来的个位。",
+      "difficulty": 9,
+      "chapter": "数位拆解",
+      "subject": "Python"
+    },
+    {
+      "stem": "数位拆解的循环条件通常是？",
+      "options": ["n > 0", "n < 0", "n == 10", "n != 10"],
+      "correct_index": 0,
+      "explanation": "对正整数拆位时，每轮 n // 10 使 n 变小，当 n 变为 0 说明所有位已取完，所以循环条件是 n > 0。",
+      "difficulty": 8,
+      "chapter": "数位拆解",
+      "subject": "Python"
+    },
+    {
+      "stem": "下列哪个是 Python 列表的正确写法？",
+      "options": ["(1, 2, 3)", "[1, 2, 3]", "{1, 2, 3}", "{1:2, 3:4}"],
+      "correct_index": 1,
+      "explanation": "列表用方括号 [] 表示，元素可重复且有序；( ) 是元组，{1,2,3} 是集合，{1:2,3:4} 是字典。",
+      "difficulty": 2,
+      "chapter": "列表与字典",
+      "subject": "Python"
+    },
+    {
+      "stem": "lst = [10, 20, 30]，lst[1] 的值是？",
+      "options": ["10", "20", "30", "出错"],
+      "correct_index": 1,
+      "explanation": "列表下标从 0 开始，lst[1] 访问的是第二个元素 20；访问第三个元素应写 lst[2]。",
+      "difficulty": 3,
+      "chapter": "列表与字典",
+      "subject": "Python"
+    },
+    {
+      "stem": "lst = [10, 20, 30]，lst[-1] 的值是？",
+      "options": ["10", "20", "30", "出错"],
+      "correct_index": 2,
+      "explanation": "Python 支持负索引，从末尾往前数：-1 表示最后一个元素，-2 表示倒数第二个，所以 lst[-1] 是 30。",
+      "difficulty": 5,
+      "chapter": "列表与字典",
+      "subject": "Python"
+    },
+    {
+      "stem": "要给列表 lst 末尾添加元素 40，应使用？",
+      "options": ["lst.add(40)", "lst.append(40)", "lst.insert(40)", "lst + 40"],
+      "correct_index": 1,
+      "explanation": "列表用 append() 方法在末尾追加一个元素；add 是集合的方法，insert 需要两个参数（位置和值），列表也不能直接与整数相加。",
+      "difficulty": 4,
+      "chapter": "列表与字典",
+      "subject": "Python"
+    },
+    {
+      "stem": "len([1, 2, 3, 4]) 的结果是？",
+      "options": ["3", "4", "5", "出错"],
+      "correct_index": 1,
+      "explanation": "len() 返回容器中元素的个数，这个列表有 4 个元素，所以结果为 4。",
+      "difficulty": 3,
+      "chapter": "列表与字典",
+      "subject": "Python"
+    },
+    {
+      "stem": "for x in [1, 2, 3]: 循环体执行几次？",
+      "options": ["2", "3", "4", "无限"],
+      "correct_index": 1,
+      "explanation": "for...in 遍历列表中的每个元素，列表有 3 个元素，循环体就执行 3 次，x 依次取 1、2、3。",
+      "difficulty": 4,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "下列哪个是 Python 字典的正确写法？",
+      "options": ["[1, 2]", "(1, 2)", "{'a': 1, 'b': 2}", "{1, 2}"],
+      "correct_index": 2,
+      "explanation": "字典用花括号括起若干个“键: 值”对，形如 {'a': 1}；[ ] 是列表，( ) 是元组，{1,2} 是集合。",
+      "difficulty": 3,
+      "chapter": "列表与字典",
+      "subject": "Python"
+    },
+    {
+      "stem": "d = {'a': 1, 'b': 2}，d['b'] 的值是？",
+      "options": ["1", "2", "'b'", "出错"],
+      "correct_index": 1,
+      "explanation": "字典通过“键”取对应的“值”，d['b'] 用键 'b' 查到值 2；方括号里写的是键而不是下标位置。",
+      "difficulty": 4,
+      "chapter": "列表与字典",
+      "subject": "Python"
+    },
+    {
+      "stem": "d = {}，执行 d['x'] = 10 后，正确的是？",
+      "options": ["报错", "d 中有一个键为 'x'、值为 10 的项", "d 变成列表", "键被忽略"],
+      "correct_index": 1,
+      "explanation": "对字典中不存在的键赋值会新增一个键值对，因此 d 变为 {'x': 10}；若键已存在则是修改其对应的值。",
+      "difficulty": 5,
+      "chapter": "列表与字典",
+      "subject": "Python"
+    },
+    {
+      "stem": "s = 'hello'，s[0] 的值是？",
+      "options": ["'h'", "'e'", "'hello'", "'o'"],
+      "correct_index": 0,
+      "explanation": "字符串同样是从 0 开始索引的字符序列，s[0] 取第一个字符 'h'；取最后一个字符可用 s[-1]。",
+      "difficulty": 3,
+      "chapter": "字符串",
+      "subject": "Python"
+    },
+    {
+      "stem": "len('Python') 的结果是？",
+      "options": ["5", "6", "7", "出错"],
+      "correct_index": 1,
+      "explanation": "len() 作用于字符串时返回字符个数，'Python' 由 P、y、t、h、o、n 共 6 个字母组成。",
+      "difficulty": 3,
+      "chapter": "字符串",
+      "subject": "Python"
+    },
+    {
+      "stem": "s = 'abcdef'，s[1:3] 的结果是？",
+      "options": ["'abc'", "'bc'", "'bcd'", "'cd'"],
+      "correct_index": 1,
+      "explanation": "切片 s[1:3] 取下标从 1 到 3（不含 3）的字符，即下标 1、2 对应的 'b' 和 'c'，得到 'bc'，仍是含头不含尾。",
+      "difficulty": 6,
+      "chapter": "字符串",
+      "subject": "Python"
+    },
+    {
+      "stem": "'ab' + 'cd' 的结果是？",
+      "options": ["'abcd'", "'ab cd'", "出错", "6"],
+      "correct_index": 0,
+      "explanation": "两个字符串用 + 连接会按顺序拼接成一个新字符串 'abcd'，中间不会自动加空格，也不会得到长度。",
+      "difficulty": 2,
+      "chapter": "字符串",
+      "subject": "Python"
+    },
+    {
+      "stem": "s = 'abc'，s[::-1] 的结果是？",
+      "options": ["'abc'", "'cba'", "出错", "'abcabc'"],
+      "correct_index": 1,
+      "explanation": "切片 [起点:终点:步长] 中步长为 -1 表示从右往左取，默认起点到终点，因此把字符串逆序得到 'cba'，这是常用的反转写法。",
+      "difficulty": 8,
+      "chapter": "字符串",
+      "subject": "Python"
+    },
+    {
+      "stem": "'a' in 'cat' 的结果是？",
+      "options": ["True", "False", "1", "出错"],
+      "correct_index": 0,
+      "explanation": "in 是成员运算符，判断左边字符串是否为右边的子串；'a' 出现在 'cat' 中，所以返回布尔值 True。",
+      "difficulty": 4,
+      "chapter": "字符串",
+      "subject": "Python"
+    },
+    {
+      "stem": "'a,b,c'.split(',') 的结果是？",
+      "options": ["['a', 'b', 'c']", "'a,b,c'", "['abc']", "出错"],
+      "correct_index": 0,
+      "explanation": "split(分隔符) 按指定字符把字符串切开并返回一个列表；按逗号切分 'a,b,c' 得到 ['a', 'b', 'c']。",
+      "difficulty": 6,
+      "chapter": "字符串",
+      "subject": "Python"
+    },
+    {
+      "stem": "','.join(['a', 'b', 'c']) 的结果是？",
+      "options": ["'a,b,c'", "'abc'", "['a,b,c']", "出错"],
+      "correct_index": 0,
+      "explanation": "join() 是 split 的逆操作：用调用它的字符串（这里是逗号）作为分隔符，把列表中各元素连接成一个新字符串 'a,b,c'。",
+      "difficulty": 7,
+      "chapter": "字符串",
+      "subject": "Python"
+    },
+    {
+      "stem": "int('256') 的结果是？",
+      "options": ["256", "'256'", "25.6", "出错"],
+      "correct_index": 0,
+      "explanation": "'256' 是纯数字字符串，int() 能正确把它转换成整数 256；转换后是数值类型，不再是字符串。",
+      "difficulty": 2,
+      "chapter": "类型转换",
+      "subject": "Python"
+    },
+    {
+      "stem": "Python 中定义函数使用的关键字是？",
+      "options": ["function", "def", "func", "define"],
+      "correct_index": 1,
+      "explanation": "Python 用 def 关键字定义函数，写法为 def 函数名(参数):，后面缩进的函数体才是函数内容。",
+      "difficulty": 2,
+      "chapter": "函数",
+      "subject": "Python"
+    },
+    {
+      "stem": "def f(): return 5，那么 f() 的值是？",
+      "options": ["None", "5", "'5'", "出错"],
+      "correct_index": 1,
+      "explanation": "return 语句把 5 作为函数的返回值，调用 f() 就得到整数 5；若函数没有 return 才会返回 None。",
+      "difficulty": 4,
+      "chapter": "函数",
+      "subject": "Python"
+    },
+    {
+      "stem": "一个函数没有 return 语句，调用它的返回值是？",
+      "options": ["0", "None", "空字符串", "出错"],
+      "correct_index": 1,
+      "explanation": "Python 中函数执行完若没有遇到 return，会默认返回 None，表示“没有有效返回值”，而不是 0 或空字符串。",
+      "difficulty": 5,
+      "chapter": "函数",
+      "subject": "Python"
+    },
+    {
+      "stem": "def add(a, b): return a+b，add(2, 3) 的结果是？",
+      "options": ["5", "23", "'5'", "出错"],
+      "correct_index": 0,
+      "explanation": "调用时把 2 和 3 分别传给形参 a、b，函数返回 a+b 即 2+3=5；因为传入的是整数，所以是加法而非字符串拼接。",
+      "difficulty": 4,
+      "chapter": "函数",
+      "subject": "Python"
+    },
+    {
+      "stem": "定义函数时写在括号里的变量称为？",
+      "options": ["实参", "形参", "全局变量", "常量"],
+      "correct_index": 1,
+      "explanation": "定义函数时括号中的变量叫形式参数（形参）；调用函数时实际传入的值叫实际参数（实参）。",
+      "difficulty": 5,
+      "chapter": "函数",
+      "subject": "Python"
+    },
+    {
+      "stem": "函数内部定义的变量默认属于？",
+      "options": ["全局变量", "局部变量", "常量", "不可修改的变量"],
+      "correct_index": 1,
+      "explanation": "函数内部定义的变量作用域仅限函数内部，叫局部变量，函数执行结束后即失效，外部无法直接访问。",
+      "difficulty": 5,
+      "chapter": "函数",
+      "subject": "Python"
+    },
+    {
+      "stem": "sum(range(1, 5)) 的结果是？",
+      "options": ["10", "14", "15", "5"],
+      "correct_index": 0,
+      "explanation": "range(1,5) 产生 1、2、3、4（不含 5），sum() 把它们相加得 1+2+3+4=10。",
+      "difficulty": 6,
+      "chapter": "累加与计数",
+      "subject": "Python"
+    },
+    {
+      "stem": "lst = [1, 2, 3]，s = 0；for x in lst: s += x，s 最终是？",
+      "options": ["3", "6", "5", "出错"],
+      "correct_index": 1,
+      "explanation": "循环变量 x 依次取列表中的 1、2、3，s 从 0 开始逐个累加，最终 s = 0+1+2+3 = 6。",
+      "difficulty": 6,
+      "chapter": "累加与计数",
+      "subject": "Python"
+    },
+    {
+      "stem": "统计 1 到 10 中奇数的个数，计数条件应写为？",
+      "options": ["i % 2 == 0", "i % 2 == 1", "i // 2 == 0", "i / 2 == 1"],
+      "correct_index": 1,
+      "explanation": "奇数除以 2 余 1，所以用 i % 2 == 1 判断；满足时计数器加 1，即可统计出奇数个数。",
+      "difficulty": 6,
+      "chapter": "累加与计数",
+      "subject": "Python"
+    },
+    {
+      "stem": "[x * 2 for x in range(4)] 的结果是？",
+      "options": ["[0, 2, 4, 6]", "[2, 4, 6, 8]", "[0, 1, 2, 3]", "出错"],
+      "correct_index": 0,
+      "explanation": "列表推导式对 range(4) 产生的 0、1、2、3 逐个执行 x*2，收集结果得到 [0, 2, 4, 6]；注意 range 不含 4。",
+      "difficulty": 8,
+      "chapter": "列表与字典",
+      "subject": "Python"
+    },
+    {
+      "stem": "d = {'a': 1}，d.get('b', 0) 的结果是？",
+      "options": ["1", "0", "None", "出错"],
+      "correct_index": 1,
+      "explanation": "get(键, 默认值) 在键存在时返回对应值，键不存在时返回指定的默认值而不会报错；这里 'b' 不存在，故返回 0。",
+      "difficulty": 7,
+      "chapter": "列表与字典",
+      "subject": "Python"
+    },
+    {
+      "stem": "用辗转相除法求两个正整数的最大公约数，循环部分通常写成？",
+      "options": ["while a != b: ...", "while b != 0: a, b = b, a % b", "while a > 0: a = a - 1", "for i in range(a): ..."],
+      "correct_index": 1,
+      "explanation": "辗转相除法反复执行 a,b = b, a%b，每轮把除数变被除数、余数变除数，直到 b 为 0，此时 a 就是最大公约数。",
+      "difficulty": 10,
+      "chapter": "循环结构",
+      "subject": "Python"
+    },
+    {
+      "stem": "def f(n): return 1 if n <= 1 else n * f(n-1)，f(5) 的结果是？",
+      "options": ["5", "120", "24", "15"],
+      "correct_index": 1,
+      "explanation": "这是递归求阶乘：f(5)=5×f(4)=5×4×3×2×f(1)=120；递归终止条件是 n<=1 时返回 1。",
+      "difficulty": 9,
+      "chapter": "函数",
+      "subject": "Python"
+    },
+    {
+      "stem": "n = 123，用短除法（先取 n%10，再 n//=10）循环拆位，依次取出的数字是？",
+      "options": ["1, 2, 3", "3, 2, 1", "1, 2, 3, 0", "3, 2, 1, 0"],
+      "correct_index": 1,
+      "explanation": "每轮先取当前末位再去掉末位：123 先取出 3 剩 12，再取出 2 剩 1，最后取出 1 剩 0 结束，故顺序为 3、2、1。",
+      "difficulty": 8,
+      "chapter": "数位拆解",
+      "subject": "Python"
+    },
+    {
+      "stem": "s = 0；for i in range(1, 4): s += i * i，s 的结果是？",
+      "options": ["6", "14", "10", "9"],
+      "correct_index": 1,
+      "explanation": "range(1,4) 给出 1、2、3，累加各自的平方：1²+2²+3² = 1+4+9 = 14，不是简单的和 6。",
+      "difficulty": 7,
+      "chapter": "累加与计数",
+      "subject": "Python"
+    },
+    {
+      "stem": "判断正整数 n（n > 1）是否为素数，下列思路正确的是？",
+      "options": [
+        "用 2 到 n-1 逐个去除，都不能整除则是素数",
+        "只要 n 能被 2 整除就是素数",
+        "n % 2 == 1 就一定是素数",
+        "n // 2 == 0 的就是素数"
+      ],
+      "correct_index": 0,
+      "explanation": "素数只能被 1 和自身整除，因此要用 2 到 n-1（可优化到 √n）逐一试除，全都不能整除才判定为素数，实际写法常配合 break 提前结束。",
+      "difficulty": 9,
+      "chapter": "循环结构",
+      "subject": "Python"
+    }
+  ]
+}

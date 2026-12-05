@@ -25,8 +25,8 @@ from PyQt6.QtCore import (
     Qt,
     pyqtSignal,
 )
-from PyQt6.QtGui import QMovie, QPixmap
-from PyQt6.QtWidgets import QGraphicsOpacityEffect, QLabel
+from PyQt6.QtGui import QColor, QMovie, QPixmap
+from PyQt6.QtWidgets import QGraphicsColorizeEffect, QGraphicsOpacityEffect, QLabel
 
 from game.pet_assets import animation_path
 
@@ -452,3 +452,86 @@ class PetAnimator(QObject):
                 self.label.setText(self._static_text)
         except RuntimeError:
             pass
+
+
+# ---------- 伤害飘字 / 受击闪烁（v1.2.0 新增） ----------
+
+def effect_style(kind: str, amount: int, correct, defended: bool) -> tuple[str, str]:
+    """按效果返回 (飘字文本, 颜色)。
+
+    - 答对伤害：金色 "-N"；答错减半：灰色 "-N 减半"；
+    - 防御减伤：蓝色 "-N"；回血：绿色 "+N"；自伤（狂暴）：红色 "-N"。
+    """
+    amount = abs(int(amount))
+    if kind == "heal":
+        return f"+{amount}", "#4caf50"
+    if kind == "selfdamage":
+        return f"-{amount}", "#e53935"
+    # damage
+    if defended:
+        return f"-{amount}", "#42a5f5"
+    if correct is False:
+        return f"-{amount} 减半", "#9e9e9e"
+    return f"-{amount}", "#ffd54f"
+
+
+def show_damage_float(label: QLabel, text: str, color: str, parent=None) -> None:
+    """在 label（宠物图）上方生成一个向上飘动并淡出的数字标签。
+
+    动画结束自动 deleteLater，不残留控件；纯装饰，不影响按钮锁（按钮锁由
+    动作动画 PetAnimator 负责）。
+    """
+    window = label.window()
+    if window is None:
+        return
+    start = window.mapFromGlobal(label.mapToGlobal(QPoint(0, 0)))
+    start = QPoint(start.x() + label.width() // 2 - 30, start.y())
+
+    float_label = QLabel(text, window)
+    float_label.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
+    float_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+    float_label.setStyleSheet(
+        f"QLabel {{ color: {color}; font-size: 22px; font-weight: bold; "
+        f"background: transparent; }}"
+    )
+    float_label.resize(80, 40)
+    float_label.move(start)
+    float_label.show()
+    float_label.raise_()
+
+    opacity = QGraphicsOpacityEffect(float_label)
+    float_label.setGraphicsEffect(opacity)
+
+    pos = QPropertyAnimation(float_label, b"pos", float_label)
+    pos.setDuration(900)
+    pos.setStartValue(start)
+    pos.setEndValue(QPoint(start.x(), start.y() - 70))
+    pos.setEasingCurve(QEasingCurve.Type.OutCubic)
+
+    fade = QPropertyAnimation(opacity, b"opacity", float_label)
+    fade.setDuration(900)
+    fade.setStartValue(1.0)
+    fade.setEndValue(0.0)
+
+    group = QParallelAnimationGroup(float_label)
+    group.addAnimation(pos)
+    group.addAnimation(fade)
+    group.finished.connect(lambda: (float_label.hide(), float_label.deleteLater()))
+    group.start()
+
+
+def flash_label(label: QLabel, color: str = "#ff5252") -> None:
+    """让 label 短暂渲染成高亮色（模拟受击闪烁），结束自动复原。"""
+    effect = QGraphicsColorizeEffect(label)
+    effect.setColor(QColor(color))
+    effect.setStrength(0.0)
+    label.setGraphicsEffect(effect)
+
+    flash = QPropertyAnimation(effect, b"strength", label)
+    flash.setDuration(160)
+    flash.setStartValue(0.0)
+    flash.setKeyValueAt(0.5, 0.8)
+    flash.setEndValue(0.0)
+    flash.finished.connect(lambda: (effect.setEnabled(False),
+                                    label.setGraphicsEffect(None)))
+    flash.start()

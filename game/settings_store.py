@@ -21,6 +21,9 @@ class SettingsStore:
         "players": {"A": "玩家A", "B": "玩家B"},
         "pet_names": {"A": "", "B": ""},      # 空串表示跟随所选宠物的默认名
         "pet_ids": {"A": "pet_a", "B": "pet_b"},
+        "max_hp": 100,                        # 血量上限（可设 200/300+）
+        "bank_id": "science",                 # 当前题库：默认科学常识
+        "desensitize": True,                  # 题库管理默认脱敏（只显题干列）
     }
 
     def __init__(self, path: Path | None = None) -> None:
@@ -46,6 +49,15 @@ class SettingsStore:
                 section = data.get(key)
                 if isinstance(section, dict):
                     self.data[key].update({k: str(v) for k, v in section.items()})
+            if "max_hp" in data:
+                try:
+                    self.data["max_hp"] = max(1, int(data["max_hp"]))
+                except (ValueError, TypeError):
+                    pass
+            if "bank_id" in data:
+                self.data["bank_id"] = str(data["bank_id"])
+            if "desensitize" in data:
+                self.data["desensitize"] = bool(data["desensitize"])
             self.active_path = path
             return
         self.active_path = self.app_path
@@ -94,4 +106,39 @@ class SettingsStore:
 
     def set_pet_id(self, side: str, pet_id: str) -> tuple[bool, str]:
         self.data["pet_ids"][str(side).upper()] = str(pet_id)
+        return self.save()
+
+    # ---------- 血量上限 ----------
+
+    def get_max_hp(self) -> int:
+        """血量上限，缺省 100。"""
+        try:
+            return max(1, int(self.data.get("max_hp", 100)))
+        except (ValueError, TypeError):
+            return 100
+
+    def set_max_hp(self, value: int | str) -> tuple[bool, str]:
+        try:
+            hp = int(value)
+        except (ValueError, TypeError):
+            return False, "血量上限必须是整数。"
+        if hp < 1:
+            return False, "血量上限必须大于 0。"
+        self.data["max_hp"] = hp
+        return self.save()
+
+    # ---------- 题库选择 / 脱敏 ----------
+
+    def get_bank_id(self) -> str:
+        return str(self.data.get("bank_id", "science"))
+
+    def set_bank_id(self, bank_id: str) -> tuple[bool, str]:
+        self.data["bank_id"] = str(bank_id)
+        return self.save()
+
+    def get_desensitize(self) -> bool:
+        return bool(self.data.get("desensitize", True))
+
+    def set_desensitize(self, enabled: bool) -> tuple[bool, str]:
+        self.data["desensitize"] = bool(enabled)
         return self.save()

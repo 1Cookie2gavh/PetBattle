@@ -1,15 +1,13 @@
 """题库读写：内置题库只读，用户编辑优先写回游戏本体目录。
 
-路径说明：
-- builtin_path：内置只读题库。开发时是项目 data/questions.json，
-  打包后是 PyInstaller 解压到 sys._MEIPASS 里的那一份。
-- app_path：游戏本体目录下的 data/questions.json（开发时等于项目同名文件，
-  打包后等于 exe 所在目录/data/questions.json）。用户编辑优先写回这里。
-- user_path：备用目录 Path.home()/PetBattle/questions.json。
-  当 exe 所在目录不可写（例如装在 C:\\Program Files）时回退到这里。
+v1.2.0 起支持多题库：科学常识（默认）/英语单词/Python基础/C++基础，
+每个题库有独立 JSON 文件，通过 QuestionBank.switch_bank() 切换。
 
+路径说明：
+- builtin_path：内置只读题库（打包后在 sys._MEIPASS 里）。
+- app_path：游戏本体目录下的题库文件，用户编辑优先写回这里。
+- user_path：备用目录 Path.home()/PetBattle/<文件名>，本体不可写时回退。
 读取优先级：app_path -> user_path -> builtin_path。
-写入优先级：app_path -> （失败则友好提示并回退）user_path。
 """
 from __future__ import annotations
 
@@ -21,9 +19,19 @@ from pathlib import Path
 from .config import app_dir, resource_path
 
 
+# 多题库注册表：id -> (显示名, JSON 文件名)
+BANKS: dict[str, tuple[str, str]] = {
+    "science": ("科学常识", "questions_science.json"),
+    "english": ("英语单词", "questions_english.json"),
+    "python": ("Python基础", "questions_python.json"),
+    "cpp": ("C++基础", "questions_cpp.json"),
+}
+DEFAULT_BANK = "science"
+
+
 @dataclass
 class Question:
-    """一道单项选择题：题干、四个选项、正确答案索引、解析、难度。"""
+    """一道单项选择题：题干、2-4 个选项、正确答案索引、解析、难度。"""
 
     stem: str
     options: list[str] = field(default_factory=lambda: ["", "", "", ""])
@@ -32,16 +40,17 @@ class Question:
     difficulty: int = 1             # 难度 1-10；旧题库缺此字段时按 1 处理
 
     def is_valid(self) -> bool:
-        """保存前校验：题干非空、四个选项非空、已选择正确答案。"""
+        """保存前校验：题干非空、2-4 个选项非空、正确答案索引在范围内。"""
+        opts = [str(o).strip() for o in self.options if str(o).strip()]
         return (bool(self.stem.strip())
-                and len(self.options) >= 4
-                and all(bool(o.strip()) for o in self.options[:4])
-                and 0 <= self.correct_index < 4)
+                and 2 <= len(opts) <= 4
+                and len(opts) == len(self.options)
+                and 0 <= self.correct_index < len(self.options))
 
     def to_dict(self) -> dict:
         return {
             "stem": self.stem,
-            "options": self.options[:4],
+            "options": list(self.options),
             "correct_index": self.correct_index,
             "explanation": self.explanation,
             "difficulty": self.difficulty,
@@ -49,48 +58,90 @@ class Question:
 
     @classmethod
     def from_dict(cls, data: dict) -> "Question":
-        options = list(data.get("options", []))
-        # 选项不足 4 个时用空字符串补齐，保证界面表格不会越界
-        while len(options) < 4:
-            options.append("")
-        # 难度容错：非整数、越界、缺失都回退为 1，避免脏数据导致崩溃
+        options = [str(o) for o in list(data.get("options", []))]
+        if not options:
+            options = ["", "", "", ""]
         try:
             difficulty = int(data.get("difficulty", 1))
         except (ValueError, TypeError):
             difficulty = 1
         difficulty = max(1, min(10, difficulty))
+        try:
+            ci = int(data.get("correct_index", 0))
+        except (ValueError, TypeError):
+            ci = 0
+        if not 0 <= ci < len(options):
+            ci = 0
         return cls(
             stem=str(data.get("stem", "")),
-            options=[str(o) for o in options[:4]],
-            correct_index=int(data.get("correct_index", 0)),
+            options=options,
+            correct_index=ci,
             explanation=str(data.get("explanation", "")),
             difficulty=difficulty,
         )
 
+    @property
+    def explanation_text(self) -> str:
+        """解析缺失时显示“暂无解析”，界面和日志统一用这个属性。"""
+        return self.explanation.strip() or "暂无解析"
+
 
 class QuestionBank:
-    """题库管理器：负责加载 / 保存 / 导入导出 / 查询题目。"""
+    """题库管理器：负责加载 / 保存 / 导入导出 / 查询题目 / 切换题库。"""
 
-    def __init__(self) -> None:
-        self.builtin_path: Path = resource_path("data/questions.json")
-        self.app_path: Path = app_dir() / "data" / "questions.json"
-        self.user_path: Path = Path.home() / "PetBattle" / "questions.json"
-        self.using_user_file: bool = False   # 当前是否在使用可写的覆盖题库
-        self.used_fallback: bool = False     # 最近一次保存是否回退到了用户目录
+    def __init__(self, bank_id: str | None = None) -> None:
+        self.current_bank = bank_id if bank_id in BANKS else DEFAULT_BANK
+        self.using_user_file: bool = False
+        self.used_fallback: bool = False
         self.active_path: Path = self.builtin_path
         self.questions: list[Question] = []
+        self.load()
+
+    # ---------- 多题库路径 ----------
+
+    @property
+    def bank_name(self) -> str:
+        """当前题库的显示名。"""
+        return BANKS.get(self.current_bank, (self.current_bank, ""))[0]
+
+    @property
+    def filename(self) -> str:
+        return BANKS.get(self.current_bank, ("", "questions.json"))[1]
+
+    @property
+    def builtin_path(self) -> Path:
+        return resource_path("data") / self.filename
+
+    @property
+    def app_path(self) -> Path:
+        return app_dir() / "data" / self.filename
+
+    @property
+    def user_path(self) -> Path:
+        return Path.home() / "PetBattle" / self.filename
+
+    def bank_names(self) -> list[tuple[str, str]]:
+        """供下拉框使用：[(bank_id, 显示名), ...]。"""
+        return [(key, value[0]) for key, value in BANKS.items()]
+
+    def switch_bank(self, bank_id: str) -> None:
+        """切换题库并重新加载。未知 id 回退到默认题库。"""
+        if bank_id not in BANKS:
+            bank_id = DEFAULT_BANK
+        self.current_bank = bank_id
         self.load()
 
     # ---------- 加载与保存 ----------
 
     def load(self) -> None:
-        """按 app_path -> user_path -> builtin_path 的顺序读取题库。"""
+        """按 app_path -> user_path -> builtin_path 的顺序读取当前题库。"""
         for path in (self.app_path, self.user_path, self.builtin_path):
             loaded = self._read_file(path)
             if loaded is not None:
                 self.questions = loaded
-                self.using_user_file = path in (self.app_path, self.user_path)
                 self.active_path = path
+                self.using_user_file = (path == self.app_path
+                                        or path == self.user_path)
                 if path == self.app_path:
                     # 开发模式下 app_path 与 builtin_path 是同一个文件，不算“覆盖”
                     if path.resolve() != self.builtin_path.resolve():
@@ -133,24 +184,20 @@ class QuestionBank:
                 return None, f"第 {i} 个题目不是对象。"
             q = Question.from_dict(item)
             if not q.is_valid():
-                return None, f"第 {i} 道题不完整：题干、四个选项都要填，并选择正确答案。"
+                return None, (f"第 {i} 道题不完整：题干、2-4个选项都要填，"
+                              f"并选择正确答案。")
             questions.append(q)
         return questions, f"校验通过，共 {len(questions)} 道题。"
 
     def save(self, questions: list[Question]) -> tuple[bool, str]:
-        """保存题库：优先写回游戏本体 data/questions.json。
-
-        若本体目录不可写（例如 exe 在只读目录），给出友好提示并回退到用户目录。
-        返回 (是否成功, 提示信息)。
-        """
+        """保存当前题库：优先写回游戏本体目录，失败回退到用户目录。"""
         for i, q in enumerate(questions, start=1):
             if not q.is_valid():
-                return False, f"第 {i} 道题不完整：题干、四个选项都要填，并选择正确答案。"
+                return False, (f"第 {i} 道题不完整：题干、2-4个选项都要填，"
+                               f"并选择正确答案。")
 
         payload = {"questions": [q.to_dict() for q in questions]}
         first_error = ""
-
-        # 1) 优先写回游戏本体目录
         try:
             self.app_path.parent.mkdir(parents=True, exist_ok=True)
             with self.app_path.open("w", encoding="utf-8") as f:
@@ -163,7 +210,6 @@ class QuestionBank:
         except OSError as exc:
             first_error = str(exc)
 
-        # 2) 回退到用户目录
         try:
             self.user_path.parent.mkdir(parents=True, exist_ok=True)
             with self.user_path.open("w", encoding="utf-8") as f:
@@ -195,7 +241,6 @@ class QuestionBank:
     def reset_to_builtin(self) -> tuple[bool, str]:
         """删除可写覆盖题库，下次启动恢复内置题库。"""
         try:
-            # 开发模式下 app_path 就是 builtin_path，绝不能删除内置文件
             if (self.app_path.exists()
                     and self.app_path.resolve() != self.builtin_path.resolve()):
                 self.app_path.unlink()
@@ -217,20 +262,14 @@ class QuestionBank:
     def random_question_by_difficulty(
         self, low: int, high: int
     ) -> tuple[Question | None, str]:
-        """按难度区间 [low, high] 随机抽题。
-
-        返回 (题目, 提示信息)。若该区间没有题目，给出友好提示并降级为
-        从全部题目中抽取（题库为空时题目为 None）。绝不抛异常。
-        提示信息为空字符串表示正常取到题目。
-        """
+        """按难度区间 [low, high] 随机抽题，区间无题时降级并提示。"""
         if not self.questions:
-            return None, "题库为空，无法出题。"
+            return None, f"「{self.bank_name}」题库为空，无法出题。"
 
         pool = [q for q in self.questions if low <= q.difficulty <= high]
         if pool:
             return random.choice(pool), ""
 
-        # 降级：区间无题 -> 从全部题目抽取，并给出提示
-        hint = (f"题库中没有难度 {low}-{high} 的题目，"
+        hint = (f"「{self.bank_name}」题库中没有难度 {low}-{high} 的题目，"
                 f"已自动降级为从全部题目中抽取。")
         return random.choice(self.questions), hint

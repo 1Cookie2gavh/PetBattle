@@ -65,15 +65,15 @@ class PetWidget(QFrame):
         self.name_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.name_label.text_committed.connect(self.name_committed.emit)
 
+        # v1.2.0：只保留血条，不再单独显示数值文本；格式“当前血量：40%：80/200”
+        # 直接居中画在血条内部（%p%=百分比，%v=当前值，%m=上限）。
         self.hp_bar = QProgressBar()
         self.hp_bar.setRange(0, 100)
         self.hp_bar.setValue(100)
         self.hp_bar.setTextVisible(True)
-        self.hp_bar.setFixedHeight(26)
-
-        self.hp_label = QLabel("HP: 100 / 100")
-        self.hp_label.setObjectName("hpLabel")
-        self.hp_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.hp_bar.setFormat("当前血量：%p%：%v/%m")
+        self.hp_bar.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.hp_bar.setFixedHeight(28)
 
         self.status_label = QLabel("状态：正常")
         self.status_label.setObjectName("statusLabel")
@@ -83,7 +83,6 @@ class PetWidget(QFrame):
         layout.addWidget(self.title_label)
         layout.addWidget(self.name_label)
         layout.addWidget(self.hp_bar)
-        layout.addWidget(self.hp_label)
         layout.addWidget(self.status_label)
 
         self.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
@@ -119,7 +118,8 @@ class PetWidget(QFrame):
         percent = int(round(pet.hp / pet.max_hp * 100)) if pet.max_hp else 0
         self.hp_bar.setRange(0, pet.max_hp)
         self.hp_bar.setValue(pet.hp)
-        self.hp_label.setText(f"HP: {pet.hp} / {pet.max_hp}")
+        # %p% 已按 range 自动换算为百分比；%v/%m 显示当前值/上限
+        self.hp_bar.setFormat("当前血量：%p%：%v/%m")
         self.status_label.setText(f"状态：{pet.status_text()}")
 
         if percent > 50:

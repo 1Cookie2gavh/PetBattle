@@ -28,7 +28,7 @@ from game.models import Pet, Side, Skill, SkillType
 from game.pet_assets import find_pet
 from game.question_bank import Question, QuestionBank
 from game.settings_store import SettingsStore
-from ui.animations import PetAnimator
+from ui.animations import PetAnimator, effect_style, flash_label, show_damage_float
 from ui.pet_widget import PetWidget
 from ui.player_panel import PlayerPanel
 from ui.quiz_dialog import QuizDialog
@@ -50,19 +50,22 @@ class MainWindow(QMainWindow):
         self.pet_templates = self._load_pets()
         self.bank = QuestionBank()
 
-        # 1b) 本地设置（玩家名/宠物名/宠物选择，持久化到 data/settings.json）
+        # 1b) 本地设置（玩家名/宠物名/宠物选择/血量上限/题库/脱敏）
         self.store = SettingsStore()
         self.pet_ids: dict[str, str] = {
             "A": self.store.get_pet_id("A"),
             "B": self.store.get_pet_id("B"),
         }
+        self.max_hp = self.store.get_max_hp()
+        # 应用持久化题库选择（默认科学常识）
+        bank_id = self.store.get_bank_id()
+        if bank_id and bank_id != self.bank.current_bank:
+            self.bank.switch_bank(bank_id)
 
         # 2) 创建一局对战（宠物模板会被复制一份，避免改坏模板）
-        self.battle = Battle(
-            Battle._fresh_copy(self.pet_templates[0]),
-            Battle._fresh_copy(self.pet_templates[1]),
-            self.config,
-        )
+        pet_a = self._fresh_with_max_hp(self.pet_templates[0])
+        pet_b = self._fresh_with_max_hp(self.pet_templates[1])
+        self.battle = Battle(pet_a, pet_b, self.config)
         # 2b) 恢复持久化的玩家名与宠物名
         for side in ("A", "B"):
             self.battle.set_player_name(side, self.store.get_player(side))
@@ -81,6 +84,8 @@ class MainWindow(QMainWindow):
         self._build_ui()
         apply_theme(self, self.theme)  # 顶层窗口应用一次，级联到所有子控件
         self._build_animators()
+        # v1.2.0：启动即随机先手，无需再点“随机先手”按钮
+        self.battle.roll_first()
         self._refresh()
 
     # ---------- 读取资源 ----------
@@ -106,6 +111,13 @@ class MainWindow(QMainWindow):
         return [Pet(name="宠物A", max_hp=100, skills=[]),
                 Pet(name="宠物B", max_hp=100, skills=[])]
 
+    def _fresh_with_max_hp(self, template: Pet) -> Pet:
+        """复制宠物模板，并把血量上限应用为设置里的值。"""
+        pet = Battle._fresh_copy(template)
+        pet.max_hp = self.max_hp
+        pet.hp = self.max_hp
+        return pet
+
     # ---------- 界面 ----------
 
     def _build_ui(self) -> None:
@@ -115,16 +127,13 @@ class MainWindow(QMainWindow):
         root.setContentsMargins(16, 12, 16, 12)
         root.setSpacing(12)
 
-        # ===== 顶部：标题 + 一级按钮（随机先手/切换主题/重新开始/设置）=====
+        # ===== 顶部：标题 + 一级按钮（重新开始 / 切换主题 / 设置）=====
+        # v1.2.0：移除“随机先手”按钮，重开时自动随机先手。
         top_bar = QHBoxLayout()
         title = QLabel("🐾 宠物大对决")
         title.setObjectName("titleLabel")
         top_bar.addWidget(title)
         top_bar.addStretch(1)
-
-        self.first_button = QPushButton("🎲 随机先手")
-        self.first_button.setMinimumHeight(42)
-        self.first_button.clicked.connect(self._on_random_first)
 
         self.theme_button = QPushButton("🌙 切换主题")
         self.theme_button.setMinimumHeight(42)
@@ -138,7 +147,7 @@ class MainWindow(QMainWindow):
         settings_button.setMinimumHeight(42)
         settings_button.clicked.connect(self._open_settings)
 
-        for b in (self.first_button, self.theme_button, restart_button, settings_button):
+        for b in (self.theme_button, restart_button, settings_button):
             top_bar.addWidget(b)
         root.addLayout(top_bar)
 
@@ -321,30 +330,23 @@ class MainWindow(QMainWindow):
 
     # ---------- 流程 ----------
 
-    def _on_random_first(self) -> None:
-        if self._busy:
-            return
-        self.battle.roll_first()
-        self._refresh()
-        first = self.battle._player(self.battle.state.current_side.value)
-        QMessageBox.information(
-            self, "先手结果",
-            f"随机结果是：{first} 先手！"
-        )
-
     def _on_restart(self) -> None:
-        # 重新开始是永远可用的“逃生按钮”：即使动画/答题卡在 busy 状态，
-        # 也强制停下所有动画并复位，绝不因 _busy 而失效。
-        # 先清掉 pending 再 stop，避免 stop() 同步发出的 finished 信号
-        # 触发 _on_action_finished 造成误结算或误弹胜负框。
+        """重新开始：满血、清空 buff、随机先手、写日志。
+
+        这是永远可用的“逃生按钮”：即使动画/答题卡在 busy 状态，
+        也强制停下所有动画并复位，绝不因 _busy 而失效。
+        先清掉 pending 再 stop，避免 stop() 同步发出的 finished 信号
+        触发 _on_action_finished 造成误结算或误弹胜负框。
+        """
         self._pending_action = None
         for animator in self.animators.values():
             animator.stop()
         self._busy = False
-        self.battle.reset(
-            Battle._fresh_copy(self.battle.state.pet_a),
-            Battle._fresh_copy(self.battle.state.pet_b),
-        )
+
+        # 应用当前血量上限：双方满血、清空所有 buff/状态
+        pet_a = self._fresh_with_max_hp(self.pet_templates[0])
+        pet_b = self._fresh_with_max_hp(self.pet_templates[1])
+        self.battle.reset(pet_a, pet_b)  # reset 内部会随机先手并写日志
         # 重开后恢复持久化的玩家名与宠物名
         for side in ("A", "B"):
             self.battle.set_player_name(side, self.store.get_player(side))
@@ -358,9 +360,25 @@ class MainWindow(QMainWindow):
         self._sync_player_titles()
         self._refresh()
 
+    def _on_max_hp_changed(self, value: int) -> None:
+        """设置窗修改血量上限后立即持久化；下局重开生效。"""
+        value = max(10, min(9999, int(value)))
+        if value == self.max_hp:
+            return
+        self.max_hp = value
+        self.store.set_max_hp(value)
+
     @staticmethod
     def _action_for(skill: Skill) -> str:
         """把技能类型映射到动画名。"""
+        if skill.skill_type == SkillType.HEAL_HEAVEN:
+            return "heal"
+        if skill.skill_type == SkillType.BLOOM:
+            return "bloom"
+        if skill.skill_type == SkillType.LIFESTEAL:
+            return "lifesteal"
+        if skill.skill_type == SkillType.BERSERK:
+            return "berserk"
         if skill.skill_type in (SkillType.NORMAL_ATTACK, SkillType.POWER_ATTACK):
             return "attack"
         if skill.skill_type == SkillType.DEFEND:
@@ -369,6 +387,9 @@ class MainWindow(QMainWindow):
 
     def _opponent_widget(self, side: Side) -> PetWidget:
         return self.pet_b_widget if side == Side.A else self.pet_a_widget
+
+    def _widget_of(self, side: Side) -> PetWidget:
+        return self.pet_a_widget if side == Side.A else self.pet_b_widget
 
     def _on_skill(self, side: Side, skill: Skill) -> None:
         """玩家点了技能按钮：先答题（如需），再播放动作，命中时结算伤害。"""
@@ -381,12 +402,9 @@ class MainWindow(QMainWindow):
         quiz_correct: bool | None = None
         question: Question | None = None
         if skill.triggers_quiz:
-            # 普通攻击抽难度 1-5 的题，强力攻击抽难度 6-10 的题。
+            # 按技能自身的难度区间抽题（普通/天降甘露/吸血 1-5，强力攻击 6-10）。
             # 区间无题时 random_question_by_difficulty 会友好提示并降级到全部题。
-            if skill.skill_type == SkillType.POWER_ATTACK:
-                low, high = 6, 10
-            else:
-                low, high = 1, 5
+            low, high = skill.difficulty_range
             question, fallback_hint = self.bank.random_question_by_difficulty(low, high)
             if fallback_hint:
                 QMessageBox.information(self, "难度提示", fallback_hint)
@@ -418,8 +436,26 @@ class MainWindow(QMainWindow):
         animator = self.animators[side]
         action = self._action_for(skill)
         target = (self._opponent_widget(side).image_label
-                  if action == "attack" else None)
+                  if action in ("attack", "lifesteal") else None)
         animator.play(action, target)
+
+    def _play_effects(self) -> None:
+        """把 battle.last_effects 里的视觉事件播放成飘字/闪烁。"""
+        for effect in self.battle.last_effects:
+            kind = effect.get("kind", "damage")
+            side_str = effect.get("side", "A")
+            text, color = effect_style(
+                kind, effect.get("amount", 0),
+                effect.get("correct"), effect.get("defended", False),
+            )
+            try:
+                side = Side(side_str)
+            except ValueError:
+                continue
+            widget = self._widget_of(side)
+            show_damage_float(widget.image_label, text, color, self)
+            if kind in ("damage", "selfdamage"):
+                flash_label(widget.image_label)
 
     def _on_impact(self, side: Side) -> None:
         """攻击动画冲到对手身边：此刻结算技能与伤害。"""
@@ -430,6 +466,7 @@ class MainWindow(QMainWindow):
             pending["skill"], pending["correct"], pending["question"]
         )
         pending["applied"] = True
+        self._play_effects()
         self._refresh()
 
     def _on_action_finished(self, side: Side) -> None:
@@ -443,6 +480,7 @@ class MainWindow(QMainWindow):
                 pending["skill"], pending["correct"], pending["question"]
             )
             pending["applied"] = True
+            self._play_effects()
 
         self._pending_action = None
         self._busy = False
@@ -466,6 +504,8 @@ class MainWindow(QMainWindow):
             theme_changed=self._on_theme_changed_from_settings,
             pet_ids=dict(self.pet_ids),
             pet_changed=self._on_pet_changed,
+            max_hp=self.max_hp,
+            max_hp_changed=self._on_max_hp_changed,
         )
         self.settings_dialog.exec()
         self.settings_dialog = None
@@ -488,7 +528,7 @@ class MainWindow(QMainWindow):
             self.turn_label.setText(f"{winner} 获胜！")
             name = "turnWin"
         elif not state.started:
-            self.turn_label.setText("请先随机先手")
+            self.turn_label.setText("游戏准备中…")
             name = "turnIdle"
         else:
             current = self.battle._player(state.current_side.value)

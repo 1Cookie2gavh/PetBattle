@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "stem": "下列哪个是合法的 C++ 变量名？",
+      "options": ["2score", "my-score", "_score2", "class"],
+      "correct_index": 2,
+      "explanation": "标识符只能由字母、数字和下划线组成，且不能以数字开头，也不能是关键字。_score2 以下划线开头且包含数字，合法；2score 以数字开头非法；my-score 含连字符非法；class 是 C++ 关键字不能作标识符。",
+      "difficulty": 2,
+      "chapter": "变量命名规则与数据类型",
+      "subject": "C++"
+    },
+    {
+      "stem": "在 C++ 中，int 类型在大多数平台上通常占用的字节数是？",
+      "options": ["1", "2", "4", "8"],
+      "correct_index": 2,
+      "explanation": "在大多数现代平台上 int 占 4 字节（32 位），取值范围约为 -21 亿到 21 亿。char 通常 1 字节，short 通常 2 字节，long long 通常 8 字节；具体大小依赖实现，但 int 一般为 4 字节。",
+      "difficulty": 1,
+      "chapter": "变量命名规则与数据类型",
+      "subject": "C++"
+    },
+    {
+      "stem": "以下哪个字符常量表示换行符？",
+      "options": ["'\\0'", "'\\n'", "'\\t'", "' '"],
+      "correct_index": 1,
+      "explanation": "转义字符 \\n 表示换行（newline）。\\0 是字符串结束标志空字符，\\t 是水平制表符，' ' 是普通空格字符。这里用单引号表示字符常量，注意与双引号的字符串区分。",
+      "difficulty": 2,
+      "chapter": "变量命名规则与数据类型",
+      "subject": "C++"
+    },
+    {
+      "stem": "C++ 中 bool 类型的变量可以取的两个字面值是？",
+      "options": ["0 和 1", "true 和 false", "-1 和 1", "任意整数"],
+      "correct_index": 1,
+      "explanation": "bool 是布尔类型，只有两个字面值 true（真）和 false（假）。虽然内部常以 1/0 存储且能与整数相互转换，但语义上表示真假的是 true 和 false；给 bool 赋整数时，非零转 true、零转 false。",
+      "difficulty": 1,
+      "chapter": "变量命名规则与数据类型",
+      "subject": "C++"
+    },
+    {
+      "stem": "表达式 \"hello\" 在 C++ 中的类型是？",
+      "options": ["char", "const char 数组（可退化为 const char* 指针）", "std::string", "int"],
+      "correct_index": 1,
+      "explanation": "双引号括起来的字符串字面量类型是 const char[N]（N 为字符数加一，含结尾 \\0），在多数表达式中会退化为 const char* 指针。它并不是 std::string；只有包含 <string> 并写 std::string s = \"hello\" 才会构造 string 对象。",
+      "difficulty": 4,
+      "chapter": "变量命名规则与数据类型",
+      "subject": "C++"
+    },
+    {
+      "stem": "语句 const int x = 5; 中 const 的作用是？",
+      "options": ["使 x 的值可变", "使 x 成为常量，初始化后不能被修改", "把 x 变成全局变量", "加快 x 的运算速度"],
+      "correct_index": 1,
+      "explanation": "const 修饰的变量是只读常量，必须在定义时初始化，之后不能再赋值修改。编译器会阻止对 x 的再次赋值，从而保护数据不被意外改动，它也不等同于预处理宏。",
+      "difficulty": 2,
+      "chapter": "变量命名规则与数据类型",
+      "subject": "C++"
+    },
+    {
+      "stem": "关于 float 和 double，下列说法正确的是？",
+      "options": ["float 精度比 double 高", "double 通常占 8 字节，精度比 float 高", "两者完全一样", "float 只能存整数"],
+      "correct_index": 1,
+      "explanation": "double 是双精度浮点型，通常占 8 字节、约 15 位有效数字；float 是单精度，通常占 4 字节、约 6-7 位有效数字。因此 double 精度更高、范围更大，浮点字面量默认也是 double 类型。",
+      "difficulty": 3,
+      "chapter": "变量命名规则与数据类型",
+      "subject": "C++"
+    },
+    {
+      "stem": "表达式 7 / 2 在 C++ 中的结果是多少？",
+      "options": ["3.5", "3", "4", "编译错误"],
+      "correct_index": 1,
+      "explanation": "当两个操作数都是整数时，/ 执行整数除法，结果为 3，小数部分被直接截断（不是四舍五入）。要得到 3.5 需要至少一边为浮点数，如 7.0 / 2 或 7 / 2.0。",
+      "difficulty": 2,
+      "chapter": "变量命名规则与数据类型",
+      "subject": "C++"
+    },
+    {
+      "stem": "表达式 2 + 3 * 4 的值是？",
+      "options": ["20", "14", "10", "24"],
+      "correct_index": 1,
+      "explanation": "乘法优先级高于加法，先算 3*4=12，再加 2 得 14。若想先算加法需加括号写成 (2+3)*4，结果才是 20。",
+      "difficulty": 1,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "表达式 17 % 5 的值是？",
+      "options": ["3", "2", "4", "1"],
+      "correct_index": 1,
+      "explanation": "% 是取模（求余）运算符，17 除以 5 商为 3、余数为 2，所以结果为 2。取模只能用于整数类型，常用于判断奇偶与整除。",
+      "difficulty": 2,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "表达式 3 > 5 的结果类型是？",
+      "options": ["int", "bool", "char", "double"],
+      "correct_index": 1,
+      "explanation": "关系运算符（>、<、>=、<=、==、!=）的运算结果是布尔值 bool：成立为 true，不成立为 false。3 > 5 不成立，故结果为 false。",
+      "difficulty": 2,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "在 if (x == 5) 中，== 的作用是？",
+      "options": ["把 5 赋值给 x", "判断 x 是否等于 5", "比较大小但只返回整数", "语法错误"],
+      "correct_index": 1,
+      "explanation": "== 是相等比较运算符，判断两边是否相等并返回 bool；而单个 = 是赋值运算符。若误写成 if (x = 5)，则把 5 赋给 x 且因值非零恒为真，是常见 bug。",
+      "difficulty": 3,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "逻辑与运算符 && 的运算规则是？",
+      "options": ["两边都为真时结果为真", "只要一边为真结果就为真", "两边都为假时结果为真", "结果总是整数"],
+      "correct_index": 0,
+      "explanation": "&& 是逻辑与，只有当左右两个操作数都为 true 时结果才为 true，否则为 false。它还具有短路特性：左边为 false 时右边表达式不再求值。",
+      "difficulty": 2,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "表达式 (5 > 3) || (2 > 4) 的结果是？",
+      "options": ["true", "false", "整数 1", "整数 0"],
+      "correct_index": 0,
+      "explanation": "|| 是逻辑或，只要一边为真结果即为真。5>3 为真，所以整个表达式为 true；短路求值下右边的 2>4 甚至不会计算。结果类型是 bool。",
+      "difficulty": 3,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "逻辑非运算符 ! 的作用是？",
+      "options": ["取反布尔值", "按位取反", "自增", "求负数"],
+      "correct_index": 0,
+      "explanation": "! 是一元逻辑非，把 true 变 false、false 变 true，结果类型为 bool。注意区别于按位取反 ~（对整数每一位取反）和负号 -。",
+      "difficulty": 2,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "已知 int a = 5; 执行 int b = ++a; 后，a 和 b 的值分别是？",
+      "options": ["5 和 5", "6 和 5", "6 和 6", "5 和 6"],
+      "correct_index": 2,
+      "explanation": "++a 是前置自增，先把 a 加 1 变成 6，再返回自增后的值赋给 b，所以 a=6、b=6。后置 a++ 则相反：先返回原值再自增，会使 b=5、a=6。",
+      "difficulty": 5,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "已知 int a = 5; 执行 int b = a++; 后，a 和 b 的值分别是？",
+      "options": ["5 和 5", "6 和 5", "5 和 6", "6 和 6"],
+      "correct_index": 1,
+      "explanation": "a++ 是后置自增，表达式先取 a 的原值 5 赋给 b，然后 a 再加 1 变成 6，故 a=6、b=5。这是前置与后置自增最关键的区别。",
+      "difficulty": 5,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "表达式 x += 3 等价于？",
+      "options": ["x = x + 3", "x = 3", "只计算 x + 3 不赋值", "x = x * 3"],
+      "correct_index": 0,
+      "explanation": "+= 是复合赋值运算符，x += 3 等价于 x = x + 3，即把 x 加上 3 后再赋回 x。类似的复合赋值还有 -=、*=、/=、%=。",
+      "difficulty": 2,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "对于表达式 3 & 1 和 3 && 1，下列说法正确的是？",
+      "options": ["两者结果相同且类型相同", "& 是按位与结果为 1（int），&& 是逻辑与结果为 true（bool）", "两者都编译错误", "&& 的结果一定是整数 2"],
+      "correct_index": 1,
+      "explanation": "单个 & 是按位与，3(011) & 1(001) = 1，结果是整数；&& 是逻辑与，两个非零值都为真，结果为 bool true。符号个数不同，含义和结果类型都不同。",
+      "difficulty": 8,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "执行 int a = 2; a *= a + 1; 后 a 的值是？",
+      "options": ["4", "5", "6", "9"],
+      "correct_index": 2,
+      "explanation": "*= 的优先级低于 +，所以先算右侧 a+1=3，再执行 a *= 3，即 a = 2*3 = 6。复合赋值会先计算右侧表达式，再把结果与原值做相应运算。",
+      "difficulty": 6,
+      "chapter": "运算符",
+      "subject": "C++"
+    },
+    {
+      "stem": "要从标准输出打印数据并换行，应使用？",
+      "options": ["cin >> x;", "cout << x << endl;", "scanf(\"%d\", &x);", "print(x);"],
+      "correct_index": 1,
+      "explanation": "cout 是标准输出流对象，配合 << 输出数据，endl 表示换行并刷新缓冲区。cin 用于输入，printf/scanf 是 C 风格函数，而 C++ 没有 print 关键字。",
+      "difficulty": 2,
+      "chapter": "输入输出",
+      "subject": "C++"
+    },
+    {
+      "stem": "语句 int x; cin >> x; 的作用是？",
+      "options": ["向屏幕输出 x", "从标准输入读取一个整数存入 x", "把 x 初始化为 0", "声明一个常量"],
+      "correct_index": 1,
+      "explanation": "cin 是标准输入流对象，>> 是提取运算符，从输入缓冲区读取一个与 x 类型匹配的值（这里是整数）存入 x。读取时遇到空白字符（空格、回车）即结束本项。",
+      "difficulty": 2,
+      "chapter": "输入输出",
+      "subject": "C++"
+    },
+    {
+      "stem": "关于 endl 和 '\\n'，下列说法正确的是？",
+      "options": ["完全等价毫无区别", "endl 换行并刷新缓冲区，'\\n' 只换行不强制刷新", "'\\n' 会刷新缓冲区而 endl 不会", "两者都是字符串"],
+      "correct_index": 1,
+      "explanation": "endl 是操纵符，插入换行符的同时会 flush（刷新）输出缓冲区；'\\n' 只是换行字符，不主动刷新缓冲。频繁使用 endl 可能降低性能，多数情况用 '\\n' 即可。",
+      "difficulty": 5,
+      "chapter": "输入输出",
+      "subject": "C++"
+    },
+    {
+      "stem": "执行 cout << 7 / 2; 屏幕输出是？",
+      "options": ["3.5", "3", "4", "7/2"],
+      "correct_index": 1,
+      "explanation": "7/2 的两个操作数都是 int，执行整数除法得 3，所以输出 3。若要输出 3.5 需写 7.0/2 或进行类型转换。",
+      "difficulty": 3,
+      "chapter": "输入输出",
+      "subject": "C++"
+    },
+    {
+      "stem": "代码中使用 cout 和 cin 但没有 using namespace std; 也没有 std:: 前缀，会怎样？",
+      "options": ["正常运行", "编译错误，找不到 cout/cin", "编译器自动补上命名空间", "运行时崩溃"],
+      "correct_index": 1,
+      "explanation": "cout、cin、endl 定义在 std 命名空间中。若既没有 using namespace std; 也没有写 std::cout，编译器无法找到这些名字，会报编译错误。",
+      "difficulty": 4,
+      "chapter": "输入输出",
+      "subject": "C++"
+    },
+    {
+      "stem": "int a, b; cin >> a >> b; 从键盘输入 \"10 20\" 后，a 和 b 分别是？",
+      "options": ["10 和 20", "20 和 10", "10 和 0", "编译错误"],
+      "correct_index": 0,
+      "explanation": ">> 可以链式使用，依次从输入流提取数据，空白字符作为分隔符。输入 \"10 20\" 时 a 读到 10，b 读到 20。",
+      "difficulty": 3,
+      "chapter": "输入输出",
+      "subject": "C++"
+    },
+    {
+      "stem": "执行 int x=3; if (x > 5) cout << \"A\"; else cout << \"B\"; 输出是？",
+      "options": ["A", "B", "AB", "无输出"],
+      "correct_index": 1,
+      "explanation": "x=3 不满足 x>5 条件，所以执行 else 分支输出 B。if 条件为 false 时会跳过其语句体，转去执行 else 分支。",
+      "difficulty": 2,
+      "chapter": "分支结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "关于 if (a) if (b) cout << \"X\"; else cout << \"Y\"; 中 else 匹配哪个 if？",
+      "options": ["外层 if(a)", "内层 if(b)", "都不匹配", "随机匹配"],
+      "correct_index": 1,
+      "explanation": "C++ 规定 else 总是与最近的、尚未匹配的 if 配对，因此这里 else 匹配内层 if(b)。若想匹配外层必须用花括号把内层 if 明确包起来。",
+      "difficulty": 8,
+      "chapter": "分支结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "switch 语句中若某个 case 后没有 break，会发生？",
+      "options": ["直接跳出 switch", "继续执行下一个 case（穿透）", "编译错误", "重新判断条件"],
+      "correct_index": 1,
+      "explanation": "case 后的 break 用于跳出 switch；若省略，程序会继续顺序执行后面 case 的语句，称为 case 穿透（fall-through），常导致难以发现的错误。",
+      "difficulty": 5,
+      "chapter": "分支结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "C++ 的 switch 语句表达式不能直接使用下列哪种类型？",
+      "options": ["int", "char", "枚举类型", "double"],
+      "correct_index": 3,
+      "explanation": "switch 的表达式必须是整型或能转换为整型的类型（int、char、枚举等），double 等浮点类型不能直接使用，因为浮点数比较不精确。",
+      "difficulty": 4,
+      "chapter": "分支结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "表达式 int m = (a > b ? a : b); 的作用是？",
+      "options": ["求 a+b", "把 a 和 b 中较大者赋给 m", "把较小者赋给 m", "比较两者是否相等"],
+      "correct_index": 1,
+      "explanation": "?: 是三目（条件）运算符，a>b 为真时取 a、否则取 b，因此 m 得到两者中的较大值。它是 if-else 的简洁表达式形式。",
+      "difficulty": 4,
+      "chapter": "分支结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "对于成绩 score，执行 if(score>=90) cout<<\"A\"; else if(score>=80) cout<<\"B\"; else if(score>=60) cout<<\"C\"; else cout<<\"D\"; 当 score=85 时输出是？",
+      "options": ["A", "B", "C", "D"],
+      "correct_index": 1,
+      "explanation": "85 不满足 >=90，但满足 >=80，所以输出 B 并结束整个链。else-if 链从上到下依次判断，第一个成立的分支执行后其余分支被跳过。",
+      "difficulty": 3,
+      "chapter": "分支结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "若误写 if (x = 10)（x 为 int），以下说法正确的是？",
+      "options": ["判断 x 是否等于 10", "把 10 赋给 x，且条件恒为真", "编译错误", "x 保持不变"],
+      "correct_index": 1,
+      "explanation": "单个 = 是赋值，把 10 赋给 x，表达式值为 10（非零即为真），所以 if 分支一定执行。这是把 == 误写成 = 的典型错误，条件永远成立。",
+      "difficulty": 8,
+      "chapter": "分支结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "判断整数 n 是偶数的正确条件是？",
+      "options": ["n % 2 == 0", "n / 2 == 0", "n % 2 == 1", "n & 1 == 0"],
+      "correct_index": 0,
+      "explanation": "偶数能被 2 整除，即 n 对 2 取余为 0，所以条件是 n % 2 == 0。由于 == 优先级低于 %，该写法正确；而 n & 1 == 0 会因优先级问题被错误解析，需要加括号。",
+      "difficulty": 4,
+      "chapter": "分支结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "switch 中 default 分支的作用是？",
+      "options": ["必须放在最前面", "当没有 case 匹配时执行", "匹配所有 case", "可省略但程序会出错"],
+      "correct_index": 1,
+      "explanation": "当 switch 表达式的值与所有 case 常量都不匹配时，执行 default 分支。default 可以省略（此时什么都不做），位置也不限定必须在最后。",
+      "difficulty": 3,
+      "chapter": "分支结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "执行 int x=0; if(x) cout<<\"T\"; else cout<<\"F\"; 输出是？",
+      "options": ["T", "F", "0", "编译错误"],
+      "correct_index": 1,
+      "explanation": "if 的条件可以是整型表达式，0 被视为 false，非 0 被视为 true。x=0 为假，因此执行 else 输出 F。",
+      "difficulty": 3,
+      "chapter": "分支结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "for (int i = 0; i < 10; i++) 循环体执行的次数是？",
+      "options": ["9", "10", "11", "无限次"],
+      "correct_index": 1,
+      "explanation": "i 从 0 开始，条件 i<10 成立时执行，i 依次取 0 到 9 共 10 个值，所以循环体执行 10 次。这是左闭右开区间的典型写法。",
+      "difficulty": 2,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "while 循环与 do-while 循环的主要区别是？",
+      "options": ["没有区别", "do-while 至少执行一次循环体", "while 至少执行一次", "do-while 不能嵌套"],
+      "correct_index": 1,
+      "explanation": "while 先判断条件再决定是否执行，条件初始为假则一次都不执行；do-while 先执行一次循环体再判断条件，因此循环体至少会执行一次。",
+      "difficulty": 3,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "在循环中 break 语句的作用是？",
+      "options": ["跳过本次循环进入下一次", "立即终止并跳出当前循环", "结束整个程序", "回到循环开头"],
+      "correct_index": 1,
+      "explanation": "break 用于立即跳出最近的一层循环（或 switch），不再执行剩余的循环次数。而 continue 只跳过本次循环体剩余语句，进入下一轮判断。",
+      "difficulty": 3,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "在循环中 continue 语句的作用是？",
+      "options": ["终止整个循环", "跳过本次循环剩余语句进入下一轮", "跳出所有嵌套循环", "没有任何作用"],
+      "correct_index": 1,
+      "explanation": "continue 跳过本次循环体中后续的语句，直接进行下一次循环条件判断与迭代。它不会终止循环，只影响当前这一次。",
+      "difficulty": 3,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "执行 for(int i=0;i<3;i++) for(int j=0;j<2;j++) cout<<\"*\"; 共输出多少个 *？",
+      "options": ["5", "6", "3", "2"],
+      "correct_index": 1,
+      "explanation": "外层循环 3 次，内层循环每次 2 次，总执行次数为 3×2=6，输出 6 个星号。嵌套循环的总次数等于各层次数相乘。",
+      "difficulty": 4,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "要计算 1 到 10 的累加和（结果为 55），下列代码片段正确的是？",
+      "options": ["int s=0; for(int i=1;i<=10;i++) s+=i;", "int s=0; for(int i=1;i<10;i++) s+=i;", "int s=0; for(int i=0;i<10;i++) s+=i;", "int s=0; for(int i=1;i<10;i++) s+=i+1;"],
+      "correct_index": 0,
+      "explanation": "i 从 1 取到 10（含 10），初值 s=0，条件 i<=10，累加 s+=i，得到 55。B 只加到 9 得 45；C 从 0 加到 9 得 45；D 累加 2 到 10 得 54，均不正确。",
+      "difficulty": 5,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "下列循环会无限执行的是？",
+      "options": ["for(int i=0;i<10;i++){}", "int i=0; while(i<10){i++;}", "int i=0; while(i<10){}", "for(int i=0;i<10;i+=2){}"],
+      "correct_index": 2,
+      "explanation": "while(i<10) 的循环体内没有改变 i 的语句，i 始终为 0，条件永远成立，形成死循环。其他选项都会使循环变量变化并最终结束。",
+      "difficulty": 4,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "执行 int i=5; do { i++; } while(i<5); 后 i 的值是？",
+      "options": ["5", "6", "4", "死循环"],
+      "correct_index": 1,
+      "explanation": "do-while 先执行循环体 i++ 使 i=6，再判断 i<5 为假退出，所以 i 最终为 6。即使初始条件不成立，do-while 也会执行一次循环体。",
+      "difficulty": 5,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "执行 for(int i=0;i<10;i++){ if(i==5) break; } 后 i 的值是？",
+      "options": ["5", "6", "10", "9"],
+      "correct_index": 0,
+      "explanation": "当 i 等于 5 时执行 break 跳出循环，此时 i 的值就是 5。break 直接终止循环，不会执行迭代步骤 i++（break 在迭代之前生效）。",
+      "difficulty": 6,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "C++11 范围 for 循环 for (int x : arr) 的作用是？",
+      "options": ["遍历 arr 中每个元素并依次赋给 x", "只访问第一个元素", "给整个 arr 赋值", "语法错误"],
+      "correct_index": 0,
+      "explanation": "范围 for 依次取 arr（数组或容器）中的每个元素赋给变量 x，直到遍历完所有元素。它简化了传统下标循环，等价于 for(int i=0;i<n;i++){int x=arr[i]; ...}。",
+      "difficulty": 5,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "for(int i=0; i<5 && i!=3; i++) 循环体执行时 i 的取值序列是？",
+      "options": ["0,1,2", "0,1,2,3", "0,1,2,3,4", "1,2,3"],
+      "correct_index": 0,
+      "explanation": "条件要求 i<5 且 i!=3，当 i 增到 3 时 i!=3 为假，循环终止。因此 i 依次取 0、1、2 共 3 次。",
+      "difficulty": 6,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "执行 for(int i=0;i<5;i++){ if(i%2==0) continue; cout<<i; } 输出是？",
+      "options": ["01234", "13", "024", "1234"],
+      "correct_index": 1,
+      "explanation": "当 i 为偶数时 continue 跳过输出，只有奇数 1 和 3 被打印，输出 13。i++ 仍会执行，所以循环正常推进。",
+      "difficulty": 6,
+      "chapter": "循环结构",
+      "subject": "C++"
+    },
+    {
+      "stem": "int a[5]; 数组的合法下标范围是？",
+      "options": ["1 到 5", "0 到 4", "0 到 5", "1 到 4"],
+      "correct_index": 1,
+      "explanation": "C++ 数组下标从 0 开始，长度为 5 的数组下标是 0、1、2、3、4。访问 a[5] 属于越界，是未定义行为。",
+      "difficulty": 2,
+      "chapter": "数组",
+      "subject": "C++"
+    },
+    {
+      "stem": "int a[5] = {1, 2}; 中未显式初始化的元素是？",
+      "options": ["随机值", "0", "1", "编译错误"],
+      "correct_index": 1,
+      "explanation": "数组提供部分初值时，剩余元素会被自动初始化为 0（值初始化）。所以 a 的内容为 {1,2,0,0,0}。",
+      "difficulty": 4,
+      "chapter": "数组",
+      "subject": "C++"
+    },
+    {
+      "stem": "int a[10]; sizeof(a) / sizeof(a[0]) 的结果是？",
+      "options": ["1", "10", "40", "取决于元素值"],
+      "correct_index": 1,
+      "explanation": "sizeof(a) 是整个数组的字节数（10×4=40），sizeof(a[0]) 是单个元素字节数（4），相除得元素个数 10。这是求数组长度的常用技巧。",
+      "difficulty": 5,
+      "chapter": "数组",
+      "subject": "C++"
+    },
+    {
+      "stem": "数组作为函数参数传递时，实际传递的是？",
+      "options": ["整个数组的副本", "数组首元素的地址（指针）", "数组长度信息", "数组第一个元素的值"],
+      "correct_index": 1,
+      "explanation": "数组名在作为参数传递时会退化为指向首元素的指针，函数内无法通过 sizeof 得到原数组长度，通常需额外传长度参数。也正因如此，函数可以修改原数组元素。",
+      "difficulty": 6,
+      "chapter": "数组",
+      "subject": "C++"
+    },
+    {
+      "stem": "int a[3][4]; 该二维数组共有多少个元素？",
+      "options": ["7", "12", "3", "4"],
+      "correct_index": 1,
+      "explanation": "二维数组元素个数等于各维相乘，3×4=12。第一维表示行数，第二维表示列数，访问 a[i][j] 时 i 范围 0-2、j 范围 0-3。",
+      "difficulty": 3,
+      "chapter": "数组",
+      "subject": "C++"
+    },
+    {
+      "stem": "char s[] = \"abc\"; 数组 s 的长度是？",
+      "options": ["3", "4", "5", "不确定"],
+      "correct_index": 1,
+      "explanation": "字符串字面量 \"abc\" 末尾隐含一个 '\\0' 结束符，用它初始化字符数组时数组长度是字符数加 1，即 4（字符 a、b、c 和 '\\0'）。",
+      "difficulty": 4,
+      "chapter": "数组",
+      "subject": "C++"
+    },
+    {
+      "stem": "访问 int a[5]; 中的 a[5] 会导致？",
+      "options": ["正常访问最后一个元素", "数组越界，未定义行为", "编译错误", "数组自动扩容"],
+      "correct_index": 1,
+      "explanation": "a[5] 超出了下标范围 0-4（最后一个元素是 a[4]），属于越界访问，结果是未定义行为，可能读到垃圾值或破坏内存，C++ 不会自动检查或扩容。",
+      "difficulty": 5,
+      "chapter": "数组",
+      "subject": "C++"
+    },
+    {
+      "stem": "遍历数组 int a[n] 时，下列循环条件正确的是？",
+      "options": ["for(int i=0;i<=n;i++)", "for(int i=0;i<n;i++)", "for(int i=1;i<=n;i++)", "for(int i=0;i<n-1;i++)"],
+      "correct_index": 1,
+      "explanation": "下标从 0 到 n-1，所以条件应为 i<n，刚好遍历 n 个元素且不会越界。i<=n 会访问 a[n] 造成越界，i<n-1 会漏掉最后一个元素。",
+      "difficulty": 3,
+      "chapter": "数组",
+      "subject": "C++"
+    },
+    {
+      "stem": "已定义 int a[3], b[3]; 下列哪个赋值语句是错误的？",
+      "options": ["a[0] = 1;", "b[1] = a[0];", "a = b;", "a[2] = b[2];"],
+      "correct_index": 2,
+      "explanation": "数组名是常量指针，不能作为整体赋值，a = b; 非法。只能逐个元素赋值或用循环拷贝。其他选项都是对单个元素的合法赋值。",
+      "difficulty": 6,
+      "chapter": "数组",
+      "subject": "C++"
+    },
+    {
+      "stem": "关于字符数组和 std::string，下列说法错误的是？",
+      "options": ["string 能自动管理内存和长度", "字符数组大小固定", "string 可以用 + 连接", "字符数组能直接用 = 整体赋值"],
+      "correct_index": 3,
+      "explanation": "字符数组（C 风格字符串）不能直接用 = 整体赋值，需逐字符处理或用 strcpy；而 std::string 支持 = 赋值和 + 拼接，并能自动扩容。故 D 说法错误。",
+      "difficulty": 5,
+      "chapter": "数组",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::string s = \"hello\"; s.size() 的值是？",
+      "options": ["4", "5", "6", "7"],
+      "correct_index": 1,
+      "explanation": "size() 返回字符串中字符的个数，\"hello\" 有 5 个字符，不包括结尾的 '\\0'（std::string 内部管理结束符但不把它计入长度）。",
+      "difficulty": 2,
+      "chapter": "字符串",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::string a=\"ab\", b=\"cd\"; 表达式 a + b 的结果是？",
+      "options": ["abcd", "ab", "cd", "编译错误"],
+      "correct_index": 0,
+      "explanation": "std::string 重载了 + 运算符用于字符串拼接，a+b 得到新字符串 \"abcd\"，原 a、b 不变。也可写 a += b 直接追加到 a 末尾。",
+      "difficulty": 2,
+      "chapter": "字符串",
+      "subject": "C++"
+    },
+    {
+      "stem": "比较两个 std::string 是否相等，应使用？",
+      "options": ["strcmp 函数", "== 运算符", "compareTo 函数", "两个字符串直接相减"],
+      "correct_index": 1,
+      "explanation": "std::string 重载了 == 运算符，可直接用 s1 == s2 判断内容是否相等。strcmp 是 C 风格字符数组的比较函数，对 string 需先调用 c_str()。",
+      "difficulty": 3,
+      "chapter": "字符串",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::string s = \"abc\"; s[0] 的值是？",
+      "options": ["'a'", "'b'", "'c'", "'\\0'"],
+      "correct_index": 0,
+      "explanation": "string 支持下标访问，从 0 开始，s[0] 是第一个字符 'a'，s[2] 是 'c'。注意下标越界同样是危险操作。",
+      "difficulty": 2,
+      "chapter": "字符串",
+      "subject": "C++"
+    },
+    {
+      "stem": "要读取一行可能包含空格的字符串，应使用？",
+      "options": ["cin >> s;", "getline(cin, s);", "scanf(\"%s\", s);", "cin.get();"],
+      "correct_index": 1,
+      "explanation": "cin >> s 遇到空格即停止，只能读一个单词；getline(cin, s) 读取整行直到回车，能包含空格。scanf 的 %s 同样遇空格停止。",
+      "difficulty": 4,
+      "chapter": "字符串",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::string s = \"hello\"; s.substr(1, 3) 的结果是？",
+      "options": ["\"hel\"", "\"ell\"", "\"ello\"", "\"lo\""],
+      "correct_index": 1,
+      "explanation": "substr(pos, len) 从下标 pos 开始取 len 个字符。s.substr(1,3) 从下标 1（字符 e）开始取 3 个，得到 \"ell\"。",
+      "difficulty": 5,
+      "chapter": "字符串",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::string s = \"hello\"; 若 s.find(\"ll\") 返回值是 2，说明？",
+      "options": ["没有找到子串", "子串 ll 首次出现在下标 2 处", "字符串长度为 2", "查找失败"],
+      "correct_index": 1,
+      "explanation": "find 返回子串首次出现的位置下标，返回 2 表示 \"ll\" 从 s 的下标 2 开始。若找不到则返回 std::string::npos。",
+      "difficulty": 5,
+      "chapter": "字符串",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::string 的 c_str() 成员函数返回什么？",
+      "options": ["整数长度", "指向 C 风格字符串（以 '\\0' 结尾的 const char*）的指针", "一个新的 string", "布尔值"],
+      "correct_index": 1,
+      "explanation": "c_str() 返回一个指向内部以 '\\0' 结尾的 const char* 指针，用于兼容需要 C 风格字符串的函数，例如 printf(\"%s\", s.c_str())。",
+      "difficulty": 6,
+      "chapter": "字符串",
+      "subject": "C++"
+    },
+    {
+      "stem": "C++ 函数定义中，返回值类型写在什么位置？",
+      "options": ["函数名之后", "函数名之前", "参数列表之后", "函数体内部"],
+      "correct_index": 1,
+      "explanation": "函数定义格式为：返回值类型 函数名(参数列表) { 函数体 }。返回值类型写在函数名之前，如 int add(int a, int b)。",
+      "difficulty": 1,
+      "chapter": "函数",
+      "subject": "C++"
+    },
+    {
+      "stem": "返回值类型为 void 的函数表示？",
+      "options": ["返回 0", "不返回任何值", "返回空指针", "返回布尔假"],
+      "correct_index": 1,
+      "explanation": "void 表示函数不返回任何值，函数体内可用 return; 提前结束（后面不带值），但不能 return 一个具体数值。",
+      "difficulty": 2,
+      "chapter": "函数",
+      "subject": "C++"
+    },
+    {
+      "stem": "C++ 函数参数默认按值传递，这意味着？",
+      "options": ["函数内修改会影响实参", "函数内得到的是实参的副本，修改不影响实参", "必须传指针", "参数不能是基本类型"],
+      "correct_index": 1,
+      "explanation": "按值传递会把实参的值复制一份给形参，函数内对形参的修改只作用于副本，不影响调用处的实参。想修改实参需传引用或指针。",
+      "difficulty": 5,
+      "chapter": "函数",
+      "subject": "C++"
+    },
+    {
+      "stem": "要让函数能直接修改调用者的变量，参数应声明为？",
+      "options": ["值传递 int x", "引用传递 int &x", "常量 const int x", "全局常量"],
+      "correct_index": 1,
+      "explanation": "引用传递 int &x 让形参成为实参的别名，函数内对 x 的修改直接作用于实参。这是 C++ 区别于 C 的重要特性。",
+      "difficulty": 5,
+      "chapter": "函数",
+      "subject": "C++"
+    },
+    {
+      "stem": "在有返回值的函数中执行 return 5; 会？",
+      "options": ["结束函数并返回 5 给调用者", "继续执行后面的语句", "返回 5 但函数不结束", "编译错误"],
+      "correct_index": 0,
+      "explanation": "return 语句立即结束函数执行，并把其值返回给调用者。return 之后的函数体语句不会被执行。",
+      "difficulty": 3,
+      "chapter": "函数",
+      "subject": "C++"
+    },
+    {
+      "stem": "函数原型（声明）的主要作用是？",
+      "options": ["分配内存", "告诉编译器函数的名字、参数和返回类型，便于使用前检查", "定义函数体", "执行一条命令"],
+      "correct_index": 1,
+      "explanation": "函数声明（原型）让编译器在函数定义之前就知道其签名，从而能检查调用时的参数类型与个数是否正确。函数定义才包含具体函数体。",
+      "difficulty": 4,
+      "chapter": "函数",
+      "subject": "C++"
+    },
+    {
+      "stem": "递归函数是指？",
+      "options": ["调用其他函数的函数", "函数体内调用自身的函数", "没有返回值的函数", "主函数"],
+      "correct_index": 1,
+      "explanation": "递归是函数在自己的函数体内调用自己，必须有一个基线（终止）条件防止无限递归。经典例子是求阶乘和斐波那契数列。",
+      "difficulty": 4,
+      "chapter": "函数",
+      "subject": "C++"
+    },
+    {
+      "stem": "函数 void f(int x = 10); 中默认参数的作用是？",
+      "options": ["x 只能是 10", "调用 f() 不传参时 x 使用默认值 10", "函数返回 10", "每次调用都忽略实参"],
+      "correct_index": 1,
+      "explanation": "默认参数允许调用时省略该参数，此时编译器自动用默认值 10 填充。若显式传参则以传入值为准。",
+      "difficulty": 5,
+      "chapter": "函数",
+      "subject": "C++"
+    },
+    {
+      "stem": "定义 int add(int a, int b); 调用 add(1) 会？",
+      "options": ["正常返回 1", "编译错误（参数个数不匹配且无默认值）", "把 b 当作 0", "自动补齐参数"],
+      "correct_index": 1,
+      "explanation": "add 需要两个 int 参数，只传一个且没有默认值会导致编译错误。C++ 不允许像某些语言那样自动补默认参数。",
+      "difficulty": 4,
+      "chapter": "函数",
+      "subject": "C++"
+    },
+    {
+      "stem": "在函数内部定义的变量默认是？",
+      "options": ["全局变量", "局部变量，作用域限于函数内", "静态变量", "常量"],
+      "correct_index": 1,
+      "explanation": "函数内定义的变量是局部变量，只在函数执行期间存在、作用域限于函数体，函数返回后销毁。想跨调用保持其值需加 static。",
+      "difficulty": 3,
+      "chapter": "函数",
+      "subject": "C++"
+    },
+    {
+      "stem": "C++ 中 struct（结构体）主要用于？",
+      "options": ["定义循环", "把不同类型的数据组合成一个新的自定义类型", "做数学运算", "替代函数"],
+      "correct_index": 1,
+      "explanation": "struct 允许把多个不同类型的数据成员打包成一个自定义类型，便于描述如「学生（姓名、年龄、成绩）」这样的复合对象。",
+      "difficulty": 2,
+      "chapter": "结构体",
+      "subject": "C++"
+    },
+    {
+      "stem": "C++ 中 struct 的成员默认的访问修饰符是？",
+      "options": ["private", "protected", "public", "没有访问限制的概念"],
+      "correct_index": 2,
+      "explanation": "struct 的成员默认是 public（公有），而 class 的成员默认是 private。这是 struct 与 class 在 C++ 中的主要区别之一。",
+      "difficulty": 4,
+      "chapter": "结构体",
+      "subject": "C++"
+    },
+    {
+      "stem": "定义 struct Point { int x, y; }; Point p; 访问成员 x 的正确方式是？",
+      "options": ["p->x", "p.x", "Point.x", "x.p"],
+      "correct_index": 1,
+      "explanation": "对象用点号 . 访问成员，如 p.x；只有指针才用箭头 ->，如 Point* ptr = &p; ptr->x。Point.x 是类型名加点号，非法。",
+      "difficulty": 3,
+      "chapter": "结构体",
+      "subject": "C++"
+    },
+    {
+      "stem": "struct S { char c; int i; }; 在常见平台上 sizeof(S) 通常是？",
+      "options": ["1", "4", "5", "8（受内存对齐影响）"],
+      "correct_index": 3,
+      "explanation": "由于内存对齐，char(1 字节) 后要填充 3 字节再放 int(4 字节)，总共 8 字节。结构体大小不是成员字节的简单相加，需考虑对齐带来的 padding。",
+      "difficulty": 8,
+      "chapter": "结构体",
+      "subject": "C++"
+    },
+    {
+      "stem": "struct Student { string name; int score; }; Student cls[3]; 访问第二个学生成绩应写？",
+      "options": ["cls[1].score", "cls[2].score", "cls[1]->score", "cls.score[1]"],
+      "correct_index": 0,
+      "explanation": "数组下标从 0 开始，第二个学生是 cls[1]，用点号访问其 score 成员即 cls[1].score。cls 是对象数组而非指针数组，不能用 ->。",
+      "difficulty": 4,
+      "chapter": "结构体",
+      "subject": "C++"
+    },
+    {
+      "stem": "C++ 中 struct 与 class 最主要的默认区别是？",
+      "options": ["struct 不能有成员函数", "struct 默认 public，class 默认 private", "class 不能继承", "两者没有任何区别"],
+      "correct_index": 1,
+      "explanation": "两者几乎通用，默认访问权限不同：struct 成员默认 public，class 成员默认 private；默认继承方式 struct 是 public、class 是 private。struct 同样可以有成员函数。",
+      "difficulty": 5,
+      "chapter": "结构体",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::stack 的数据组织原则是？",
+      "options": ["先进先出 FIFO", "后进先出 LIFO", "随机访问", "按大小排序"],
+      "correct_index": 1,
+      "explanation": "栈是后进先出（LIFO, Last In First Out）结构，最后压入的元素最先被弹出。函数调用栈、浏览器的后退都是栈的典型例子。",
+      "difficulty": 2,
+      "chapter": "栈",
+      "subject": "C++"
+    },
+    {
+      "stem": "向 std::stack<int> s 依次 push(1), push(2)，再执行 s.top() 得到的值是？",
+      "options": ["1", "2", "3", "随机值"],
+      "correct_index": 1,
+      "explanation": "top() 返回栈顶元素但不弹出。压入 1 再压入 2 后，栈顶是最后压入的 2，所以 s.top() 为 2。若要取出并移除需用 pop()（pop 不返回值）。",
+      "difficulty": 4,
+      "chapter": "栈",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::stack 的 pop() 成员函数的作用是？",
+      "options": ["返回栈顶元素但不删除", "删除栈顶元素但不返回其值", "返回并删除栈底元素", "清空整个栈"],
+      "correct_index": 1,
+      "explanation": "pop() 只移除栈顶元素，返回类型为 void 不返回任何值；要读取栈顶用 top()。因此通常先 top() 取值再 pop() 删除。",
+      "difficulty": 4,
+      "chapter": "栈",
+      "subject": "C++"
+    },
+    {
+      "stem": "判断 std::stack 是否为空，应使用？",
+      "options": ["size() == 0", "empty()", "isNull()", "top() == 0"],
+      "correct_index": 1,
+      "explanation": "empty() 返回 bool，栈空时为 true。size()==0 虽也能判断但不是最直接；在空栈上调用 top() 是未定义行为，必须先判空。",
+      "difficulty": 3,
+      "chapter": "栈",
+      "subject": "C++"
+    },
+    {
+      "stem": "下列哪项不是栈的典型应用？",
+      "options": ["函数调用时的现场保护", "表达式求值/括号匹配", "广度优先搜索 BFS", "撤销(Undo)操作"],
+      "correct_index": 2,
+      "explanation": "栈用于深度优先、函数调用、括号匹配、撤销等后进先出场景；广度优先搜索 BFS 需要先进先出的顺序，应使用队列而非栈。",
+      "difficulty": 6,
+      "chapter": "栈",
+      "subject": "C++"
+    },
+    {
+      "stem": "使用 std::stack 需要包含的头文件是？",
+      "options": ["<vector>", "<stack>", "<queue>", "<list>"],
+      "correct_index": 1,
+      "explanation": "std::stack 定义在 <stack> 头文件中。它默认以 deque 为底层容器，但作为容器适配器对外只暴露栈的操作接口。",
+      "difficulty": 3,
+      "chapter": "栈",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::queue 的数据组织原则是？",
+      "options": ["先进先出 FIFO", "后进先出 LIFO", "随机访问", "按优先级出队"],
+      "correct_index": 0,
+      "explanation": "队列是先进先出（FIFO, First In First Out）结构，最先入队的元素最先出队。排队买票就是典型的队列模型。",
+      "difficulty": 2,
+      "chapter": "队列",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::queue<int> q; 依次 push(1), push(2) 后，q.front() 和 q.back() 分别是？",
+      "options": ["1 和 2", "2 和 1", "2 和 2", "1 和 1"],
+      "correct_index": 0,
+      "explanation": "front() 返回队首（最先入队）元素 1，back() 返回队尾（最后入队）元素 2。出队 pop() 从队首移除，所以 1 会先被取走。",
+      "difficulty": 4,
+      "chapter": "队列",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::queue 的 pop() 作用是？",
+      "options": ["返回队首但不删除", "删除队首元素但不返回值", "删除队尾元素", "清空队列"],
+      "correct_index": 1,
+      "explanation": "queue::pop() 移除队首元素，返回类型为 void 不返回其值。要取队首值用 front()，通常先 front() 取值再 pop() 删除。",
+      "difficulty": 4,
+      "chapter": "队列",
+      "subject": "C++"
+    },
+    {
+      "stem": "广度优先搜索（BFS）通常借助哪种数据结构实现？",
+      "options": ["栈", "队列", "优先队列", "二叉树"],
+      "correct_index": 1,
+      "explanation": "BFS 按层遍历，需要先进先出的顺序，因此用队列；而 DFS 深度优先用栈。队列保证了先访问的节点先被扩展。",
+      "difficulty": 5,
+      "chapter": "队列",
+      "subject": "C++"
+    },
+    {
+      "stem": "使用 std::queue 需要包含的头文件是？",
+      "options": ["<stack>", "<queue>", "<deque>", "<vector>"],
+      "correct_index": 1,
+      "explanation": "std::queue 定义在 <queue> 头文件中。它同样是容器适配器，默认底层用 deque 来实现。",
+      "difficulty": 3,
+      "chapter": "队列",
+      "subject": "C++"
+    },
+    {
+      "stem": "对空队列调用 q.front() 会？",
+      "options": ["返回 0", "未定义行为", "返回 -1", "自动等待"],
+      "correct_index": 1,
+      "explanation": "front() 要求队列非空，对空队列调用是未定义行为，可能导致程序崩溃。应先调用 q.empty() 判断非空再访问队首。",
+      "difficulty": 5,
+      "chapter": "队列",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::vector 是？",
+      "options": ["固定大小数组", "动态大小的数组（顺序容器）", "链表", "栈"],
+      "correct_index": 1,
+      "explanation": "std::vector 是可动态扩容的顺序容器，元素在内存中连续存放，支持随机访问。它比普通数组更灵活，能自动管理内存。",
+      "difficulty": 2,
+      "chapter": "列表与vector",
+      "subject": "C++"
+    },
+    {
+      "stem": "向 std::vector<int> v 添加元素到末尾，应使用？",
+      "options": ["v.add(x)", "v.push_back(x)", "v.insert(x)", "v.append(x)"],
+      "correct_index": 1,
+      "explanation": "push_back(x) 在 vector 尾部追加一个元素，必要时自动扩容。vector 没有 add/append 方法；insert 需要指定位置的迭代器。",
+      "difficulty": 3,
+      "chapter": "列表与vector",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::vector<int> v = {1,2,3}; v.size() 的值是？",
+      "options": ["2", "3", "4", "取决于容量"],
+      "correct_index": 1,
+      "explanation": "size() 返回当前元素个数，这里是 3。注意区别于 capacity()（已分配容量），容量可能大于 size。",
+      "difficulty": 3,
+      "chapter": "列表与vector",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::vector<int> v = {10,20,30}; v[1] 的值是？",
+      "options": ["10", "20", "30", "越界"],
+      "correct_index": 1,
+      "explanation": "vector 支持下标随机访问，从 0 开始，v[0]=10、v[1]=20、v[2]=30，所以 v[1] 为 20。也可用 at(1)，它带越界检查。",
+      "difficulty": 2,
+      "chapter": "列表与vector",
+      "subject": "C++"
+    },
+    {
+      "stem": "std::list 与 std::vector 的主要区别是？",
+      "options": ["list 是双向链表，插入删除快但不支持随机访问；vector 连续存储支持随机访问", "两者完全相同", "list 只能存整数", "vector 是链表结构"],
+      "correct_index": 0,
+      "explanation": "std::list 是双向链表，任意位置插入删除 O(1) 但只能顺序访问；std::vector 连续存储，随机访问 O(1) 但中间插入删除需移动元素。",
+      "difficulty": 6,
+      "chapter": "列表与vector",
+      "subject": "C++"
+    },
+    {
+      "stem": "相比普通数组，std::vector 的主要优势是？",
+      "options": ["运行速度一定更快", "能动态改变大小、自动管理内存且自带 size() 等方法", "占用内存更少", "完全不会越界"],
+      "correct_index": 1,
+      "explanation": "vector 能运行时动态增删元素、自动分配释放内存，并提供 size()、push_back() 等便利接口。它并非绝对更快或更省内存，下标访问仍可能越界。",
+      "difficulty": 5,
+      "chapter": "列表与vector",
+      "subject": "C++"
+    }
+  ]
+}

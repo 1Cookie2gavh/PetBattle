@@ -1,4 +1,4 @@
-"""题库管理窗口：表格增删改题目、拖拽列宽、导入导出、脱敏显示、双主题。"""
+"""题库管理窗口：多题库切换、表格增删改、多选批量删除、导入导出、脱敏显示、双主题。"""
 from __future__ import annotations
 
 from pathlib import Path
@@ -33,15 +33,17 @@ STEM_ONLY_COLUMNS = {0}
 class QuestionEditor(QDialog):
     """题库管理对话框。所有修改只在点击“保存”后才写入文件。
 
+    - 顶部“题库选择”下拉可在内置/科学/英语/Python/C++ 题库间切换。
+    - 表格支持多选（Ctrl/Shift 点选），点“删除选中”可一次删多行。
     - 每列列宽可用鼠标拖拽调整（QHeaderView 交互模式）。
     - “导入题库”“导出题库”通过文件对话框选择 JSON，导入前先校验格式。
-    - “脱敏模式”勾选后表格只显示题干列，隐藏其余列；不影响实际答题逻辑。
+    - “脱敏模式”默认勾选，表格只显示题干列，隐藏其余列；不影响答题逻辑。
     """
 
     def __init__(self, bank: QuestionBank, theme: str = "dark", parent=None):
         super().__init__(parent)
         self.setWindowTitle("题库管理")
-        self.resize(960, 560)
+        self.resize(1000, 580)
         self.setWindowFlag(Qt.WindowType.WindowContextHelpButtonHint, False)
         self.bank = bank
         self.theme = theme
@@ -51,41 +53,53 @@ class QuestionEditor(QDialog):
         layout.setContentsMargins(14, 14, 14, 14)
         layout.setSpacing(10)
 
-        src = "用户题库" if bank.using_user_file else "内置题库"
-        info = QLabel(f"当前来源：{src}　|　题目数量：{len(bank.questions)}　"
-                      f"题库位置：{bank.active_path}")
-        info.setObjectName("hintLabel")
-        info.setWordWrap(True)
-        layout.addWidget(info)
+        # ---------- 题库选择 ----------
+        bank_row = QHBoxLayout()
+        bank_row.addWidget(QLabel("题库选择："))
+        self.bank_combo = QComboBox()
+        for bank_id, name in bank.bank_names():
+            self.bank_combo.addItem(name, bank_id)
+        current_index = self.bank_combo.findData(bank.current_bank)
+        if current_index >= 0:
+            self.bank_combo.setCurrentIndex(current_index)
+        self.bank_combo.currentIndexChanged.connect(self._on_bank_changed)
+        bank_row.addWidget(self.bank_combo, 1)
 
         # ---------- 工具行：脱敏模式勾选框 ----------
-        self.desensitize_box = QCheckBox("脱敏模式（表格只显示题干，隐藏选项/答案/解析；不影响答题）")
+        self.desensitize_box = QCheckBox("脱敏模式（只显示题干；不影响答题）")
         self.desensitize_box.setChecked(True)   # 需求：默认开启脱敏，只显示题干
         self.desensitize_box.toggled.connect(self._apply_columns_visibility)
-        layout.addWidget(self.desensitize_box)
+        bank_row.addWidget(self.desensitize_box)
+        layout.addLayout(bank_row)
+
+        self.info = QLabel("")
+        self.info.setObjectName("hintLabel")
+        self.info.setWordWrap(True)
+        layout.addWidget(self.info)
 
         # ---------- 表格 ----------
         self.table = QTableWidget()
         self.table.setColumnCount(len(COLUMNS))
         self.table.setHorizontalHeaderLabels(COLUMNS)
         self.table.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
+        self.table.setSelectionMode(QAbstractItemView.SelectionMode.ExtendedSelection)
         self.table.setEditTriggers(QAbstractItemView.EditTrigger.DoubleClicked)
         self.table.setAlternatingRowColors(True)
 
         header = self.table.horizontalHeader()
-        # 关键：把每一列都设为 Interactive，用户可用鼠标拖拽调整列宽
         for col in range(len(COLUMNS)):
             header.setSectionResizeMode(col, QHeaderView.ResizeMode.Interactive)
-        header.setStretchLastSection(True)  # 最后一列自动填满剩余空间
+        header.setStretchLastSection(True)
         layout.addWidget(self.table)
 
+        self._refresh_info()
         self._load_rows(bank.questions)
         self._apply_columns_visibility(self.desensitize_box.isChecked())
 
         # ---------- 按钮区 ----------
         btn_row = QHBoxLayout()
         add_btn = QPushButton("➕ 添加题目")
-        del_btn = QPushButton("🗑 删除选中")
+        del_btn = QPushButton("🗑 删除选中（可多选）")
         save_btn = QPushButton("💾 保存题库")
         import_btn = QPushButton("📥 导入题库")
         export_btn = QPushButton("📤 导出题库")
@@ -96,7 +110,7 @@ class QuestionEditor(QDialog):
             btn_row.addWidget(b)
 
         add_btn.clicked.connect(self._add_row)
-        del_btn.clicked.connect(self._delete_row)
+        del_btn.clicked.connect(self._delete_rows)
         save_btn.clicked.connect(self._save)
         import_btn.clicked.connect(self._import)
         export_btn.clicked.connect(self._export)
@@ -105,22 +119,53 @@ class QuestionEditor(QDialog):
         layout.addLayout(btn_row)
 
         hint = QLabel(
-            "提示：双击单元格可编辑；“正确答案”列请从下拉框选择 A/B/C/D。"
-            "拖拽表头分隔线可调整列宽。"
+            "提示：双击单元格可编辑；“正确答案/难度”列从下拉框选择。"
+            "按住 Ctrl/Shift 可多选行后批量删除；拖拽表头可调整列宽。"
         )
         hint.setObjectName("hintLabel")
         hint.setWordWrap(True)
         layout.addWidget(hint)
+
+    # ---------- 题库切换 ----------
+
+    def _refresh_info(self) -> None:
+        src = "用户题库" if self.bank.using_user_file else "内置题库"
+        self.info.setText(
+            f"当前题库：「{self.bank.bank_name}」　来源：{src}　|　"
+            f"题目数量：{len(self.bank.questions)}　|　位置：{self.bank.active_path}"
+        )
+
+    def _on_bank_changed(self) -> None:
+        """切换题库：先丢弃未保存的表格改动（提示确认），再载入新题库。"""
+        bank_id = self.bank_combo.currentData()
+        if not bank_id:
+            return
+        if self.bank.current_bank == bank_id:
+            return
+        reply = QMessageBox.question(
+            self, "切换题库",
+            "切换题库将丢弃当前未保存的表格修改，确定继续吗？",
+            QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
+        )
+        if reply != QMessageBox.StandardButton.Yes:
+            # 还原下拉框到当前题库
+            idx = self.bank_combo.findData(self.bank.current_bank)
+            if idx >= 0:
+                self.bank_combo.blockSignals(True)
+                self.bank_combo.setCurrentIndex(idx)
+                self.bank_combo.blockSignals(False)
+            return
+        self.bank.switch_bank(bank_id)
+        self._refresh_info()
+        self._load_rows(self.bank.questions)
+        self._apply_columns_visibility(self.desensitize_box.isChecked())
 
     # ---------- 脱敏显示 ----------
 
     def _apply_columns_visibility(self, desensitized: bool) -> None:
         """脱敏模式下只显示题干列；隐藏列不影响 _collect() 读取实际数据。"""
         for col in range(len(COLUMNS)):
-            if desensitized and col not in STEM_ONLY_COLUMNS:
-                self.table.setColumnHidden(col, True)
-            else:
-                self.table.setColumnHidden(col, False)
+            self.table.setColumnHidden(col, desensitized and col not in STEM_ONLY_COLUMNS)
 
     # ---------- 表格操作 ----------
 
@@ -135,22 +180,16 @@ class QuestionEditor(QDialog):
         row = self.table.rowCount()
         self.table.insertRow(row)
 
-        # 列顺序：0题干 1-A 2-B 3-C 4-D 5-正确答案 6-解析 7-难度
-        # 注意：正确答案列(5)是由下拉框占据的 cellWidget，不能塞文本条目；
-        # 解析必须写到第 6 列。旧代码把 explanation 拼进 values 导致错位，
-        # 解析挤到列5被下拉框覆盖、列6永远为空——这里显式分列写入修正。
-        text_values = [q.stem] + q.options[:4] + [q.explanation]
+        text_values = [q.stem] + (q.options[:4] + [""] * 4)[:4] + [q.explanation]
         for col, value in enumerate(text_values):
             target_col = col if col < 5 else 6   # 跳过第5列(正确答案)
             self.table.setItem(row, target_col, QTableWidgetItem(value))
 
-        # “正确答案”用下拉框，学生不容易填错
         combo = QComboBox()
         combo.addItems(["A", "B", "C", "D"])
-        combo.setCurrentIndex(q.correct_index)
+        combo.setCurrentIndex(max(0, min(3, q.correct_index)))
         self.table.setCellWidget(row, 5, combo)
 
-        # 难度用 1-10 的下拉框，避免手动输入越界
         diff_combo = QComboBox()
         diff_combo.addItems([str(i) for i in range(1, 11)])
         diff_combo.setCurrentIndex(max(0, min(9, q.difficulty - 1)))
@@ -160,21 +199,19 @@ class QuestionEditor(QDialog):
         self._append_row()
         self.table.scrollToBottom()
 
-    def _delete_row(self) -> None:
-        row = self.table.currentRow()
-        if row < 0:
-            QMessageBox.information(self, "提示", "请先选中要删除的题目行。")
+    def _delete_rows(self) -> None:
+        """删除所有选中行（支持多选，从后往前删避免索引错乱）。"""
+        rows = sorted({idx.row() for idx in self.table.selectedIndexes()})
+        if not rows:
+            QMessageBox.information(self, "提示", "请先选中要删除的题目行（可多选）。")
             return
-        self.table.removeRow(row)
+        for row in reversed(rows):
+            self.table.removeRow(row)
 
     # ---------- 读写 ----------
 
     def _collect(self) -> list[Question]:
-        """从表格读出所有题目（下拉框的答案索引转回数字）。
-
-        注意：即使脱敏模式隐藏了列，这里依然读取全部列的数据，
-        因此隐藏列只影响显示，不影响题目内容和答题逻辑。
-        """
+        """从表格读出所有题目，空选项会被剔除（兼容 2-4 个选项）。"""
         questions: list[Question] = []
         for row in range(self.table.rowCount()):
             def cell(col: int) -> str:
@@ -186,9 +223,14 @@ class QuestionEditor(QDialog):
             diff_combo = self.table.cellWidget(row, DIFFICULTY_COL)
             difficulty = (diff_combo.currentIndex() + 1
                           if isinstance(diff_combo, QComboBox) else 1)
+            options = [cell(1), cell(2), cell(3), cell(4)]
+            options = [o for o in options if o.strip()]  # 保留实际非空选项
+            # correct 被裁剪后可能越界：回退到 0
+            if correct >= len(options):
+                correct = 0
             questions.append(Question(
                 stem=cell(0),
-                options=[cell(1), cell(2), cell(3), cell(4)],
+                options=options if options else ["", ""],
                 correct_index=correct,
                 explanation=cell(6),
                 difficulty=difficulty,
@@ -199,6 +241,7 @@ class QuestionEditor(QDialog):
         questions = self._collect()
         ok, message = self.bank.save(questions)
         if ok:
+            self._refresh_info()
             QMessageBox.information(self, "保存成功", message)
             self.accept()
         else:
@@ -215,18 +258,17 @@ class QuestionEditor(QDialog):
         if questions is None:
             QMessageBox.warning(self, "导入失败", message)
             return
-        # 校验通过：载入表格（此时还未写盘，点“保存”才真正生效）
         self._load_rows(questions)
         QMessageBox.information(
             self, "导入成功",
-            f"{message}\n已载入表格，点击“保存题库”后写入游戏本体目录。",
+            f"{message}\n已载入表格，点击“保存题库”后写入当前题库。",
         )
 
     def _export(self) -> None:
         """把当前表格里的题库导出为 JSON 文件。"""
         questions = self._collect()
         path, _ = QFileDialog.getSaveFileName(
-            self, "导出题库", "questions.json", "JSON 题库 (*.json);;所有文件 (*)"
+            self, "导出题库", f"{self.bank.filename}", "JSON 题库 (*.json);;所有文件 (*)"
         )
         if not path:
             return
@@ -239,13 +281,14 @@ class QuestionEditor(QDialog):
     def _reset(self) -> None:
         reply = QMessageBox.question(
             self, "恢复内置题库",
-            "这会删除用户修改过的题库，恢复成程序自带的题目。确定继续吗？",
+            "这会删除当前题库的用户修改，恢复成程序自带的题目。确定继续吗？",
             QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
         )
         if reply == QMessageBox.StandardButton.Yes:
             ok, message = self.bank.reset_to_builtin()
             if ok:
                 QMessageBox.information(self, "已恢复", message)
+                self._refresh_info()
                 self._load_rows(self.bank.questions)
                 self._apply_columns_visibility(self.desensitize_box.isChecked())
             else:

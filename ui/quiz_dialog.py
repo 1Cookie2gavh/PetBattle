@@ -57,7 +57,7 @@ class QuizDialog(QDialog):
         layout.setContentsMargins(20, 18, 20, 18)
         layout.setSpacing(12)
 
-        tip = QLabel(f"【{skill_name}】—— 答对：正常伤害；答错：伤害减半")
+        tip = QLabel(f"【{skill_name}】—— 请仔细作答，答题结果将影响技能效果")
         tip.setObjectName("quizTip")
         layout.addWidget(tip)
 
@@ -73,10 +73,10 @@ class QuizDialog(QDialog):
         diff_label.setObjectName("difficultyLabel")
         layout.addWidget(diff_label)
 
-        # 四个单选按钮 A/B/C/D，显示的是打乱后的选项
+        # 单选按钮按实际选项数动态生成（v1.2.0 支持 2-4 个选项）
         self.radio_group = QButtonGroup(self)
         for i, option in enumerate(self.display_options):
-            letter = "ABCD"[i]
+            letter = "ABCD"[i] if i < 4 else str(i + 1)
             radio = QRadioButton(f"{letter}. {option}")
             radio.setObjectName("quizOption")
             self.radio_group.addButton(radio, i)
@@ -142,7 +142,7 @@ class QuizDialog(QDialog):
         selected_original = self._order[selected] if selected < len(self._order) else selected
         correct_original = self.question.correct_index
         answer_text = self._correct_answer_text()
-        explanation = f"\n解析：{self.question.explanation}" if self.question.explanation else ""
+        explanation = f"\n解析：{self.question.explanation_text}"
 
         if correct:
             self.feedback.setText(

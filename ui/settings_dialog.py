@@ -14,6 +14,7 @@ from PyQt6.QtWidgets import (
     QLabel,
     QMessageBox,
     QPushButton,
+    QSpinBox,
     QVBoxLayout,
     QWidget,
 )
@@ -37,13 +38,14 @@ class SettingsDialog(QDialog):
 
     def __init__(self, bank, theme: str = DARK, parent: QWidget | None = None,
                  theme_changed=None, pet_ids: dict | None = None,
-                 pet_changed=None):
+                 pet_changed=None, max_hp: int = 100, max_hp_changed=None):
         super().__init__(parent)
         self.theme = theme
         self.bank = bank
         self._theme_changed = theme_changed
         self._pet_changed = pet_changed
         self._pet_ids = dict(pet_ids or {"A": "pet_a", "B": "pet_b"})
+        self._max_hp_changed = max_hp_changed
         self.setWindowTitle("设置 — v" + __version__)
         self.setModal(True)
         self.resize(480, 560)
@@ -112,25 +114,34 @@ class SettingsDialog(QDialog):
         self.combo_b.currentIndexChanged.connect(
             lambda: self._on_pet_selected("B", self.combo_b))
 
-        # 主题切换（与主窗口同步）
-        theme_row = QHBoxLayout()
-        theme_row.addWidget(QLabel("界面主题："))
-        self.theme_button = QPushButton(
-            "🌙 切换到亮色" if theme == DARK else "☀️ 切换到暗色")
-        self.theme_button.setObjectName("settingsButton")
-        self.theme_button.clicked.connect(self._toggle_theme)
-        theme_row.addWidget(self.theme_button)
-        theme_row.addStretch(1)
-        layout.addLayout(theme_row)
+        # 血量上限（v1.2.0）：默认 100，可设 200/300 等
+        hp_box = QGroupBox("战斗设置")
+        hp_layout = QHBoxLayout(hp_box)
+        hp_layout.addWidget(QLabel("血量上限："))
+        self.max_hp_spin = QSpinBox()
+        self.max_hp_spin.setRange(10, 9999)
+        self.max_hp_spin.setSingleStep(50)
+        self.max_hp_spin.setValue(max(10, min(9999, max_hp)))
+        hp_layout.addWidget(self.max_hp_spin)
+        hp_layout.addWidget(QLabel("（重开后双方满血按此上限）"))
+        hp_layout.addStretch(1)
+        layout.addWidget(hp_box)
 
         layout.addStretch(1)
 
         close_row = QHBoxLayout()
         close_row.addStretch(1)
         close_btn = QPushButton("关闭")
-        close_btn.clicked.connect(self.accept)
+        close_btn.clicked.connect(self._on_close)
         close_row.addWidget(close_btn)
         layout.addLayout(close_row)
+
+    def _on_close(self) -> None:
+        """关闭时应用血量上限（即时生效到下一局）。"""
+        value = self.max_hp_spin.value()
+        if self._max_hp_changed:
+            self._max_hp_changed(value)
+        self.accept()
 
     # ---------- 宠物选择 ----------
 
@@ -192,21 +203,9 @@ class SettingsDialog(QDialog):
         from ui.update_dialog import check_update
         check_update(self, self.theme)
 
-    def _toggle_theme(self) -> None:
-        self.theme = LIGHT if self.theme == DARK else DARK
-        apply_theme(self, self.theme)
-        self.theme_button.setText(
-            "🌙 切换到亮色" if self.theme == DARK else "☀️ 切换到暗色")
-        restyle(self.theme_button)
-        if self._theme_changed:
-            self._theme_changed(self.theme)
-
     def sync_theme(self, theme: str) -> None:
-        """主窗口主题变化时由外部调用，保持设置窗同步。"""
+        """主窗口主题变化时由外部调用，保持设置窗样式同步。"""
         if theme == self.theme:
             return
         self.theme = theme
         apply_theme(self, theme)
-        self.theme_button.setText(
-            "🌙 切换到亮色" if theme == DARK else "☀️ 切换到暗色")
-        restyle(self.theme_button)
