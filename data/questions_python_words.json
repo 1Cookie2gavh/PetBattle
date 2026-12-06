@@ -1,0 +1,1205 @@
+{
+  "name": "Python常见英语单词",
+  "questions": [
+    {
+      "stem": "在 Python 编程中，英文单词“def”的中文含义是？",
+      "options": [
+        "定义（函数）",
+        "删除",
+        "默认值",
+        "调试"
+      ],
+      "correct_index": 0,
+      "explanation": "def 是 define 的缩写，用来定义函数，例如 def foo():。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，中文“函数”对应的英文单词是？",
+      "options": [
+        "variable",
+        "function",
+        "loop",
+        "class"
+      ],
+      "correct_index": 1,
+      "explanation": "函数是一段可重复调用的代码块，Python 中用 def 定义函数。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“variable”的中文含义是？",
+      "options": [
+        "常量",
+        "函数",
+        "变量",
+        "类"
+      ],
+      "correct_index": 2,
+      "explanation": "变量是用来保存数据的名字，赋值后可以通过这个名字访问其值。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，中文“循环”对应的英文单词是？",
+      "options": [
+        "branch",
+        "module",
+        "package",
+        "loop"
+      ],
+      "correct_index": 3,
+      "explanation": "循环用于重复执行代码，Python 中有 for 循环和 while 循环。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“import”的中文含义是？",
+      "options": [
+        "导入（模块）",
+        "导出",
+        "删除",
+        "重命名"
+      ],
+      "correct_index": 0,
+      "explanation": "import 用于导入模块，从而使用其他文件中的函数、类等代码。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“class”的中文含义是？",
+      "options": [
+        "对象",
+        "类（对象的模板）",
+        "方法",
+        "函数"
+      ],
+      "correct_index": 1,
+      "explanation": "class 用来定义类，类是创建对象的模板，描述对象的属性和方法。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“return”的中文含义是？",
+      "options": [
+        "继续",
+        "跳出",
+        "返回（结果并结束函数）",
+        "暂停"
+      ],
+      "correct_index": 2,
+      "explanation": "return 语句把结果返回给调用者，并立即结束当前函数的执行。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“if”的中文含义是？",
+      "options": [
+        "否则",
+        "循环",
+        "退出",
+        "如果（条件判断）"
+      ],
+      "correct_index": 3,
+      "explanation": "if 用于条件判断，当条件为真时执行其缩进代码块。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，中文“否则”对应的英文单词是？",
+      "options": [
+        "else",
+        "elif",
+        "except",
+        "finally"
+      ],
+      "correct_index": 0,
+      "explanation": "else 表示否则，当 if 条件不成立时执行它的代码块。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“while”的中文含义是？",
+      "options": [
+        "遍历",
+        "当……时（条件循环）",
+        "等待",
+        "跳过"
+      ],
+      "correct_index": 1,
+      "explanation": "while 在条件为真时反复执行代码块，直到条件变为假。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“for”的中文含义是？",
+      "options": [
+        "判断",
+        "定义",
+        "遍历（循环）",
+        "导入"
+      ],
+      "correct_index": 2,
+      "explanation": "for 用于遍历可迭代对象，依次取出每个元素执行循环体。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，中文“在……里/属于”对应的英文单词是？",
+      "options": [
+        "is",
+        "as",
+        "not",
+        "in"
+      ],
+      "correct_index": 3,
+      "explanation": "in 既用于 for 循环遍历，也用于判断某个元素是否属于容器。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“with”的中文含义是？",
+      "options": [
+        "上下文管理（自动清理资源）",
+        "循环",
+        "匹配",
+        "等待"
+      ],
+      "correct_index": 0,
+      "explanation": "with 语句配合上下文管理器，进入和退出时自动完成设置与清理，常用于文件操作。",
+      "difficulty": 5
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“try”的中文含义是？",
+      "options": [
+        "重试",
+        "尝试（捕获异常的代码块）",
+        "跳转",
+        "定义"
+      ],
+      "correct_index": 1,
+      "explanation": "try 块中放可能出错的代码，配合 except 捕获并处理异常。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，中文“捕获异常”对应的英文单词是？",
+      "options": [
+        "finally",
+        "else",
+        "except",
+        "raise"
+      ],
+      "correct_index": 2,
+      "explanation": "except 紧跟 try 块，用来捕获指定类型的异常并执行处理代码。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“None”的中文含义是？",
+      "options": [
+        "零",
+        "假",
+        "未定义",
+        "空值（表示没有值）"
+      ],
+      "correct_index": 3,
+      "explanation": "None 是 Python 的特殊常量，表示空值或没有值，不等于 0，也不等于 False。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，中文“真”对应的英文单词是？",
+      "options": [
+        "True",
+        "None",
+        "False",
+        "Yes"
+      ],
+      "correct_index": 0,
+      "explanation": "True 是布尔类型的值，表示逻辑真，是 bool 类型的两个取值之一。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，中文“假”对应的英文单词是？",
+      "options": [
+        "None",
+        "False",
+        "True",
+        "Null"
+      ],
+      "correct_index": 1,
+      "explanation": "False 是布尔类型的值，表示逻辑假，是 bool 类型的两个取值之一。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“print”的中文含义是？",
+      "options": [
+        "输入",
+        "读取",
+        "打印（输出到控制台）",
+        "保存"
+      ],
+      "correct_index": 2,
+      "explanation": "print() 把内容输出到标准输出，通常是屏幕，方便查看程序结果。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“len”的中文含义是？",
+      "options": [
+        "计数",
+        "索引",
+        "最大值",
+        "长度（元素个数）"
+      ],
+      "correct_index": 3,
+      "explanation": "len() 返回对象中元素的个数，例如字符串长度或列表元素数量。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，中文“追加（添加元素）”对应的英文单词是？",
+      "options": [
+        "append",
+        "insert",
+        "extend",
+        "remove"
+      ],
+      "correct_index": 0,
+      "explanation": "append() 在列表末尾添加一个元素，是列表最常用的方法之一。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“list”的中文含义是？",
+      "options": [
+        "字典",
+        "列表（有序可变序列）",
+        "元组",
+        "集合"
+      ],
+      "correct_index": 1,
+      "explanation": "list 是有序、可变的元素序列，用方括号 [] 创建。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，中文“字典”对应的英文单词是？",
+      "options": [
+        "list",
+        "tuple",
+        "dict",
+        "set"
+      ],
+      "correct_index": 2,
+      "explanation": "dict 是由键值对组成的可变映射类型，用花括号 {} 创建。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“str”的中文含义是？",
+      "options": [
+        "整数",
+        "列表",
+        "布尔",
+        "字符串（文本类型）"
+      ],
+      "correct_index": 3,
+      "explanation": "str 是字符串类型，表示文本数据，通常用引号创建。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，中文“整数”对应的英文单词是？",
+      "options": [
+        "int",
+        "float",
+        "str",
+        "bool"
+      ],
+      "correct_index": 0,
+      "explanation": "int 是整数类型，例如 42 和 -7，没有小数部分。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“float”的中文含义是？",
+      "options": [
+        "整数",
+        "浮点数（小数）",
+        "字符",
+        "布尔"
+      ],
+      "correct_index": 1,
+      "explanation": "float 是浮点数类型，表示带小数点的数，例如 3.14。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，中文“布尔（类型）”对应的英文单词是？",
+      "options": [
+        "int",
+        "str",
+        "bool",
+        "list"
+      ],
+      "correct_index": 2,
+      "explanation": "bool 是布尔类型，只有 True 和 False 两个值，常用于条件判断。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“syntax”的中文含义是？",
+      "options": [
+        "语义",
+        "算法",
+        "逻辑",
+        "语法"
+      ],
+      "correct_index": 3,
+      "explanation": "syntax 指语法规则；违反语法规则会引发 SyntaxError。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，中文“错误”对应的英文单词是？",
+      "options": [
+        "error",
+        "warning",
+        "exception",
+        "bug"
+      ],
+      "correct_index": 0,
+      "explanation": "error 意为错误，表示程序运行中出现的问题，Python 中常用异常表示。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“index”的中文含义是？",
+      "options": [
+        "指针",
+        "索引（元素下标）",
+        "键",
+        "标签"
+      ],
+      "correct_index": 1,
+      "explanation": "index 是元素在序列中的位置下标，Python 的索引从 0 开始。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，中文“类型”对应的英文单词是？",
+      "options": [
+        "value",
+        "name",
+        "type",
+        "key"
+      ],
+      "correct_index": 2,
+      "explanation": "type 表示类型；内置函数 type() 可以查看一个对象所属的类型。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“value”的中文含义是？",
+      "options": [
+        "变量",
+        "键",
+        "引用",
+        "值"
+      ],
+      "correct_index": 3,
+      "explanation": "value 指变量或字典条目中实际存储的数据内容。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，中文“键”对应的英文单词是？",
+      "options": [
+        "key",
+        "value",
+        "index",
+        "item"
+      ],
+      "correct_index": 0,
+      "explanation": "key 是字典中用来查找对应 value 的键，必须可哈希。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“attribute”的中文含义是？",
+      "options": [
+        "参数",
+        "属性",
+        "方法",
+        "变量"
+      ],
+      "correct_index": 1,
+      "explanation": "attribute 是对象上绑定的数据或方法，可以用点号语法访问。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，中文“名称（名字）”对应的英文单词是？",
+      "options": [
+        "value",
+        "type",
+        "name",
+        "scope"
+      ],
+      "correct_index": 2,
+      "explanation": "name 指标识符名称，用来引用变量、函数、类等对象。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“module”的中文含义是？",
+      "options": [
+        "包",
+        "类",
+        "函数",
+        "模块（.py 文件）"
+      ],
+      "correct_index": 3,
+      "explanation": "module 是一个 .py 文件，可以通过 import 导入以复用其中的代码。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，中文“包”对应的英文单词是？",
+      "options": [
+        "package",
+        "module",
+        "function",
+        "class"
+      ],
+      "correct_index": 0,
+      "explanation": "package 是包含多个模块的目录，通常带有 __init__.py 文件。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“argument”的中文含义是？",
+      "options": [
+        "形参",
+        "实参（调用时传入的值）",
+        "参数名",
+        "返回值"
+      ],
+      "correct_index": 1,
+      "explanation": "argument 是调用函数时实际传入的值，也叫实参。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“parameter”的中文含义是？",
+      "options": [
+        "实参",
+        "返回值",
+        "形参（定义时的参数）",
+        "局部变量"
+      ],
+      "correct_index": 2,
+      "explanation": "parameter 是函数定义时声明的参数，也叫形参，用来接收实参。",
+      "difficulty": 5
+    },
+    {
+      "stem": "在 Python 编程中，中文“元组”对应的英文单词是？",
+      "options": [
+        "list",
+        "dict",
+        "set",
+        "tuple"
+      ],
+      "correct_index": 3,
+      "explanation": "tuple 是有序且不可变的序列，通常用圆括号创建。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“set”的中文含义是？",
+      "options": [
+        "集合（无序不重复）",
+        "列表",
+        "字典",
+        "元组"
+      ],
+      "correct_index": 0,
+      "explanation": "set 是无序且不重复元素的集合，可用花括号或 set() 创建。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，中文“对象”对应的英文单词是？",
+      "options": [
+        "class",
+        "object",
+        "instance",
+        "method"
+      ],
+      "correct_index": 1,
+      "explanation": "object 指对象，是类的实例；Python 中几乎所有数据都是对象。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“instance”的中文含义是？",
+      "options": [
+        "模板",
+        "类",
+        "实例（类的具体对象）",
+        "属性"
+      ],
+      "correct_index": 2,
+      "explanation": "instance 是由类创建出来的具体对象，拥有类定义的属性和方法。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，中文“方法”对应的英文单词是？",
+      "options": [
+        "function",
+        "attribute",
+        "class",
+        "method"
+      ],
+      "correct_index": 3,
+      "explanation": "method 是定义在类内部的函数，一般通过对象调用，第一个参数通常是 self。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“inherit”的中文含义是？",
+      "options": [
+        "继承",
+        "组合",
+        "封装",
+        "多态"
+      ],
+      "correct_index": 0,
+      "explanation": "inherit 指继承，子类可以获得父类的属性和方法，实现代码复用。",
+      "difficulty": 5
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“self”的中文含义是？",
+      "options": [
+        "父类",
+        "自身（实例本身）",
+        "类",
+        "参数"
+      ],
+      "correct_index": 1,
+      "explanation": "self 是实例方法的第一个参数，指向调用该方法的对象本身。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“global”的中文含义是？",
+      "options": [
+        "局部的",
+        "静态的",
+        "全局的（作用域）",
+        "私有的"
+      ],
+      "correct_index": 2,
+      "explanation": "global 关键字声明变量使用全局作用域，可在函数内修改全局变量。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，中文“局部的”对应的英文单词是？",
+      "options": [
+        "global",
+        "static",
+        "public",
+        "local"
+      ],
+      "correct_index": 3,
+      "explanation": "local 表示局部的，局部变量只在定义它的函数内部有效。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“break”的中文含义是？",
+      "options": [
+        "跳出（终止循环）",
+        "继续",
+        "返回",
+        "暂停"
+      ],
+      "correct_index": 0,
+      "explanation": "break 用于立即终止并跳出当前循环，不再执行剩余循环。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，中文“继续（下一轮循环）”对应的英文单词是？",
+      "options": [
+        "break",
+        "continue",
+        "pass",
+        "return"
+      ],
+      "correct_index": 1,
+      "explanation": "continue 跳过本次循环剩余的代码，直接进入下一轮循环。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“pass”的中文含义是？",
+      "options": [
+        "通过",
+        "停止",
+        "占位（空语句）",
+        "跳过"
+      ],
+      "correct_index": 2,
+      "explanation": "pass 是空语句，什么都不做，用于占位以保持代码语法完整。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“lambda”的中文含义是？",
+      "options": [
+        "循环",
+        "模块",
+        "类",
+        "匿名函数"
+      ],
+      "correct_index": 3,
+      "explanation": "lambda 用来创建匿名函数，语法是 lambda 参数: 表达式。",
+      "difficulty": 6
+    },
+    {
+      "stem": "在 Python 编程中，中文“产生（生成值）”对应的英文单词是？",
+      "options": [
+        "yield",
+        "return",
+        "break",
+        "await"
+      ],
+      "correct_index": 0,
+      "explanation": "yield 用在生成器中产生一个值并暂停函数，下次调用时从暂停处继续。",
+      "difficulty": 7
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“async”的中文含义是？",
+      "options": [
+        "同步的",
+        "异步的",
+        "并行的",
+        "线程的"
+      ],
+      "correct_index": 1,
+      "explanation": "async 用于声明异步函数（协程），通常需要配合 await 使用。",
+      "difficulty": 7
+    },
+    {
+      "stem": "在 Python 编程中，中文“等待（异步操作）”对应的英文单词是？",
+      "options": [
+        "async",
+        "yield",
+        "await",
+        "sleep"
+      ],
+      "correct_index": 2,
+      "explanation": "await 用于等待异步操作完成，只能在 async 定义的函数中使用。",
+      "difficulty": 7
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“raise”的中文含义是？",
+      "options": [
+        "捕获",
+        "忽略",
+        "返回",
+        "抛出（异常）"
+      ],
+      "correct_index": 3,
+      "explanation": "raise 用来主动抛出一个异常，中断当前执行流程。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，中文“最终（总会执行）”对应的英文单词是？",
+      "options": [
+        "finally",
+        "except",
+        "else",
+        "try"
+      ],
+      "correct_index": 0,
+      "explanation": "finally 块无论是否发生异常都会执行，常用于释放资源等清理工作。",
+      "difficulty": 5
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“assert”的中文含义是？",
+      "options": [
+        "声明",
+        "断言",
+        "赋值",
+        "捕获"
+      ],
+      "correct_index": 1,
+      "explanation": "assert 用于断言条件为真，否则抛出 AssertionError，常用于调试。",
+      "difficulty": 6
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“del”的中文含义是？",
+      "options": [
+        "定义",
+        "复制",
+        "删除（引用）",
+        "导入"
+      ],
+      "correct_index": 2,
+      "explanation": "del 用来删除变量或对象元素的引用，使该对象可能被垃圾回收。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，中文“范围（整数序列）”对应的英文单词是？",
+      "options": [
+        "list",
+        "tuple",
+        "map",
+        "range"
+      ],
+      "correct_index": 3,
+      "explanation": "range() 生成一个整数序列，常与 for 搭配控制循环次数。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“enumerate”的中文含义是？",
+      "options": [
+        "枚举（带下标遍历）",
+        "过滤",
+        "排序",
+        "映射"
+      ],
+      "correct_index": 0,
+      "explanation": "enumerate() 在遍历时同时返回元素的索引和值，省去手动计数。",
+      "difficulty": 6
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“zip”的中文含义是？",
+      "options": [
+        "解压",
+        "打包（并行遍历）",
+        "排序",
+        "求和"
+      ],
+      "correct_index": 1,
+      "explanation": "zip() 把多个可迭代对象按位置组合成元组，便于并行遍历。",
+      "difficulty": 6
+    },
+    {
+      "stem": "在 Python 编程中，中文“映射”对应的英文单词是？",
+      "options": [
+        "filter",
+        "reduce",
+        "map",
+        "zip"
+      ],
+      "correct_index": 2,
+      "explanation": "map() 把一个函数依次应用到可迭代对象的每个元素上，返回迭代器。",
+      "difficulty": 5
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“filter”的中文含义是？",
+      "options": [
+        "映射",
+        "排序",
+        "分组",
+        "过滤（保留满足条件的元素）"
+      ],
+      "correct_index": 3,
+      "explanation": "filter() 按条件函数筛选元素，只保留使条件为 True 的项。",
+      "difficulty": 5
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“sorted”的中文含义是？",
+      "options": [
+        "排序后的（返回新列表）",
+        "反转",
+        "去重",
+        "求和"
+      ],
+      "correct_index": 0,
+      "explanation": "sorted() 返回排序后的新列表，不会修改原来的对象。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，中文“反转（顺序）”对应的英文单词是？",
+      "options": [
+        "sort",
+        "reverse",
+        "append",
+        "replace"
+      ],
+      "correct_index": 1,
+      "explanation": "reverse() 原地反转列表中元素的顺序，改变原列表。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“sum”的中文含义是？",
+      "options": [
+        "乘积",
+        "平均值",
+        "求和",
+        "最大值"
+      ],
+      "correct_index": 2,
+      "explanation": "sum() 返回可迭代对象中所有数值相加的结果。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，中文“查找（位置）”对应的英文单词是？",
+      "options": [
+        "index",
+        "count",
+        "split",
+        "find"
+      ],
+      "correct_index": 3,
+      "explanation": "find() 在字符串中查找子串，找到则返回起始下标，否则返回 -1。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“split”的中文含义是？",
+      "options": [
+        "分割（拆成列表）",
+        "合并",
+        "替换",
+        "去掉空白"
+      ],
+      "correct_index": 0,
+      "explanation": "split() 按分隔符把字符串拆分成列表，默认按空白字符分割。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，中文“拼接（连接）”对应的英文单词是？",
+      "options": [
+        "split",
+        "join",
+        "append",
+        "format"
+      ],
+      "correct_index": 1,
+      "explanation": "join() 用调用它的字符串把序列中的元素连接成一个新字符串。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“strip”的中文含义是？",
+      "options": [
+        "替换",
+        "分割",
+        "去除（首尾空白字符）",
+        "拼接"
+      ],
+      "correct_index": 2,
+      "explanation": "strip() 返回去掉字符串首尾空白字符后的新字符串。",
+      "difficulty": 5
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“format”的中文含义是？",
+      "options": [
+        "压缩",
+        "解析",
+        "编码",
+        "格式化"
+      ],
+      "correct_index": 3,
+      "explanation": "format() 按指定的格式把值插入字符串模板，用于字符串格式化。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，中文“打开（文件）”对应的英文单词是？",
+      "options": [
+        "open",
+        "close",
+        "read",
+        "write"
+      ],
+      "correct_index": 0,
+      "explanation": "open() 打开文件并返回文件对象，可指定读取、写入等模式。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“close”的中文含义是？",
+      "options": [
+        "打开",
+        "关闭（文件）",
+        "读取",
+        "写入"
+      ],
+      "correct_index": 1,
+      "explanation": "close() 关闭已打开的文件，释放系统资源并刷新缓冲区。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“read”的中文含义是？",
+      "options": [
+        "写入",
+        "追加",
+        "读取",
+        "删除"
+      ],
+      "correct_index": 2,
+      "explanation": "read() 从文件对象中读取内容，返回字符串或字节数据。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，中文“写入”对应的英文单词是？",
+      "options": [
+        "read",
+        "open",
+        "seek",
+        "write"
+      ],
+      "correct_index": 3,
+      "explanation": "write() 把字符串写入文件，返回写入的字符数。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“file”的中文含义是？",
+      "options": [
+        "文件",
+        "文件夹",
+        "流",
+        "句柄"
+      ],
+      "correct_index": 0,
+      "explanation": "file 指存储在磁盘上的文件，是读写数据的基本单位。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“path”的中文含义是？",
+      "options": [
+        "目录",
+        "路径",
+        "文件名",
+        "扩展名"
+      ],
+      "correct_index": 1,
+      "explanation": "path 指明文件或目录在文件系统中的位置。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，中文“编码”对应的英文单词是？",
+      "options": [
+        "decode",
+        "format",
+        "encode",
+        "join"
+      ],
+      "correct_index": 2,
+      "explanation": "encode() 按指定编码把字符串转换为字节数据，例如 UTF-8。",
+      "difficulty": 6
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“decode”的中文含义是？",
+      "options": [
+        "编码",
+        "压缩",
+        "解析",
+        "解码（字节转字符串）"
+      ],
+      "correct_index": 3,
+      "explanation": "decode() 按指定编码把字节数据转换回字符串。",
+      "difficulty": 6
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“exception”的中文含义是？",
+      "options": [
+        "异常（运行时错误事件）",
+        "警告",
+        "注释",
+        "断言"
+      ],
+      "correct_index": 0,
+      "explanation": "exception 是运行时发生的异常事件，可以被 try/except 捕获处理。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“traceback”的中文含义是？",
+      "options": [
+        "异常类型",
+        "回溯信息（调用栈）",
+        "日志",
+        "调试器"
+      ],
+      "correct_index": 1,
+      "explanation": "traceback 是异常发生时的调用栈信息，显示错误传播的路径。",
+      "difficulty": 7
+    },
+    {
+      "stem": "在 Python 编程中，中文“调试”对应的英文单词是？",
+      "options": [
+        "compile",
+        "run",
+        "debug",
+        "test"
+      ],
+      "correct_index": 2,
+      "explanation": "debug 指查找并修复程序错误的过程，即调试。",
+      "difficulty": 3
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“bug”的中文含义是？",
+      "options": [
+        "病毒",
+        "补丁",
+        "功能",
+        "程序缺陷（错误）"
+      ],
+      "correct_index": 3,
+      "explanation": "bug 指程序中的缺陷或错误，会导致不符合预期的行为。",
+      "difficulty": 1
+    },
+    {
+      "stem": "在 Python 编程中，中文“编译”对应的英文单词是？",
+      "options": [
+        "compile",
+        "interpret",
+        "execute",
+        "debug"
+      ],
+      "correct_index": 0,
+      "explanation": "compile 指把源代码编译为字节码等中间形式，供解释器执行。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“runtime”的中文含义是？",
+      "options": [
+        "编译时",
+        "运行时（程序运行期间）",
+        "加载时",
+        "设计时"
+      ],
+      "correct_index": 1,
+      "explanation": "runtime 指程序运行期间，例如 RuntimeError 表示运行时错误。",
+      "difficulty": 5
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“expression”的中文含义是？",
+      "options": [
+        "语句",
+        "注释",
+        "表达式（求值的式子）",
+        "函数"
+      ],
+      "correct_index": 2,
+      "explanation": "expression 是可以求值并得到结果的代码片段，例如 1 + 2。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，中文“语句”对应的英文单词是？",
+      "options": [
+        "expression",
+        "comment",
+        "function",
+        "statement"
+      ],
+      "correct_index": 3,
+      "explanation": "statement 是执行某种操作的代码语句，例如赋值语句或 if 语句。",
+      "difficulty": 4
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“comment”的中文含义是？",
+      "options": [
+        "注释（# 之后的说明）",
+        "命令",
+        "字符串",
+        "文档"
+      ],
+      "correct_index": 0,
+      "explanation": "comment 是源码中的说明文字，以 # 开头，不会被 Python 执行。",
+      "difficulty": 2
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“indent”的中文含义是？",
+      "options": [
+        "对齐",
+        "缩进",
+        "空格符",
+        "换行"
+      ],
+      "correct_index": 1,
+      "explanation": "indent 指行首的缩进，Python 用缩进划分代码块。",
+      "difficulty": 5
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“namespace”的中文含义是？",
+      "options": [
+        "作用域",
+        "模块",
+        "命名空间",
+        "类"
+      ],
+      "correct_index": 2,
+      "explanation": "namespace 是名字到对象的映射，用于组织名字并避免冲突。",
+      "difficulty": 7
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“decorator”的中文含义是？",
+      "options": [
+        "迭代器",
+        "生成器",
+        "上下文管理器",
+        "装饰器"
+      ],
+      "correct_index": 3,
+      "explanation": "decorator 是用 @ 符号给函数或类附加额外功能的语法。",
+      "difficulty": 8
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“closure”的中文含义是？",
+      "options": [
+        "闭包",
+        "装饰器",
+        "生成器",
+        "递归"
+      ],
+      "correct_index": 0,
+      "explanation": "closure 指内层函数记住并访问外层函数变量的现象。",
+      "difficulty": 8
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“iterator”的中文含义是？",
+      "options": [
+        "生成器",
+        "迭代器",
+        "列表",
+        "序列"
+      ],
+      "correct_index": 1,
+      "explanation": "iterator 是能逐个返回元素的对象，需要实现 __iter__ 和 __next__ 方法。",
+      "difficulty": 7
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“generator”的中文含义是？",
+      "options": [
+        "迭代器",
+        "装饰器",
+        "生成器",
+        "类"
+      ],
+      "correct_index": 2,
+      "explanation": "generator 是使用 yield 的函数，调用后返回一个迭代器，按需产生值。",
+      "difficulty": 7
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“comprehension”的中文含义是？",
+      "options": [
+        "表达式",
+        "生成器",
+        "Lambda",
+        "推导式"
+      ],
+      "correct_index": 3,
+      "explanation": "comprehension 是形如 [x for x in ...] 的推导式，用简洁语法构造序列。",
+      "difficulty": 8
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“recursion”的中文含义是？",
+      "options": [
+        "递归",
+        "迭代",
+        "循环",
+        "回溯"
+      ],
+      "correct_index": 0,
+      "explanation": "recursion 指函数调用自身的编程技巧，需要有终止条件。",
+      "difficulty": 7
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“metaclass”的中文含义是？",
+      "options": [
+        "基类",
+        "元类",
+        "装饰器",
+        "接口"
+      ],
+      "correct_index": 1,
+      "explanation": "metaclass 是创建类的类，用于控制类的创建过程和行为。",
+      "difficulty": 9
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“descriptor”的中文含义是？",
+      "options": [
+        "装饰器",
+        "迭代器",
+        "描述符",
+        "属性"
+      ],
+      "correct_index": 2,
+      "explanation": "descriptor 是实现了 __get__、__set__ 等协议的对象，用于管理属性访问。",
+      "difficulty": 9
+    },
+    {
+      "stem": "在 Python 编程中，英文单词“GIL”的中文含义是？",
+      "options": [
+        "垃圾回收",
+        "虚拟内存",
+        "解释器栈",
+        "全局解释器锁"
+      ],
+      "correct_index": 3,
+      "explanation": "GIL 是 CPython 的全局解释器锁，同一时刻只允许一个线程执行 Python 字节码。",
+      "difficulty": 10
+    }
+  ]
+}

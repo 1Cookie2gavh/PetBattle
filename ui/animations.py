@@ -3,14 +3,19 @@
 三层兼容：
   1. 有对应 GIF（按当前宠物 stem 找 assets/pets/anim/{stem}_{action}.gif）→ 播 GIF；
   2. 没有 GIF → 对静态 png 用 QPropertyAnimation 生成程序化动作
-     （攻击：前移+放大+抖动；防御：缩到 0.9 + 降透明；蓄力：放大 1.15 + 上下浮动）；
+     （攻击：前移+等比放大+抖动；防御：等比缩到 0.9 + 降透明；蓄力：等比放大 1.15 + 上下浮动）；
   3. 图片也加载失败 → 文字占位 + 简单闪烁，绝不崩溃。
+
+v1.3.0 修复：所有程序化缩放都保持图片原始宽高比——位移只改 pos，
+缩放时宽高乘同一个系数，动画的每一帧都不会把宠物图压扁或拉伸。
 
 完成时机不看 GIF 的 finished 信号——很多 GIF（含本项目用 Pillow 生成的）
 loop=0 表示无限循环，finished 永远不会触发。这里统一用 QTimer 驱动收尾，
 并加一个看门狗定时器兜底，保证任何情况下 _busy 都会被复位，按钮不会锁死。
 """
 from __future__ import annotations
+
+import itertools
 
 from PyQt6.QtCore import (
     QEasingCurve,
@@ -201,24 +206,49 @@ class PetAnimator(QObject):
                 pass
         self._timers.clear()
 
+    # ---------- 等比缩放辅助 ----------
+
+    @staticmethod
+    def _fit_size(pixmap: QPixmap | None, bounds: QSize) -> QSize:
+        """按图片原始宽高比，在 bounds 内求一个不变形的尺寸。
+
+        setScaledContents(True) 会把图片拉伸到 label 的当前 size；只有 label
+        自身宽高比与图片一致，缩放动画的每一帧才不会压扁/拉伸。
+        """
+        if pixmap is None or pixmap.isNull() or bounds.isEmpty():
+            return bounds
+        pw, ph = pixmap.width(), pixmap.height()
+        if pw <= 0 or ph <= 0:
+            return bounds
+        factor = min(bounds.width() / pw, bounds.height() / ph)
+        return QSize(max(1, round(pw * factor)), max(1, round(ph * factor)))
+
+    @staticmethod
+    def _scaled_size(base: QSize, factor: float) -> QSize:
+        """宽高同时乘同一个系数，保证每一帧宽高比与 base 完全一致。"""
+        return QSize(max(1, round(base.width() * factor)),
+                     max(1, round(base.height() * factor)))
+
     # ---------- 程序化动画 ----------
 
     def _prepare_fly(self) -> QLabel:
-        """创建一个浮在窗口上的临时 QLabel（用静态图，开启缩放）。"""
+        """创建一个浮在窗口上的临时 QLabel（用静态图，开启等比缩放）。"""
         window = self.label.window()
         start = window.mapFromGlobal(self.label.mapToGlobal(QPoint(0, 0))) if window else QPoint(0, 0)
         fly = QLabel(window)
         fly.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
         fly.setAlignment(Qt.AlignmentFlag.AlignCenter)
         fly.setScaledContents(True)  # 让 size 动画真正缩放图片
-        fly.resize(self.label.size())
-        fly.move(start)
 
         pixmap = self._static_pixmap
         if pixmap is not None and not pixmap.isNull():
+            # 先按图片原始宽高比修正尺寸，避免 setScaledContents 拉伸变形
+            fly.resize(self._fit_size(pixmap, self.label.size()))
             fly.setPixmap(QPixmap(pixmap))
         else:
+            fly.resize(self.label.size())
             fly.setText(self._static_text or "🐾")
+        fly.move(start)
         fly.show()
         fly.raise_()
         self._flying = fly
@@ -230,15 +260,13 @@ class PetAnimator(QObject):
 
     def _scale_animation(self, target: QLabel, factor: float, duration: int,
                          middle: float = 1.0) -> QPropertyAnimation:
-        """以控件中心为基准做缩放动画（通过 size 属性 + setScaledContents）。"""
+        """以控件中心为基准做等比缩放动画（宽高乘同一系数）。"""
         base = target.size()
         anim = QPropertyAnimation(target, b"size", self)
         anim.setDuration(duration)
         anim.setStartValue(base)
-        anim.setKeyValueAt(0.5, QSize(int(base.width() * middle),
-                                            int(base.height() * middle)))
-        anim.setEndValue(QSize(int(base.width() * factor),
-                                     int(base.height() * factor)))
+        anim.setKeyValueAt(0.5, self._scaled_size(base, middle))
+        anim.setEndValue(self._scaled_size(base, factor))
         return anim
 
     def _opacity_animation(self, target: QLabel, low: float,
@@ -274,16 +302,14 @@ class PetAnimator(QObject):
         size.setStartValue(base)
 
         if action == "defend":
-            # 缩小到 0.9 + 短暂降低透明度
-            size.setKeyValueAt(0.45, QSize(int(base.width() * 0.9),
-                                                 int(base.height() * 0.9)))
+            # 等比缩小到 0.9 + 短暂降低透明度
+            size.setKeyValueAt(0.45, self._scaled_size(base, 0.9))
             size.setEndValue(base)
             group.addAnimation(size)
             group.addAnimation(self._opacity_animation(fly, 0.5, duration))
         elif action == "charge":
-            # 放大到 1.15 + 上下浮动
-            size.setKeyValueAt(0.5, QSize(int(base.width() * 1.15),
-                                                int(base.height() * 1.15)))
+            # 等比放大到 1.15 + 上下浮动（浮动只改 pos，不改 size）
+            size.setKeyValueAt(0.5, self._scaled_size(base, 1.15))
             size.setEndValue(base)
             group.addAnimation(size)
             pos = QPropertyAnimation(fly, b"pos", self)
@@ -305,7 +331,11 @@ class PetAnimator(QObject):
         self._pending += 1
 
     def _play_attack(self, movie: QMovie | None, target: QLabel) -> None:
-        """播放攻击帧，同时把图片从自己位置移动到对方旁边再移回。"""
+        """播放攻击帧，同时把图片从自己位置移动到对方旁边再移回。
+
+        位移一律用 pos 动画；只有缩放用 size 动画且宽高乘同一个系数，
+        因此任何一帧都保持宠物图的原始宽高比。
+        """
         window = self.label.window()
         if window is None:
             self._play_in_place(movie, "attack", 800)
@@ -321,13 +351,19 @@ class PetAnimator(QObject):
         fly.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
         fly.setAlignment(Qt.AlignmentFlag.AlignCenter)
         fly.setScaledContents(True)
-        fly.resize(self.label.size())
+
+        # 初始尺寸就按原始图片比例裁剪，避免第一帧就被拉伸
+        base = self._fit_size(self._static_pixmap, self.label.size())
+        fly.resize(base)
         fly.move(start)
 
         if movie is not None:
             self._movie = movie
             fly.setMovie(movie)
             movie.start()
+            frame = movie.currentPixmap()
+            if not frame.isNull():
+                fly.resize(self._fit_size(frame, self.label.size()))
         else:
             pixmap = self._static_pixmap
             if pixmap is not None and not pixmap.isNull():
@@ -371,16 +407,15 @@ class PetAnimator(QObject):
         move.addAnimation(hold)
         move.addAnimation(back)
 
-        # 没有 GIF 时叠加“轻微放大再还原”的缩放效果
+        # 没有 GIF 时叠加“轻微等比放大再还原”的缩放效果
         group: QSequentialAnimationGroup | QParallelAnimationGroup = move
         if movie is None:
-            base = fly.size()
+            scale_base = fly.size()
             scale = QPropertyAnimation(fly, b"size", self)
             scale.setDuration(1040)
-            scale.setStartValue(base)
-            scale.setKeyValueAt(0.5, QSize(int(base.width() * 1.08),
-                                                 int(base.height() * 1.08)))
-            scale.setEndValue(base)
+            scale.setStartValue(scale_base)
+            scale.setKeyValueAt(0.5, self._scaled_size(scale_base, 1.08))
+            scale.setEndValue(scale_base)
             parallel = QParallelAnimationGroup(self)
             parallel.addAnimation(move)
             parallel.addAnimation(scale)
@@ -454,7 +489,11 @@ class PetAnimator(QObject):
             pass
 
 
-# ---------- 伤害飘字 / 受击闪烁（v1.2.0 新增） ----------
+# ---------- 伤害飘字 / 受击闪烁（v1.2.0 新增，v1.3.0 防重叠） ----------
+
+# 每次调用递增，用来把同时出现的多个飘字错开（线程安全的单调计数器）。
+_float_counter = itertools.count()
+
 
 def effect_style(kind: str, amount: int, correct, defended: bool) -> tuple[str, str]:
     """按效果返回 (飘字文本, 颜色)。
@@ -478,14 +517,25 @@ def effect_style(kind: str, amount: int, correct, defended: bool) -> tuple[str, 
 def show_damage_float(label: QLabel, text: str, color: str, parent=None) -> None:
     """在 label（宠物图）上方生成一个向上飘动并淡出的数字标签。
 
+    多次连续调用会按内部计数器把水平起始位置左右错开（-36 / 0 / +36 px），
+    并微调上升距离与时长，避免扣血/回血飘字同时出现时互相遮挡。
     动画结束自动 deleteLater，不残留控件；纯装饰，不影响按钮锁（按钮锁由
     动作动画 PetAnimator 负责）。
     """
     window = label.window()
     if window is None:
         return
+
+    count = next(_float_counter)
+    lane = count % 3
+    x_shift = (-36, 0, 36)[lane]
+    rise = 70 + (count % 2) * 12          # 70 / 82 px
+    duration = 900 + lane * 80            # 900 / 980 / 1060 ms
+    y_shift = (count // 3 % 2) * 10       # 同 lane 再来时起始高度也错开
+
     start = window.mapFromGlobal(label.mapToGlobal(QPoint(0, 0)))
-    start = QPoint(start.x() + label.width() // 2 - 30, start.y())
+    start = QPoint(start.x() + label.width() // 2 - 30 + x_shift,
+                   start.y() - y_shift)
 
     float_label = QLabel(text, window)
     float_label.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
@@ -503,13 +553,13 @@ def show_damage_float(label: QLabel, text: str, color: str, parent=None) -> None
     float_label.setGraphicsEffect(opacity)
 
     pos = QPropertyAnimation(float_label, b"pos", float_label)
-    pos.setDuration(900)
+    pos.setDuration(duration)
     pos.setStartValue(start)
-    pos.setEndValue(QPoint(start.x(), start.y() - 70))
+    pos.setEndValue(QPoint(start.x(), start.y() - rise))
     pos.setEasingCurve(QEasingCurve.Type.OutCubic)
 
     fade = QPropertyAnimation(opacity, b"opacity", float_label)
-    fade.setDuration(900)
+    fade.setDuration(duration)
     fade.setStartValue(1.0)
     fade.setEndValue(0.0)
 

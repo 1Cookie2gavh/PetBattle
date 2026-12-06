@@ -9,7 +9,7 @@ from __future__ import annotations
 import json
 import sys
 
-from PyQt6.QtCore import Qt
+from PyQt6.QtCore import Qt, QTimer
 from PyQt6.QtWidgets import (
     QApplication,
     QFrame,
@@ -32,6 +32,7 @@ from ui.animations import PetAnimator, effect_style, flash_label, show_damage_fl
 from ui.pet_widget import PetWidget
 from ui.player_panel import PlayerPanel
 from ui.quiz_dialog import QuizDialog
+from ui.result_dialog import ResultDialog, ReviewDialog
 from ui.settings_dialog import SettingsDialog
 from ui.theme import DARK, LIGHT, apply_theme, restyle
 from version import __version__
@@ -71,6 +72,13 @@ class MainWindow(QMainWindow):
         self._busy = False  # 防止答题/动画/结算期间重复点技能
         self._pending_action: dict | None = None  # 当前正在表演的技能信息
 
+        # 2c) 倒计时（v1.3.0）：默认10分钟，设置可改但不持久化，重启恢复10分钟
+        self.countdown_total = 600  # 总时长（秒），设置里可改
+        self.countdown_left = 600  # 剩余秒数
+        self.countdown_timer = QTimer(self)
+        self.countdown_timer.setInterval(1000)
+        self.countdown_timer.timeout.connect(self._on_countdown_tick)
+
         # 3) 主题状态：默认暗色，一个变量控制全局
         self.theme = DARK
         self.settings_dialog: SettingsDialog | None = None
@@ -80,6 +88,7 @@ class MainWindow(QMainWindow):
         self._build_animators()
         # v1.2.0：启动即随机先手，无需再点“随机先手”按钮
         self.battle.roll_first()
+        # v1.3.0：点过“重新开始”后才启动倒计时（见 _on_restart）
         self._refresh()
 
     # ---------- 读取资源 ----------
@@ -151,6 +160,13 @@ class MainWindow(QMainWindow):
         title = QLabel("🐾 宠物大对决")
         title.setObjectName("titleLabel")
         top_bar.addWidget(title)
+        # v1.3.1：倒计时移到左上角标题右边，字体大小与右上角按钮一致（见 theme.py）
+        self.countdown_label = QLabel("⏱ 未开始")
+        self.countdown_label.setObjectName("countdownLabel")
+        self.countdown_label.setAlignment(Qt.AlignmentFlag.AlignVCenter)
+        # v1.3.1：字体大小与右上角按钮一致（theme.py QPushButton font-size:15px）
+        self.countdown_label.setStyleSheet("font-size:15px; font-weight:bold;")
+        top_bar.addWidget(self.countdown_label)
         top_bar.addStretch(1)
 
         self.theme_button = QPushButton("🌙 切换主题")
@@ -201,6 +217,7 @@ class MainWindow(QMainWindow):
         vs = QLabel("VS")
         vs.setObjectName("vsLabel")
         vs.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        # v1.3.1：倒计时已移至左上角标题右侧，中间只保留回合提示与 VS
         center.addWidget(self.turn_label)
         center.addWidget(vs)
 
@@ -373,7 +390,48 @@ class MainWindow(QMainWindow):
         self.panel_a.set_pet(self.battle.state.pet_a)
         self.panel_b.set_pet(self.battle.state.pet_b)
         self._sync_player_titles()
+        # v1.3.0：重开清空本局复盘数据（battle.reset 已清 quiz_stats），启动倒计时
+        self.countdown_left = self.countdown_total
+        self._update_countdown_label()
+        self.countdown_timer.start()
         self._refresh()
+
+    # ---------- 倒计时（v1.3.0） ----------
+
+    def _update_countdown_label(self) -> None:
+        """刷新倒计时显示（mm:ss），未开始时显示提示。"""
+        if not self.countdown_timer.isActive() and self.countdown_left == self.countdown_total:
+            self.countdown_label.setText("⏱ 点击重新开始计时")
+            return
+        minutes, seconds = divmod(max(0, self.countdown_left), 60)
+        self.countdown_label.setText(f"⏱ {minutes:02d}:{seconds:02d}")
+
+    def _on_countdown_tick(self) -> None:
+        """每秒递减；答题弹窗打开时也不暂停（全局计时）。"""
+        self.countdown_left -= 1
+        self._update_countdown_label()
+        if self.countdown_left <= 0:
+            self.countdown_timer.stop()
+            self.countdown_left = 0
+            self._update_countdown_label()
+            self._on_time_up()
+
+    def _on_time_up(self) -> None:
+        """倒计时结束：停止一切操作，按血量判定胜负并进入结算。"""
+        if self.battle.state.game_over:
+            return
+        self._pending_action = None
+        for animator in self.animators.values():
+            animator.stop()
+        self._busy = False
+        self.battle.finish_by_timeout()
+        self._refresh()
+        self._show_result()
+
+    def _on_countdown_changed(self, seconds: int) -> None:
+        """设置窗改倒计时时长：不持久化，下局重开生效。"""
+        seconds = max(30, min(3600, int(seconds)))
+        self.countdown_total = seconds
 
     def _on_max_hp_changed(self, value: int) -> None:
         """设置窗修改血量上限后立即持久化；下局重开生效。"""
@@ -390,8 +448,8 @@ class MainWindow(QMainWindow):
             return "heal"
         if skill.skill_type == SkillType.BLOOM:
             return "bloom"
-        if skill.skill_type == SkillType.LIFESTEAL:
-            return "lifesteal"
+        if skill.skill_type == SkillType.BURN:
+            return "burn"
         if skill.skill_type == SkillType.BERSERK:
             return "berserk"
         if skill.skill_type in (SkillType.NORMAL_ATTACK, SkillType.POWER_ATTACK):
@@ -413,6 +471,14 @@ class MainWindow(QMainWindow):
             return
         if side != state.current_side:
             return  # 不是当前玩家的回合，忽略
+        # v1.3.0：蓄力（已有蓄力buff）/狂暴（冷却中）按钮禁用判定
+        if not self.battle.can_use_skill(side, skill):
+            if skill.skill_type == SkillType.BERSERK:
+                cd = self.battle.berserk_cooldown_remaining()
+                QMessageBox.information(self, "狂暴冷却中", f"还需等待 {cd} 个全局回合。")
+            elif skill.skill_type == SkillType.CHARGE:
+                QMessageBox.information(self, "无法蓄力", "已有蓄力状态，不能叠加。")
+            return
 
         quiz_correct: bool | None = None
         question: Question | None = None
@@ -451,7 +517,7 @@ class MainWindow(QMainWindow):
         animator = self.animators[side]
         action = self._action_for(skill)
         target = (self._opponent_widget(side).image_label
-                  if action in ("attack", "lifesteal") else None)
+                  if action in ("attack", "burn") else None)
         animator.play(action, target)
 
     def _play_effects(self) -> None:
@@ -501,33 +567,70 @@ class MainWindow(QMainWindow):
         self._busy = False
         self._refresh()
 
+        # v1.3.0：胜负已分 → 停计时、弹结算界面（确定后进复盘）
         state = self.battle.state
         if state.game_over:
-            winner = self.battle._player(state.winner)
-            QMessageBox.information(
-                self, "游戏结束",
-                f"🏆 {winner} 获胜！\n\n点击“重新开始”再来一局。"
-            )
+            self.countdown_timer.stop()
+            self._show_result()
+
+    # ---------- 结算与复盘（v1.3.0） ----------
+
+    def _show_result(self) -> None:
+        """弹出结算界面：胜负大字 + 双方血量，点确定进入复盘。"""
+        state = self.battle.state
+        names = {
+            "A": self.battle._player("A"),
+            "B": self.battle._player("B"),
+        }
+        pa, pb = state.pet_a, state.pet_b
+        dlg = ResultDialog(
+            winner=state.winner,
+            names=names,
+            hp_a=(pa.hp, pa.max_hp),
+            hp_b=(pb.hp, pb.max_hp),
+            theme=self.theme,
+            parent=self,
+        )
+        dlg.exec()
+        self._show_review()
+
+    def _show_review(self) -> None:
+        """弹出复盘：双方统计 + 本局错题分组 + 导出TXT。"""
+        names = {
+            "A": self.battle._player("A"),
+            "B": self.battle._player("B"),
+        }
+        stats = {
+            "A": self.battle.stats_for("A"),
+            "B": self.battle.stats_for("B"),
+        }
+        dlg = ReviewDialog(stats, names, theme=self.theme, parent=self)
+        dlg.exec()
 
     # ---------- 技能说明（全局唯一） ----------
 
     def _show_skill_help(self) -> None:
-        """右上角唯一的“技能说明”按钮：汇总当前双方宠物技能，统一格式展示。
+        """右上角唯一的“技能说明”按钮：只显示一份完整规则说明。
 
-        v1.2.1：左右分区里的重复说明按钮已移除，说明统一走这里。
-        描述文本直接取自宠物数据（pets.json），与按钮/日志保持同一格式。
+        v1.3.1：不再按玩家 A/B 分别列两份，改为统一的八技能规则文本；
+        蓄力明确写“提高50%（×1.5）”“提高25%（×1.25）”，避免歧义。
         """
-        lines: list[str] = []
-        for side, panel in ((Side.A, self.panel_a), (Side.B, self.panel_b)):
-            name = self.store.get_player(side.value)
-            lines.append(f"【{name}】的技能：")
-            skills = panel.skill_list()
-            if not skills:
-                lines.append("  （暂无技能）")
-            for skill in skills:
-                lines.append(f"  ● {skill.name}：{skill.description}")
-            lines.append("")
-        text = "\n".join(lines).rstrip()
+        text = (
+            "● 普通攻击：威力 20，需答题，难度 1-5；答对正常伤害，答错伤害减半。\n"
+            "● 强力攻击：威力 35，需答题，难度 6-10；答对正常伤害，答错伤害减半。\n"
+            "● 天降甘露：需答题，难度 6-10；答对回复 40点血量，答错回复 20点血量；"
+            "回血不得超过血量上限。\n"
+            "● 沐浴回春：不答题；从当前回合开始，连续 3回合每回合回复 10点血量；"
+            "可叠加次数，最多 3 层。\n"
+            "● 防御：不答题；受伤减半 1次；可叠加次数，最多 3层。\n"
+            "● 蓄力：需答题，答对提高50%（×1.5），答错提高25%（×1.25），"
+            "效果持续2个自己的回合，不可叠加。\n"
+            "● 灼烧：不需要答题；给对方添加灼烧 debuff：从当前回合开始，"
+            "每回合扣除对方 15点血量，累计 3回合。灼烧伤害为真伤，"
+            "不受防御减伤影响，不受蓄力加成影响。可叠加次数，最多 3层。\n"
+            "● 狂暴：扣除自身 20% 最大血量获得本回合额外行动1次，"
+            "每 5 个全局回合最多使用 1次。"
+        )
         QMessageBox.information(self, "技能说明", text)
 
     # ---------- 设置入口 ----------
@@ -542,6 +645,8 @@ class MainWindow(QMainWindow):
             pet_changed=self._on_pet_changed,
             max_hp=self.max_hp,
             max_hp_changed=self._on_max_hp_changed,
+            countdown_seconds=self.countdown_total,
+            countdown_changed=self._on_countdown_changed,
         )
         self.settings_dialog.exec()
         self.settings_dialog = None
@@ -585,9 +690,12 @@ class MainWindow(QMainWindow):
         )
 
     def closeEvent(self, event) -> None:  # noqa: N802 - Qt 命名
-        """关窗时中止所有动画，避免残留线程/动画导致卡死。"""
+        """关窗时中止动画与倒计时，清空本局复盘数据（不持久化）。"""
+        self.countdown_timer.stop()
         for animator in self.animators.values():
             animator.stop()
+        # v1.3.0：关闭软件清空本局统计/复盘数据，下次启动全新一局
+        self.battle.reset_quiz_stats()
         super().closeEvent(event)
 
 

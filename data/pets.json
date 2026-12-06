@@ -13,12 +13,12 @@
       "skills": [
         {"name": "普通攻击", "type": "normal_attack", "power": 20, "description": "威力20，需答题（难度1-5）"},
         {"name": "强力攻击", "type": "power_attack", "power": 35, "description": "威力35，需答题（难度6-10）"},
-        {"name": "天降甘露", "type": "heal_heaven", "power": 0, "description": "答题回血：答对回40%，答错回20%"},
-        {"name": "沐浴回春", "type": "bloom", "power": 0, "description": "不答题，3回合每回合回10%血"},
-        {"name": "防御", "type": "defend", "power": 0, "description": "受伤减半1次，不答题"},
-        {"name": "蓄力", "type": "charge", "power": 0, "description": "攻击+50%，持续2回合，不答题"},
-        {"name": "吸血", "type": "lifesteal", "power": 0, "description": "2回合内答题吸血：答对60%/答错30%"},
-        {"name": "狂暴", "type": "berserk", "power": 0, "description": "扣自身20%血，令对手跳过1回合"}
+        {"name": "天降甘露", "type": "heal_heaven", "power": 0, "description": "需答题，答对回40点，答错回20点"},
+        {"name": "沐浴回春", "type": "bloom", "power": 0, "description": "3回合每回合回10点，可叠3层"},
+        {"name": "防御", "type": "defend", "power": 0, "description": "受伤减半1次，可叠3层"},
+        {"name": "蓄力", "type": "charge", "power": 0, "description": "需答题，答对提高50%，答错提高25%"},
+        {"name": "灼烧", "type": "burn", "power": 0, "description": "3回合每回合扣15点，可叠3层"},
+        {"name": "狂暴", "type": "berserk", "power": 0, "description": "扣20%血，本回合额外行动1次"}
       ]
     },
     {
@@ -27,12 +27,12 @@
       "skills": [
         {"name": "普通攻击", "type": "normal_attack", "power": 20, "description": "威力20，需答题（难度1-5）"},
         {"name": "强力攻击", "type": "power_attack", "power": 35, "description": "威力35，需答题（难度6-10）"},
-        {"name": "天降甘露", "type": "heal_heaven", "power": 0, "description": "答题回血：答对回40%，答错回20%"},
-        {"name": "沐浴回春", "type": "bloom", "power": 0, "description": "不答题，3回合每回合回10%血"},
-        {"name": "防御", "type": "defend", "power": 0, "description": "受伤减半1次，不答题"},
-        {"name": "蓄力", "type": "charge", "power": 0, "description": "攻击+50%，持续2回合，不答题"},
-        {"name": "吸血", "type": "lifesteal", "power": 0, "description": "2回合内答题吸血：答对60%/答错30%"},
-        {"name": "狂暴", "type": "berserk", "power": 0, "description": "扣自身20%血，令对手跳过1回合"}
+        {"name": "天降甘露", "type": "heal_heaven", "power": 0, "description": "需答题，答对回40点，答错回20点"},
+        {"name": "沐浴回春", "type": "bloom", "power": 0, "description": "3回合每回合回10点，可叠3层"},
+        {"name": "防御", "type": "defend", "power": 0, "description": "受伤减半1次，可叠3层"},
+        {"name": "蓄力", "type": "charge", "power": 0, "description": "需答题，答对提高50%，答错提高25%"},
+        {"name": "灼烧", "type": "burn", "power": 0, "description": "3回合每回合扣15点，可叠3层"},
+        {"name": "狂暴", "type": "berserk", "power": 0, "description": "扣20%血，本回合额外行动1次"}
       ]
     }
   ]

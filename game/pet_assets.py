@@ -26,7 +26,7 @@ class PetAsset:
     custom: bool = False  # 是否用户自定义宠物
 
 
-# 内置 6 只宠物（3 组），png 与三个动作 gif 位于 assets/pets/
+# 内置宠物（v1.3.0 共 16 只，分 4 组），png 与动作 gif 位于 assets/pets/
 BUILTIN_PETS: list[tuple[str, str, str]] = [
     ("pet_a", "小火龙", "pet_a"),
     ("pet_b", "杰尼龟", "pet_b"),
@@ -34,7 +34,26 @@ BUILTIN_PETS: list[tuple[str, str, str]] = [
     ("pet_d", "皮卡丘", "pet_d"),
     ("pet_e", "胖丁", "pet_e"),
     ("pet_f", "喷火龙", "pet_f"),
+    ("pet_g", "豌豆射手", "pet_g"),
+    ("pet_h", "向日葵", "pet_h"),
+    ("pet_i", "坚果墙", "pet_i"),
+    ("pet_j", "樱桃炸弹", "pet_j"),
+    ("pet_k", "奥特曼", "pet_k"),
+    ("pet_l", "赛文奥特曼", "pet_l"),
+    ("pet_m", "迪迦奥特曼", "pet_m"),
+    ("pet_n", "猫咪", "pet_n"),
+    ("pet_o", "小狗", "pet_o"),
+    ("pet_p", "小兔子", "pet_p"),
 ]
+
+
+# 角色分组（顺序即展示顺序），供设置界面分组下拉使用
+PET_GROUPS: dict[str, list[str]] = {
+    "宝可梦": ["pet_a", "pet_b", "pet_c", "pet_d", "pet_e", "pet_f"],
+    "植物大战僵尸": ["pet_g", "pet_h", "pet_i", "pet_j"],
+    "奥特曼": ["pet_k", "pet_l", "pet_m"],
+    "经典宠物": ["pet_n", "pet_o", "pet_p"],
+}
 
 
 def custom_dir() -> Path:
@@ -100,6 +119,24 @@ def find_pet(pet_id: str) -> PetAsset | None:
         if asset.pet_id == pet_id:
             return asset
     return None
+
+
+def pet_group_of(pet_id: str) -> str:
+    """返回 pet_id 所属分组名，未分组返回空字符串。"""
+    for group, ids in PET_GROUPS.items():
+        if pet_id in ids:
+            return group
+    return ""
+
+
+def grouped_pets() -> list[tuple[str, list[PetAsset]]]:
+    """按 PET_GROUPS 顺序返回 [(组名, [PetAsset...]), ...]，供设置界面分组展示。"""
+    by_id = {asset.pet_id: asset for asset in list_builtin_pets()}
+    result: list[tuple[str, list[PetAsset]]] = []
+    for group, ids in PET_GROUPS.items():
+        assets = [by_id[pet_id] for pet_id in ids if pet_id in by_id]
+        result.append((group, assets))
+    return result
 
 
 def fit_to_canvas(source: str | Path) -> QPixmap | None:

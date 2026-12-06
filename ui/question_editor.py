@@ -57,7 +57,8 @@ class QuestionEditor(QDialog):
         bank_row = QHBoxLayout()
         bank_row.addWidget(QLabel("题库选择："))
         self.bank_combo = QComboBox()
-        for bank_id, name in bank.bank_names():
+        # v1.3.0：下拉按固定顺序显示“题库名：N道题目”，数量从 JSON 实时统计
+        for bank_id, name in bank.bank_item_names():
             self.bank_combo.addItem(name, bank_id)
         current_index = self.bank_combo.findData(bank.current_bank)
         if current_index >= 0:

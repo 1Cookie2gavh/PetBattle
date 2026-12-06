@@ -19,7 +19,8 @@ from PyQt6.QtWidgets import (
     QWidget,
 )
 
-from game.pet_assets import list_all_pets, save_custom_image
+from game.pet_assets import (grouped_pets, list_all_pets, pet_group_of,
+                             save_custom_image)
 from ui.log_dialog import LogDialog
 from ui.theme import DARK, LIGHT, apply_theme, restyle
 from version import __version__
@@ -38,7 +39,8 @@ class SettingsDialog(QDialog):
 
     def __init__(self, bank, theme: str = DARK, parent: QWidget | None = None,
                  theme_changed=None, pet_ids: dict | None = None,
-                 pet_changed=None, max_hp: int = 100, max_hp_changed=None):
+                 pet_changed=None, max_hp: int = 100, max_hp_changed=None,
+                 countdown_seconds: int = 600, countdown_changed=None):
         super().__init__(parent)
         self.theme = theme
         self.bank = bank
@@ -46,6 +48,7 @@ class SettingsDialog(QDialog):
         self._pet_changed = pet_changed
         self._pet_ids = dict(pet_ids or {"A": "pet_a", "B": "pet_b"})
         self._max_hp_changed = max_hp_changed
+        self._countdown_changed = countdown_changed
         self.setWindowTitle("设置 — v" + __version__)
         self.setModal(True)
         self.resize(480, 560)
@@ -116,7 +119,8 @@ class SettingsDialog(QDialog):
 
         # 血量上限（v1.2.0）：默认 100，可设 200/300 等
         hp_box = QGroupBox("战斗设置")
-        hp_layout = QHBoxLayout(hp_box)
+        hp_outer = QVBoxLayout(hp_box)
+        hp_layout = QHBoxLayout()
         hp_layout.addWidget(QLabel("血量上限："))
         self.max_hp_spin = QSpinBox()
         self.max_hp_spin.setRange(10, 9999)
@@ -125,6 +129,19 @@ class SettingsDialog(QDialog):
         hp_layout.addWidget(self.max_hp_spin)
         hp_layout.addWidget(QLabel("（重开后双方满血按此上限）"))
         hp_layout.addStretch(1)
+        # v1.3.0：倒计时时长（不持久化，重启恢复10分钟）
+        self.countdown_spin = QSpinBox()
+        self.countdown_spin.setRange(30, 3600)
+        self.countdown_spin.setSingleStep(30)
+        self.countdown_spin.setValue(max(30, min(3600, countdown_seconds)))
+        self.countdown_spin.setSuffix(" 秒")
+        cd_row = QHBoxLayout()
+        cd_row.addWidget(QLabel("倒计时："))
+        cd_row.addWidget(self.countdown_spin)
+        cd_row.addWidget(QLabel("（点击重新开始后计时，不持久化）"))
+        cd_row.addStretch(1)
+        hp_outer.addLayout(hp_layout)
+        hp_outer.addLayout(cd_row)
         layout.addWidget(hp_box)
 
         layout.addStretch(1)
@@ -137,34 +154,59 @@ class SettingsDialog(QDialog):
         layout.addLayout(close_row)
 
     def _on_close(self) -> None:
-        """关闭时应用血量上限（即时生效到下一局）。"""
+        """关闭时应用血量上限和倒计时时长（下一局生效）。"""
         value = self.max_hp_spin.value()
         if self._max_hp_changed:
             self._max_hp_changed(value)
+        seconds = self.countdown_spin.value()
+        if self._countdown_changed:
+            self._countdown_changed(seconds)
         self.accept()
 
     # ---------- 宠物选择 ----------
 
     def _reload_pets(self) -> None:
-        """刷新两个下拉框，并尽量恢复当前选中的宠物。"""
-        pets = list_all_pets()
+        """刷新两个下拉框，按角色分组展示（宝可梦/植物大战僵尸/奥特曼/经典宠物）。
+
+        v1.3.0：组内为可选宠物，组名为不可选的分隔项；尽量恢复当前选中。
+        """
+        from PyQt6.QtGui import QFont
+        groups = grouped_pets()
         for combo, side in ((self.combo_a, "A"), (self.combo_b, "B")):
             combo.blockSignals(True)
             combo.clear()
             current = self._pet_ids.get(side)
             selected_index = 0
-            for i, asset in enumerate(pets):
-                combo.addItem(asset.name, asset.pet_id)
-                if asset.pet_id == current:
-                    selected_index = i
+            for group_name, assets in groups:
+                if not assets:
+                    continue
+                header_item = f"━━ {group_name} ━━"
+                idx = combo.count()
+                combo.addItem(header_item, "")
+                header_font = QFont()
+                header_font.setBold(True)
+                combo.setItemData(idx, header_font, Qt.ItemDataRole.FontRole)
+                # 分组标题不可选
+                model = combo.model()
+                item = model.item(idx, 0)
+                if item is not None:
+                    from PyQt6.QtCore import Qt as _Qt
+                    item.setFlags(item.flags() & ~_Qt.ItemFlag.ItemIsEnabled)
+                for asset in assets:
+                    combo.addItem("    " + asset.name, asset.pet_id)
+                    if asset.pet_id == current:
+                        selected_index = combo.count() - 1
             combo.setCurrentIndex(selected_index)
             combo.blockSignals(False)
-            if pets:
+            if combo.count() > 0:
                 self._pet_ids[side] = combo.currentData()
 
     def _on_pet_selected(self, side: str, combo: QComboBox) -> None:
         pet_id = combo.currentData()
-        if not pet_id:
+        if not pet_id:  # 选中了分组标题（不可选项）
+            combo.blockSignals(True)
+            combo.setCurrentIndex(0)
+            combo.blockSignals(False)
             return
         self._pet_ids[side] = pet_id
         if self._pet_changed:

@@ -20,13 +20,19 @@ from .config import app_dir, resource_path
 
 
 # 多题库注册表：id -> (显示名, JSON 文件名)
+# v1.3.0：按需求固定顺序，共 9 个题库；默认“小学科学实验”。
 BANKS: dict[str, tuple[str, str]] = {
+    "science_experiment": ("小学科学实验", "questions_science_experiment.json"),
     "science": ("科学常识", "questions_science.json"),
-    "english": ("英语单词", "questions_english.json"),
+    "math": ("小学数学计算", "questions_math.json"),
+    "english": ("小学英语单词", "questions_english.json"),
+    "english_phrase": ("小学英语单词、词组", "questions_english_phrase.json"),
+    "scratch": ("Scratch题库", "questions_scratch.json"),
+    "python_words": ("Python常见英语单词", "questions_python_words.json"),
     "python": ("Python基础", "questions_python.json"),
     "cpp": ("C++基础", "questions_cpp.json"),
 }
-DEFAULT_BANK = "science"
+DEFAULT_BANK = "science_experiment"
 
 
 @dataclass
@@ -121,8 +127,28 @@ class QuestionBank:
         return Path.home() / "PetBattle" / self.filename
 
     def bank_names(self) -> list[tuple[str, str]]:
-        """供下拉框使用：[(bank_id, 显示名), ...]。"""
+        """供下拉框使用：[(bank_id, 显示名), ...]（按注册顺序）。"""
         return [(key, value[0]) for key, value in BANKS.items()]
+
+    @staticmethod
+    def bank_item_names() -> list[tuple[str, str]]:
+        """供题库管理下拉使用：[(bank_id, "显示名：N道题目"), ...]。
+
+        v1.3.0：数量从各题库 JSON 实时统计（优先用户覆盖文件），导入/删除
+        后重新打开下拉即可看到更新后的数量。按需求固定顺序排列。
+        """
+        result: list[tuple[str, str]] = []
+        for bank_id, (name, filename) in BANKS.items():
+            count = 0
+            for base in (app_dir() / "data" / filename,
+                         Path.home() / "PetBattle" / filename,
+                         resource_path("data") / filename):
+                loaded = QuestionBank._read_file(base)
+                if loaded is not None:
+                    count = len(loaded)
+                    break
+            result.append((bank_id, f"{name}：{count}道题目"))
+        return result
 
     def switch_bank(self, bank_id: str) -> None:
         """切换题库并重新加载。未知 id 回退到默认题库。"""

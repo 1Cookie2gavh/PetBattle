@@ -1,0 +1,4202 @@
+[
+  {
+    "stem": "'get up'的中文意思是？",
+    "options": [
+      "起床",
+      "关窗户",
+      "踢足球",
+      "回家"
+    ],
+    "correct_index": 0,
+    "explanation": "'get up'的中文意思是“起床”。get 表示“进入某种状态”，up 表示“向上”，合起来指早晨从床上起来；与 wake up（醒来）不同。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'go to school'的中文意思是？",
+    "options": [
+      "读书",
+      "去那里",
+      "骑自行车",
+      "去上学"
+    ],
+    "correct_index": 3,
+    "explanation": "'go to school'的中文意思是“去上学”。go to 后接地点名词，school 在此不加冠词，表示“去上学”这一日常活动。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'have breakfast'的中文意思是？",
+    "options": [
+      "去上学",
+      "吃早饭",
+      "浇花",
+      "做蛋糕"
+    ],
+    "correct_index": 1,
+    "explanation": "'have breakfast'的中文意思是“吃早饭”。have 可表示“吃、喝”，三餐名词前通常不加冠词。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'go home'的中文意思是？",
+    "options": [
+      "到这里来",
+      "回家",
+      "去那里",
+      "骑自行车"
+    ],
+    "correct_index": 1,
+    "explanation": "'go home'的中文意思是“回家”。home 在此是地点副词，前面不能加介词 to。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'have lunch'的中文意思是？",
+    "options": [
+      "吃早饭",
+      "看电视",
+      "吃午饭",
+      "上床睡觉"
+    ],
+    "correct_index": 2,
+    "explanation": "'have lunch'的中文意思是“吃午饭”。与 have breakfast 结构相同，lunch 指中午那一餐。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'have dinner'的中文意思是？",
+    "options": [
+      "坐下",
+      "画画",
+      "站起来",
+      "吃晚饭"
+    ],
+    "correct_index": 3,
+    "explanation": "'have dinner'的中文意思是“吃晚饭”。dinner 指正餐或晚餐，也可说 have supper。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'go to bed'的中文意思是？",
+    "options": [
+      "上床睡觉",
+      "读书",
+      "坐下",
+      "去那里"
+    ],
+    "correct_index": 0,
+    "explanation": "'go to bed'的中文意思是“上床睡觉”。固定搭配，bed 前不加冠词，表示“去睡觉”。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'watch TV'的中文意思是？",
+    "options": [
+      "打扫房间",
+      "看电视",
+      "上床睡觉",
+      "听音乐"
+    ],
+    "correct_index": 1,
+    "explanation": "'watch TV'的中文意思是“看电视”。watch 强调观看动态画面，TV 前通常不加冠词。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'read books'的中文意思是？",
+    "options": [
+      "上床睡觉",
+      "吃早饭",
+      "浇花",
+      "读书"
+    ],
+    "correct_index": 3,
+    "explanation": "'read books'的中文意思是“读书”。read 强调“阅读”的动作，books 用复数表示泛指。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'play football'的中文意思是？",
+    "options": [
+      "踢足球",
+      "回家",
+      "放风筝",
+      "打篮球"
+    ],
+    "correct_index": 0,
+    "explanation": "'play football'的中文意思是“踢足球”。球类运动名词前不加冠词，如 play basketball。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'play basketball'的中文意思是？",
+    "options": [
+      "骑自行车",
+      "去那里",
+      "吃晚饭",
+      "打篮球"
+    ],
+    "correct_index": 3,
+    "explanation": "'play basketball'的中文意思是“打篮球”。球类名词前不加 the；若是乐器则要加 the，如 play the piano。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'sing a song'的中文意思是？",
+    "options": [
+      "开门",
+      "去上学",
+      "唱歌",
+      "起床"
+    ],
+    "correct_index": 2,
+    "explanation": "'sing a song'的中文意思是“唱歌”。song 是可数名词，单数形式前要加不定冠词 a。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'draw pictures'的中文意思是？",
+    "options": [
+      "打篮球",
+      "做蛋糕",
+      "浇花",
+      "画画"
+    ],
+    "correct_index": 3,
+    "explanation": "'draw pictures'的中文意思是“画画”。draw 意为“画”，pictures 用复数表示泛指多幅画。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'ride a bike'的中文意思是？",
+    "options": [
+      "去那里",
+      "去上学",
+      "吃午饭",
+      "骑自行车"
+    ],
+    "correct_index": 3,
+    "explanation": "'ride a bike'的中文意思是“骑自行车”。ride 表示“骑、乘”，也可用 by bike 表示出行方式。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'fly a kite'的中文意思是？",
+    "options": [
+      "做蛋糕",
+      "坐下",
+      "放风筝",
+      "起床"
+    ],
+    "correct_index": 2,
+    "explanation": "'fly a kite'的中文意思是“放风筝”。fly 在此表示“放飞”，kite 是可数名词需加 a。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'make a cake'的中文意思是？",
+    "options": [
+      "关窗户",
+      "做蛋糕",
+      "看电视",
+      "画画"
+    ],
+    "correct_index": 1,
+    "explanation": "'make a cake'的中文意思是“做蛋糕”。make 表示“制作”，a cake 指一个蛋糕。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'water the flowers'的中文意思是？",
+    "options": [
+      "吃晚饭",
+      "浇花",
+      "看电视",
+      "做蛋糕"
+    ],
+    "correct_index": 1,
+    "explanation": "'water the flowers'的中文意思是“浇花”。water 在此作动词，意为“给……浇水”，flowers 前加 the 表示特指。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'clean the room'的中文意思是？",
+    "options": [
+      "打扫房间",
+      "起床",
+      "上床睡觉",
+      "放风筝"
+    ],
+    "correct_index": 0,
+    "explanation": "'clean the room'的中文意思是“打扫房间”。clean 作动词表示“打扫、使干净”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'listen to music'的中文意思是？",
+    "options": [
+      "看电视",
+      "骑自行车",
+      "听音乐",
+      "打扫房间"
+    ],
+    "correct_index": 2,
+    "explanation": "'listen to music'的中文意思是“听音乐”。listen 是不及物动词，后接宾语必须加介词 to。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'open the door'的中文意思是？",
+    "options": [
+      "上床睡觉",
+      "听音乐",
+      "画画",
+      "开门"
+    ],
+    "correct_index": 3,
+    "explanation": "'open the door'的中文意思是“开门”。open 表示“打开”，其反义词是 close。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'close the window'的中文意思是？",
+    "options": [
+      "关窗户",
+      "浇花",
+      "起床",
+      "放风筝"
+    ],
+    "correct_index": 0,
+    "explanation": "'close the window'的中文意思是“关窗户”。close 表示“关上”，反义词是 open。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'sit down'的中文意思是？",
+    "options": [
+      "坐下",
+      "打篮球",
+      "起床",
+      "到这里来"
+    ],
+    "correct_index": 0,
+    "explanation": "'sit down'的中文意思是“坐下”。sit 加副词 down 构成，反义短语是 stand up。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'stand up'的中文意思是？",
+    "options": [
+      "站起来",
+      "打篮球",
+      "打扫房间",
+      "浇花"
+    ],
+    "correct_index": 0,
+    "explanation": "'stand up'的中文意思是“站起来”。up 表示“向上”，与 sit down 相对。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'come here'的中文意思是？",
+    "options": [
+      "做蛋糕",
+      "到这里来",
+      "回家",
+      "开门"
+    ],
+    "correct_index": 1,
+    "explanation": "'come here'的中文意思是“到这里来”。here 是地点副词，前面不加介词 to。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'go there'的中文意思是？",
+    "options": [
+      "关窗户",
+      "去那里",
+      "浇花",
+      "打扫房间"
+    ],
+    "correct_index": 1,
+    "explanation": "'go there'的中文意思是“去那里”。there 是地点副词，前面不加介词 to。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词组"
+  },
+  {
+    "stem": "'do homework'的中文意思是？",
+    "options": [
+      "到达（小地点）",
+      "做晚饭",
+      "洗澡",
+      "做作业"
+    ],
+    "correct_index": 3,
+    "explanation": "'do homework'的中文意思是“做作业”。homework 是不可数名词，不能写成 homeworks。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'wash clothes'的中文意思是？",
+    "options": [
+      "寻找",
+      "洗澡",
+      "洗衣服",
+      "到达（小地点）"
+    ],
+    "correct_index": 2,
+    "explanation": "'wash clothes'的中文意思是“洗衣服”。clothes 常以复数形式出现，没有 a clothes 的说法。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'sweep the floor'的中文意思是？",
+    "options": [
+      "穿好衣服",
+      "扫地",
+      "到达（小地点）",
+      "照顾"
+    ],
+    "correct_index": 1,
+    "explanation": "'sweep the floor'的中文意思是“扫地”。sweep 意为“扫”，floor 指“地板”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'cook dinner'的中文意思是？",
+    "options": [
+      "住在",
+      "做晚饭",
+      "刷牙",
+      "洗澡"
+    ],
+    "correct_index": 1,
+    "explanation": "'cook dinner'的中文意思是“做晚饭”。cook 可作动词，意为“烹饪、做饭”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'take a shower'的中文意思是？",
+    "options": [
+      "思考；考虑",
+      "住在",
+      "向……学习",
+      "洗澡"
+    ],
+    "correct_index": 3,
+    "explanation": "'take a shower'的中文意思是“洗澡”。英式英语常说 have a shower，两者意思相同。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'brush my teeth'的中文意思是？",
+    "options": [
+      "思考；考虑",
+      "刷牙",
+      "做作业",
+      "穿好衣服"
+    ],
+    "correct_index": 1,
+    "explanation": "'brush my teeth'的中文意思是“刷牙”。tooth 的复数形式是 teeth，brush one's teeth 为固定搭配。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'get dressed'的中文意思是？",
+    "options": [
+      "等待",
+      "穿好衣服",
+      "刷牙",
+      "到达"
+    ],
+    "correct_index": 1,
+    "explanation": "'get dressed'的中文意思是“穿好衣服”。强调“穿好衣服”的状态；dress 作动词意为“给……穿衣”。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'put on'的中文意思是？",
+    "options": [
+      "到达",
+      "到达（小地点）",
+      "骑车（表方式）",
+      "穿上"
+    ],
+    "correct_index": 3,
+    "explanation": "'put on'的中文意思是“穿上”。强调“穿上”的动作，与 wear（穿着的状态）不同。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'take off'的中文意思是？",
+    "options": [
+      "等待",
+      "做晚饭",
+      "看",
+      "脱下；起飞"
+    ],
+    "correct_index": 3,
+    "explanation": "'take off'的中文意思是“脱下；起飞”。一词多义，既可指“脱下衣服”，也可指飞机“起飞”。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'look after'的中文意思是？",
+    "options": [
+      "穿上",
+      "来自（状态）",
+      "照顾",
+      "寻找"
+    ],
+    "correct_index": 2,
+    "explanation": "'look after'的中文意思是“照顾”。相当于 take care of，after 后接被照顾的人或物。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'look for'的中文意思是？",
+    "options": [
+      "到达（小地点）",
+      "寻找",
+      "步行",
+      "照顾"
+    ],
+    "correct_index": 1,
+    "explanation": "'look for'的中文意思是“寻找”。强调“寻找”的动作，find 强调“找到”的结果。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'look at'的中文意思是？",
+    "options": [
+      "乘公共汽车",
+      "看",
+      "寻找",
+      "扫地"
+    ],
+    "correct_index": 1,
+    "explanation": "'look at'的中文意思是“看”。look 是不及物动词，接宾语时要加介词 at。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'wait for'的中文意思是？",
+    "options": [
+      "洗衣服",
+      "等待",
+      "步行",
+      "扫地"
+    ],
+    "correct_index": 1,
+    "explanation": "'wait for'的中文意思是“等待”。wait 后接等待的人或物时要加 for。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'listen to'的中文意思是？",
+    "options": [
+      "穿上",
+      "听",
+      "到达（小地点）",
+      "来自（状态）"
+    ],
+    "correct_index": 1,
+    "explanation": "'listen to'的中文意思是“听”。listen 后接声音来源必须加 to，强调“听”的动作。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'talk about'的中文意思是？",
+    "options": [
+      "穿好衣服",
+      "谈论",
+      "穿上",
+      "做作业"
+    ],
+    "correct_index": 1,
+    "explanation": "'talk about'的中文意思是“谈论”。about 引出谈论的内容或话题。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'think about'的中文意思是？",
+    "options": [
+      "洗衣服",
+      "来自（来源）",
+      "刷牙",
+      "思考；考虑"
+    ],
+    "correct_index": 3,
+    "explanation": "'think about'的中文意思是“思考；考虑”。about 引出思考的对象，也可说 think of。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'learn from'的中文意思是？",
+    "options": [
+      "向……学习",
+      "扫地",
+      "到达",
+      "穿上"
+    ],
+    "correct_index": 0,
+    "explanation": "'learn from'的中文意思是“向……学习”。learn from sb. 表示“向某人学习”，from 引出来源。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'be from'的中文意思是？",
+    "options": [
+      "到达（小地点）",
+      "来自（状态）",
+      "听",
+      "向……学习"
+    ],
+    "correct_index": 1,
+    "explanation": "'be from'的中文意思是“来自（状态）”。相当于 come from，表示某人的籍贯或来源地，be 强调状态。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'come from'的中文意思是？",
+    "options": [
+      "洗澡",
+      "向……学习",
+      "做晚饭",
+      "来自（来源）"
+    ],
+    "correct_index": 3,
+    "explanation": "'come from'的中文意思是“来自（来源）”。强调“来源于”的动作，与 be from 意思相近但结构不同。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'live in'的中文意思是？",
+    "options": [
+      "住在",
+      "骑车（表方式）",
+      "到达",
+      "脱下；起飞"
+    ],
+    "correct_index": 0,
+    "explanation": "'live in'的中文意思是“住在”。live in 后接城市、国家等大地点；具体门牌地址用 live at。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'arrive at'的中文意思是？",
+    "options": [
+      "住在",
+      "到达（小地点）",
+      "来自（来源）",
+      "穿好衣服"
+    ],
+    "correct_index": 1,
+    "explanation": "'arrive at'的中文意思是“到达（小地点）”。到达车站、学校等小地点用 at；城市、国家等大地点用 in。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'get to'的中文意思是？",
+    "options": [
+      "看",
+      "到达",
+      "刷牙",
+      "住在"
+    ],
+    "correct_index": 1,
+    "explanation": "'get to'的中文意思是“到达”。get to 后接地点名词；若地点是 here、there、home 则省略 to。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'on foot'的中文意思是？",
+    "options": [
+      "洗衣服",
+      "步行",
+      "到达（小地点）",
+      "穿上"
+    ],
+    "correct_index": 1,
+    "explanation": "'on foot'的中文意思是“步行”。固定搭配，表示“步行”，不能说 by foot。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'by bus'的中文意思是？",
+    "options": [
+      "乘公共汽车",
+      "谈论",
+      "等待",
+      "照顾"
+    ],
+    "correct_index": 0,
+    "explanation": "'by bus'的中文意思是“乘公共汽车”。by 后接交通工具单数名词，中间不加冠词。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'by bike'的中文意思是？",
+    "options": [
+      "洗衣服",
+      "脱下；起飞",
+      "思考；考虑",
+      "骑车（表方式）"
+    ],
+    "correct_index": 3,
+    "explanation": "'by bike'的中文意思是“骑车（表方式）”。by + 交通工具单数表示出行方式；ride a bike 则表示具体骑车动作。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词组"
+  },
+  {
+    "stem": "'in the morning'的中文意思是？",
+    "options": [
+      "多少（问可数数量）",
+      "与……相处融洽",
+      "在早上",
+      "在……方面帮助"
+    ],
+    "correct_index": 2,
+    "explanation": "'in the morning'的中文意思是“在早上”。泛指上午用 in；具体到某一天的上午则用 on。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'in the afternoon'的中文意思是？",
+    "options": [
+      "在傍晚",
+      "多长；多久",
+      "在星期一",
+      "在下午"
+    ],
+    "correct_index": 3,
+    "explanation": "'in the afternoon'的中文意思是“在下午”。afternoon 前用介词 in，表示一段时间。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'in the evening'的中文意思是？",
+    "options": [
+      "许多",
+      "对……感兴趣",
+      "去远足",
+      "在傍晚"
+    ],
+    "correct_index": 3,
+    "explanation": "'in the evening'的中文意思是“在傍晚”。evening 前用 in；但“在夜里”要说 at night。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'at night'的中文意思是？",
+    "options": [
+      "与……相处融洽",
+      "在夜里",
+      "互相（多用于三者以上）",
+      "擅长"
+    ],
+    "correct_index": 1,
+    "explanation": "'at night'的中文意思是“在夜里”。固定搭配用 at，通常不说 in the night。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'on Monday'的中文意思是？",
+    "options": [
+      "在星期一",
+      "害怕",
+      "去购物",
+      "去游泳"
+    ],
+    "correct_index": 0,
+    "explanation": "'on Monday'的中文意思是“在星期一”。星期几前用介词 on，如 on Monday morning。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'on the weekend'的中文意思是？",
+    "options": [
+      "在傍晚",
+      "对……感兴趣",
+      "在夜里",
+      "在周末"
+    ],
+    "correct_index": 3,
+    "explanation": "'on the weekend'的中文意思是“在周末”。美式英语常用 on the weekend，英式常用 at the weekend。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'at home'的中文意思是？",
+    "options": [
+      "多少（问不可数数量或价格）",
+      "去购物",
+      "擅长",
+      "在家"
+    ],
+    "correct_index": 3,
+    "explanation": "'at home'的中文意思是“在家”。home 表示地点时与 at 搭配。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'at school'的中文意思是？",
+    "options": [
+      "去远足",
+      "对……感兴趣",
+      "擅长",
+      "在学校"
+    ],
+    "correct_index": 3,
+    "explanation": "'at school'的中文意思是“在学校”。at school 可表示“在上学”或“在学校里”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'go swimming'的中文意思是？",
+    "options": [
+      "照顾（照看）",
+      "去游泳",
+      "在……方面帮助",
+      "在夜里"
+    ],
+    "correct_index": 1,
+    "explanation": "'go swimming'的中文意思是“去游泳”。go + V-ing 表示“去做某事”，swim 双写 m 加 ing。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'go shopping'的中文意思是？",
+    "options": [
+      "多少（问不可数数量或价格）",
+      "在家",
+      "去远足",
+      "去购物"
+    ],
+    "correct_index": 3,
+    "explanation": "'go shopping'的中文意思是“去购物”。go + V-ing 结构，shop 双写 p 加 ing。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'go fishing'的中文意思是？",
+    "options": [
+      "去远足",
+      "许多",
+      "多少（问不可数数量或价格）",
+      "去钓鱼"
+    ],
+    "correct_index": 3,
+    "explanation": "'go fishing'的中文意思是“去钓鱼”。go + V-ing 表示去从事某项休闲活动。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'go hiking'的中文意思是？",
+    "options": [
+      "大量",
+      "去远足",
+      "互相",
+      "在星期一"
+    ],
+    "correct_index": 1,
+    "explanation": "'go hiking'的中文意思是“去远足”。hike 去 e 加 ing，go hiking 指徒步旅行。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'be good at'的中文意思是？",
+    "options": [
+      "擅长",
+      "互相",
+      "大量",
+      "在……方面帮助"
+    ],
+    "correct_index": 0,
+    "explanation": "'be good at'的中文意思是“擅长”。at 后接名词或动名词，如 be good at swimming。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'be interested in'的中文意思是？",
+    "options": [
+      "在傍晚",
+      "对……感兴趣",
+      "互相（多用于三者以上）",
+      "与……相处融洽"
+    ],
+    "correct_index": 1,
+    "explanation": "'be interested in'的中文意思是“对……感兴趣”。in 后接名词或动名词，interested 通常修饰人。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'be afraid of'的中文意思是？",
+    "options": [
+      "多少（问可数数量）",
+      "忙于",
+      "互相（多用于三者以上）",
+      "害怕"
+    ],
+    "correct_index": 3,
+    "explanation": "'be afraid of'的中文意思是“害怕”。of 后接害怕的对象，如 be afraid of dogs。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'be proud of'的中文意思是？",
+    "options": [
+      "去游泳",
+      "为……感到骄傲",
+      "多少（问不可数数量或价格）",
+      "害怕"
+    ],
+    "correct_index": 1,
+    "explanation": "'be proud of'的中文意思是“为……感到骄傲”。proud 与介词 of 搭配，of 后接令人骄傲的人或事。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'be late for'的中文意思是？",
+    "options": [
+      "多久一次",
+      "迟到",
+      "多长；多久",
+      "在家"
+    ],
+    "correct_index": 1,
+    "explanation": "'be late for'的中文意思是“迟到”。for 后接活动或地点，如 be late for class。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'be busy with'的中文意思是？",
+    "options": [
+      "在……方面帮助",
+      "多少（问可数数量）",
+      "忙于",
+      "害怕"
+    ],
+    "correct_index": 2,
+    "explanation": "'be busy with'的中文意思是“忙于”。with 后接事情；也可说 be busy doing sth.。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'take care of'的中文意思是？",
+    "options": [
+      "照顾（照看）",
+      "对……感兴趣",
+      "在早上",
+      "在学校"
+    ],
+    "correct_index": 0,
+    "explanation": "'take care of'的中文意思是“照顾（照看）”。相当于 look after，of 后接被照顾的对象，不可省略。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'get on well with'的中文意思是？",
+    "options": [
+      "与……相处融洽",
+      "大量",
+      "去购物",
+      "在家"
+    ],
+    "correct_index": 0,
+    "explanation": "'get on well with'的中文意思是“与……相处融洽”。well 是副词修饰 get on，with 后接相处的人。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'a lot of'的中文意思是？",
+    "options": [
+      "许多",
+      "在……方面帮助",
+      "去游泳",
+      "在早上"
+    ],
+    "correct_index": 0,
+    "explanation": "'a lot of'的中文意思是“许多”。既可修饰可数名词复数，也可修饰不可数名词。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'lots of'的中文意思是？",
+    "options": [
+      "大量",
+      "对……感兴趣",
+      "在周末",
+      "为……感到骄傲"
+    ],
+    "correct_index": 0,
+    "explanation": "'lots of'的中文意思是“大量”。与 a lot of 同义，更口语化，后面同样接可数或不可数名词。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'how many'的中文意思是？",
+    "options": [
+      "多少（问可数数量）",
+      "多久一次",
+      "多大年纪",
+      "对……感兴趣"
+    ],
+    "correct_index": 0,
+    "explanation": "'how many'的中文意思是“多少（问可数数量）”。后接可数名词复数，如 how many books。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'how much'的中文意思是？",
+    "options": [
+      "多长；多久",
+      "互相",
+      "多少（问不可数数量或价格）",
+      "为……感到骄傲"
+    ],
+    "correct_index": 2,
+    "explanation": "'how much'的中文意思是“多少（问不可数数量或价格）”。后接不可数名词，也可单独用来问价钱。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'how old'的中文意思是？",
+    "options": [
+      "去购物",
+      "多大年纪",
+      "在家",
+      "多少（问可数数量）"
+    ],
+    "correct_index": 1,
+    "explanation": "'how old'的中文意思是“多大年纪”。用来询问年龄。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'how long'的中文意思是？",
+    "options": [
+      "去钓鱼",
+      "许多",
+      "多长；多久",
+      "擅长"
+    ],
+    "correct_index": 2,
+    "explanation": "'how long'的中文意思是“多长；多久”。可询问物体长度，也可询问时间长短。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'how often'的中文意思是？",
+    "options": [
+      "多久一次",
+      "与……相处融洽",
+      "对……感兴趣",
+      "许多"
+    ],
+    "correct_index": 0,
+    "explanation": "'how often'的中文意思是“多久一次”。用来询问动作发生的频率。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'each other'的中文意思是？",
+    "options": [
+      "互相",
+      "在……方面帮助",
+      "照顾（照看）",
+      "大量"
+    ],
+    "correct_index": 0,
+    "explanation": "'each other'的中文意思是“互相”。表示两者或多者之间的相互关系，常作宾语。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'one another'的中文意思是？",
+    "options": [
+      "去购物",
+      "多久一次",
+      "多大年纪",
+      "互相（多用于三者以上）"
+    ],
+    "correct_index": 3,
+    "explanation": "'one another'的中文意思是“互相（多用于三者以上）”。与 each other 近义，常用于三者或以上的相互动作。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'help sb. with sth.'的中文意思是？",
+    "options": [
+      "去游泳",
+      "忙于",
+      "多久一次",
+      "在……方面帮助"
+    ],
+    "correct_index": 3,
+    "explanation": "'help sb. with sth.'的中文意思是“在……方面帮助”。sb. 指某人，sth. 指某事，表示“在某方面帮助某人”。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五年级词组"
+  },
+  {
+    "stem": "'take part in'的中文意思是？",
+    "options": [
+      "查阅；向上看",
+      "入睡",
+      "参加",
+      "熬夜"
+    ],
+    "correct_index": 2,
+    "explanation": "'take part in'的中文意思是“参加”。指参加活动、比赛等，强调“参与其中”。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'join in'的中文意思是？",
+    "options": [
+      "不再",
+      "注意",
+      "参加（活动）",
+      "醒来"
+    ],
+    "correct_index": 2,
+    "explanation": "'join in'的中文意思是“参加（活动）”。join in 后接活动；若是加入组织或团体则用 join。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'look forward to'的中文意思是？",
+    "options": [
+      "例如（举例说明）",
+      "期待",
+      "准时",
+      "放弃"
+    ],
+    "correct_index": 1,
+    "explanation": "'look forward to'的中文意思是“期待”。to 是介词，后面接名词或动名词，不能接动词原形。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'be used to'的中文意思是？",
+    "options": [
+      "调大；出现",
+      "习惯于",
+      "过去常常",
+      "对……严格"
+    ],
+    "correct_index": 1,
+    "explanation": "'be used to'的中文意思是“习惯于”。to 是介词，后接名词或动名词；注意与 used to do 区分。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'used to'的中文意思是？",
+    "options": [
+      "过去常常",
+      "与……不同",
+      "在……前部",
+      "在……前面"
+    ],
+    "correct_index": 0,
+    "explanation": "'used to'的中文意思是“过去常常”。后接动词原形，表示过去经常做而现在不再做。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'give up'的中文意思是？",
+    "options": [
+      "放弃",
+      "打开（电器）",
+      "因……而著名",
+      "至少"
+    ],
+    "correct_index": 0,
+    "explanation": "'give up'的中文意思是“放弃”。up 是副词，宾语是代词时必须放在 give 和 up 之间。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'put off'的中文意思是？",
+    "options": [
+      "习惯于",
+      "推迟",
+      "因为",
+      "在……前部"
+    ],
+    "correct_index": 1,
+    "explanation": "'put off'的中文意思是“推迟”。off 表示“延期”，后接名词或动名词。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'turn on'的中文意思是？",
+    "options": [
+      "打开（电器）",
+      "不再",
+      "与……相同",
+      "过去常常"
+    ],
+    "correct_index": 0,
+    "explanation": "'turn on'的中文意思是“打开（电器）”。指打开灯、电视等电器，反义是 turn off。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'turn off'的中文意思是？",
+    "options": [
+      "关掉（电器）",
+      "确保",
+      "捡起；接（人）",
+      "注意"
+    ],
+    "correct_index": 0,
+    "explanation": "'turn off'的中文意思是“关掉（电器）”。指关掉电器，反义是 turn on。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'turn up'的中文意思是？",
+    "options": [
+      "不再",
+      "关掉（电器）",
+      "调大；出现",
+      "交朋友"
+    ],
+    "correct_index": 2,
+    "explanation": "'turn up'的中文意思是“调大；出现”。可指调高音量，也可指人“露面、出现”。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'find out'的中文意思是？",
+    "options": [
+      "与……相处",
+      "准时",
+      "查明；弄清",
+      "熬夜"
+    ],
+    "correct_index": 2,
+    "explanation": "'find out'的中文意思是“查明；弄清”。强调经过努力调查后发现真相。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'look up'的中文意思是？",
+    "options": [
+      "代替",
+      "至少",
+      "查阅；向上看",
+      "准时"
+    ],
+    "correct_index": 2,
+    "explanation": "'look up'的中文意思是“查阅；向上看”。查字典常用 look up a word in the dictionary。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'pick up'的中文意思是？",
+    "options": [
+      "因为",
+      "捡起；接（人）",
+      "期待",
+      "至多"
+    ],
+    "correct_index": 1,
+    "explanation": "'pick up'的中文意思是“捡起；接（人）”。宾语是代词时须放在 pick 和 up 中间。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'grow up'的中文意思是？",
+    "options": [
+      "因为",
+      "长大",
+      "习惯于",
+      "与……不同"
+    ],
+    "correct_index": 1,
+    "explanation": "'grow up'的中文意思是“长大”。grow 表示“生长”，up 表示“成年”。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'wake up'的中文意思是？",
+    "options": [
+      "醒来",
+      "因为",
+      "期待",
+      "参加（活动）"
+    ],
+    "correct_index": 0,
+    "explanation": "'wake up'的中文意思是“醒来”。强调“醒”这一动作，不一定起身，与 get up 不同。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'fall asleep'的中文意思是？",
+    "options": [
+      "实现",
+      "关掉（电器）",
+      "入睡",
+      "期待"
+    ],
+    "correct_index": 2,
+    "explanation": "'fall asleep'的中文意思是“入睡”。强调从清醒到睡着的状态变化。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'stay up'的中文意思是？",
+    "options": [
+      "确保",
+      "交朋友",
+      "熬夜",
+      "参加"
+    ],
+    "correct_index": 2,
+    "explanation": "'stay up'的中文意思是“熬夜”。up 表示“不睡觉”，stay up late 指熬夜到很晚。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'get used to'的中文意思是？",
+    "options": [
+      "查阅；向上看",
+      "准时",
+      "至少",
+      "变得习惯"
+    ],
+    "correct_index": 3,
+    "explanation": "'get used to'的中文意思是“变得习惯”。强调“逐渐习惯于”，后接名词或动名词。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'make friends'的中文意思是？",
+    "options": [
+      "与……相同",
+      "交朋友",
+      "变得习惯",
+      "以便；所以"
+    ],
+    "correct_index": 1,
+    "explanation": "'make friends'的中文意思是“交朋友”。make friends with sb. 表示“与某人交朋友”。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'keep in touch'的中文意思是？",
+    "options": [
+      "因……而著名",
+      "充满",
+      "保持联系",
+      "及时"
+    ],
+    "correct_index": 2,
+    "explanation": "'keep in touch'的中文意思是“保持联系”。常与 with 连用：keep in touch with sb.。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'on time'的中文意思是？",
+    "options": [
+      "注意",
+      "想要",
+      "准时",
+      "即使"
+    ],
+    "correct_index": 2,
+    "explanation": "'on time'的中文意思是“准时”。强调“按时、不迟到”，与 in time（及时）不同。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'in time'的中文意思是？",
+    "options": [
+      "在……前面",
+      "参加",
+      "处理",
+      "及时"
+    ],
+    "correct_index": 3,
+    "explanation": "'in time'的中文意思是“及时”。强调“来得及”，与 on time（准时）含义不同。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'at least'的中文意思是？",
+    "options": [
+      "参加（活动）",
+      "至少",
+      "以便；所以",
+      "例如（举例说明）"
+    ],
+    "correct_index": 1,
+    "explanation": "'at least'的中文意思是“至少”。表示最低限度，反义短语是 at most。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'at most'的中文意思是？",
+    "options": [
+      "准时",
+      "至多",
+      "至少",
+      "推迟"
+    ],
+    "correct_index": 1,
+    "explanation": "'at most'的中文意思是“至多”。表示最高限度，反义短语是 at least。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'in front of'的中文意思是？",
+    "options": [
+      "查阅；向上看",
+      "在……前面",
+      "与……相同",
+      "实现"
+    ],
+    "correct_index": 1,
+    "explanation": "'in front of'的中文意思是“在……前面”。指某物外部的前面，如站在汽车前面。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'in the front of'的中文意思是？",
+    "options": [
+      "确保",
+      "即使",
+      "在……前部",
+      "与……相处"
+    ],
+    "correct_index": 2,
+    "explanation": "'in the front of'的中文意思是“在……前部”。指某物内部的前面，如坐在教室前部。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'because of'的中文意思是？",
+    "options": [
+      "打开（电器）",
+      "长大",
+      "与……不同",
+      "因为"
+    ],
+    "correct_index": 3,
+    "explanation": "'because of'的中文意思是“因为”。后接名词、代词或动名词；because 后接从句。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'instead of'的中文意思是？",
+    "options": [
+      "代替",
+      "查阅；向上看",
+      "例如（举例说明）",
+      "长大"
+    ],
+    "correct_index": 0,
+    "explanation": "'instead of'的中文意思是“代替”。后接名词、代词或动名词，of 不可省略。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'such as'的中文意思是？",
+    "options": [
+      "对……严格",
+      "例如",
+      "代替",
+      "至少"
+    ],
+    "correct_index": 1,
+    "explanation": "'such as'的中文意思是“例如”。用来列举同类事物，一般不用逗号隔开。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'for example'的中文意思是？",
+    "options": [
+      "在……前面",
+      "例如（举例说明）",
+      "打开（电器）",
+      "为了"
+    ],
+    "correct_index": 1,
+    "explanation": "'for example'的中文意思是“例如（举例说明）”。常用来举一个例子详细说明，常用逗号隔开。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'as well as'的中文意思是？",
+    "options": [
+      "至多",
+      "查明；弄清",
+      "也；和……一样好",
+      "想要"
+    ],
+    "correct_index": 2,
+    "explanation": "'as well as'的中文意思是“也；和……一样好”。连接并列成分，作主语时谓语与前面的主语一致。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'would like'的中文意思是？",
+    "options": [
+      "与……相同",
+      "注意",
+      "想要",
+      "参加（活动）"
+    ],
+    "correct_index": 2,
+    "explanation": "'would like'的中文意思是“想要”。比 want 更礼貌，后接名词或 to do 不定式。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'had better'的中文意思是？",
+    "options": [
+      "最好",
+      "以便；所以",
+      "打开（电器）",
+      "放弃"
+    ],
+    "correct_index": 0,
+    "explanation": "'had better'的中文意思是“最好”。后接动词原形，缩写形式为 'd better。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'be able to'的中文意思是？",
+    "options": [
+      "以便；所以",
+      "注意",
+      "能够",
+      "交朋友"
+    ],
+    "correct_index": 2,
+    "explanation": "'be able to'的中文意思是“能够”。可用于各种时态，而 can 只有现在式和过去式。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'in order to'的中文意思是？",
+    "options": [
+      "交朋友",
+      "因……而著名",
+      "与……相处",
+      "为了"
+    ],
+    "correct_index": 3,
+    "explanation": "'in order to'的中文意思是“为了”。后接动词原形，表示目的，否定式是 in order not to。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'so that'的中文意思是？",
+    "options": [
+      "放弃",
+      "以便；所以",
+      "关掉（电器）",
+      "在……前面"
+    ],
+    "correct_index": 1,
+    "explanation": "'so that'的中文意思是“以便；所以”。可引导目的状语从句或结果状语从句。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'even though'的中文意思是？",
+    "options": [
+      "不再",
+      "例如",
+      "长大",
+      "即使"
+    ],
+    "correct_index": 3,
+    "explanation": "'even though'的中文意思是“即使”。引导让步状语从句，相当于 even if。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'as soon as'的中文意思是？",
+    "options": [
+      "醒来",
+      "一……就……",
+      "即使",
+      "为了"
+    ],
+    "correct_index": 1,
+    "explanation": "'as soon as'的中文意思是“一……就……”。引导时间状语从句，主句用将来时时从句用一般现在时。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'no longer'的中文意思是？",
+    "options": [
+      "想要",
+      "充满",
+      "长大",
+      "不再"
+    ],
+    "correct_index": 3,
+    "explanation": "'no longer'的中文意思是“不再”。相当于 not...any longer，表示状态不再持续。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'get along with'的中文意思是？",
+    "options": [
+      "熬夜",
+      "期待",
+      "打开（电器）",
+      "与……相处"
+    ],
+    "correct_index": 3,
+    "explanation": "'get along with'的中文意思是“与……相处”。相当于 get on with，with 后接相处的人。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'care about'的中文意思是？",
+    "options": [
+      "过去常常",
+      "实现",
+      "关心",
+      "捡起；接（人）"
+    ],
+    "correct_index": 2,
+    "explanation": "'care about'的中文意思是“关心”。about 后接关心的对象，如 care about others。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'deal with'的中文意思是？",
+    "options": [
+      "醒来",
+      "例如（举例说明）",
+      "一……就……",
+      "处理"
+    ],
+    "correct_index": 3,
+    "explanation": "'deal with'的中文意思是“处理”。with 是固定搭配，询问“如何处理”常用 how 提问。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'be full of'的中文意思是？",
+    "options": [
+      "推迟",
+      "以便；所以",
+      "充满",
+      "在……前面"
+    ],
+    "correct_index": 2,
+    "explanation": "'be full of'的中文意思是“充满”。full 与 of 搭配，of 后接充满的内容。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'be famous for'的中文意思是？",
+    "options": [
+      "关掉（电器）",
+      "与……不同",
+      "一……就……",
+      "因……而著名"
+    ],
+    "correct_index": 3,
+    "explanation": "'be famous for'的中文意思是“因……而著名”。for 引出著名的原因；表示“作为……而著名”用 as。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'be different from'的中文意思是？",
+    "options": [
+      "例如（举例说明）",
+      "与……不同",
+      "注意",
+      "熬夜"
+    ],
+    "correct_index": 1,
+    "explanation": "'be different from'的中文意思是“与……不同”。from 表示“与……不同”的比较对象。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'be the same as'的中文意思是？",
+    "options": [
+      "查明；弄清",
+      "与……相同",
+      "以便；所以",
+      "与……相处"
+    ],
+    "correct_index": 1,
+    "explanation": "'be the same as'的中文意思是“与……相同”。as 引出比较的对象，与 be different from 相对。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'be strict with'的中文意思是？",
+    "options": [
+      "熬夜",
+      "与……相同",
+      "想要",
+      "对……严格"
+    ],
+    "correct_index": 3,
+    "explanation": "'be strict with'的中文意思是“对……严格”。with 后接人；表示“在某方面严格”用 in。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'make sure'的中文意思是？",
+    "options": [
+      "及时",
+      "实现",
+      "确保",
+      "因……而著名"
+    ],
+    "correct_index": 2,
+    "explanation": "'make sure'的中文意思是“确保”。后接宾语从句或 of 短语，表示“弄清楚、确保”。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'come true'的中文意思是？",
+    "options": [
+      "入睡",
+      "最好",
+      "实现",
+      "因……而著名"
+    ],
+    "correct_index": 2,
+    "explanation": "'come true'的中文意思是“实现”。常用于梦想成真，无被动语态。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "'pay attention to'的中文意思是？",
+    "options": [
+      "最好",
+      "及时",
+      "注意",
+      "捡起；接（人）"
+    ],
+    "correct_index": 2,
+    "explanation": "'pay attention to'的中文意思是“注意”。to 是介词，后接名词或动名词。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "六年级词组"
+  },
+  {
+    "stem": "下列哪个英文词组表示'每天早上'？",
+    "options": [
+      "for instance",
+      "every morning",
+      "in the end",
+      "want sb. to do sth."
+    ],
+    "correct_index": 1,
+    "explanation": "'每天早上'对应的英文词组是 'every morning'。every 直接修饰表示时间的名词，前面不需要加介词。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'每天晚上'？",
+    "options": [
+      "every evening",
+      "from...to...",
+      "let sb. do sth.",
+      "three bottles of water"
+    ],
+    "correct_index": 0,
+    "explanation": "'每天晚上'对应的英文词组是 'every evening'。every 与单数时间名词连用，表示“每隔……的”。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'一周一次'？",
+    "options": [
+      "a little",
+      "once a week",
+      "close to",
+      "across from"
+    ],
+    "correct_index": 1,
+    "explanation": "'一周一次'对应的英文词组是 'once a week'。once 表示“一次”，用来表达频率。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'一周两次'？",
+    "options": [
+      "twice a week",
+      "a cup of tea",
+      "next to",
+      "three bottles of water"
+    ],
+    "correct_index": 0,
+    "explanation": "'一周两次'对应的英文词组是 'twice a week'。twice 表示“两次”；“三次”要说 three times。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'从……到……'？",
+    "options": [
+      "go for a picnic",
+      "at first",
+      "every evening",
+      "from...to..."
+    ],
+    "correct_index": 3,
+    "explanation": "'从……到……'对应的英文词组是 'from...to...'。表示时间或空间的范围，两端各接一个名词。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'在……中间'？",
+    "options": [
+      "in the middle of",
+      "as a result",
+      "three bottles of water",
+      "close to"
+    ],
+    "correct_index": 0,
+    "explanation": "'在……中间'对应的英文词组是 'in the middle of'。middle 前要加定冠词 the，of 后接范围。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'在……对面'？",
+    "options": [
+      "want sb. to do sth.",
+      "let sb. do sth.",
+      "across from",
+      "for instance"
+    ],
+    "correct_index": 2,
+    "explanation": "'在……对面'对应的英文词组是 'across from'。美式英语常用 across from 表示“在……对面”。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'在……旁边'？",
+    "options": [
+      "twice a week",
+      "a few",
+      "next to",
+      "a cup of tea"
+    ],
+    "correct_index": 2,
+    "explanation": "'在……旁边'对应的英文词组是 'next to'。next to 相当于 beside，后接地点或人。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'靠近'？",
+    "options": [
+      "want sb. to do sth.",
+      "next to",
+      "too much",
+      "close to"
+    ],
+    "correct_index": 3,
+    "explanation": "'靠近'对应的英文词组是 'close to'。close 作形容词时与 to 搭配，表示“接近”。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'去野餐'？",
+    "options": [
+      "close to",
+      "have a good time",
+      "go for a picnic",
+      "in the end"
+    ],
+    "correct_index": 2,
+    "explanation": "'去野餐'对应的英文词组是 'go for a picnic'。go for a + 名词表示“去做某事”，picnic 前加 a。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'去散步'？",
+    "options": [
+      "three bottles of water",
+      "from...to...",
+      "tell sb. not to do sth.",
+      "go for a walk"
+    ],
+    "correct_index": 3,
+    "explanation": "'去散步'对应的英文词组是 'go for a walk'。也可说 take a walk，两者意思相同。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'玩得开心'？",
+    "options": [
+      "three bottles of water",
+      "have a good time",
+      "across from",
+      "go for a walk"
+    ],
+    "correct_index": 1,
+    "explanation": "'玩得开心'对应的英文词组是 'have a good time'。同义表达有 enjoy oneself 和 have fun。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'让某人做某事'？",
+    "options": [
+      "from...to...",
+      "tell sb. not to do sth.",
+      "a cup of tea",
+      "let sb. do sth."
+    ],
+    "correct_index": 3,
+    "explanation": "'让某人做某事'对应的英文词组是 'let sb. do sth.'。let 后接不带 to 的不定式作宾语补足语。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'想要某人做某事'？",
+    "options": [
+      "want sb. to do sth.",
+      "let sb. do sth.",
+      "go for a picnic",
+      "for instance"
+    ],
+    "correct_index": 0,
+    "explanation": "'想要某人做某事'对应的英文词组是 'want sb. to do sth.'。want 后接带 to 的不定式作宾语补足语。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'告诉某人不要做某事'？",
+    "options": [
+      "a cup of tea",
+      "three bottles of water",
+      "tell sb. not to do sth.",
+      "too much"
+    ],
+    "correct_index": 2,
+    "explanation": "'告诉某人不要做某事'对应的英文词组是 'tell sb. not to do sth.'。否定形式是在不定式符号 to 前加 not。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'太多（不可数）'？",
+    "options": [
+      "by the way",
+      "across from",
+      "too much",
+      "in the middle of"
+    ],
+    "correct_index": 2,
+    "explanation": "'太多（不可数）'对应的英文词组是 'too much'。too much 后接不可数名词，如 too much water。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'太多（可数）'？",
+    "options": [
+      "as a result",
+      "too many",
+      "want sb. to do sth.",
+      "too much"
+    ],
+    "correct_index": 1,
+    "explanation": "'太多（可数）'对应的英文词组是 'too many'。too many 后接可数名词复数，如 too many books。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'有点儿'？",
+    "options": [
+      "a cup of tea",
+      "a little",
+      "tell sb. not to do sth.",
+      "go for a picnic"
+    ],
+    "correct_index": 1,
+    "explanation": "'有点儿'对应的英文词组是 'a little'。a little 可修饰不可数名词或形容词，表示“少量、有点”。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'几个'？",
+    "options": [
+      "go for a walk",
+      "every morning",
+      "tell sb. not to do sth.",
+      "a few"
+    ],
+    "correct_index": 3,
+    "explanation": "'几个'对应的英文词组是 'a few'。a few 修饰可数名词复数，表示肯定意义“有几个”。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'许多；大量'？",
+    "options": [
+      "have a good time",
+      "plenty of",
+      "a pair of shoes",
+      "go for a walk"
+    ],
+    "correct_index": 1,
+    "explanation": "'许多；大量'对应的英文词组是 'plenty of'。既可修饰可数名词复数，也可修饰不可数名词。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'少量的'？",
+    "options": [
+      "for instance",
+      "a little",
+      "next to",
+      "a bit of"
+    ],
+    "correct_index": 3,
+    "explanation": "'少量的'对应的英文词组是 'a bit of'。a bit of 后接不可数名词，相当于 a little。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'顺便说一下'？",
+    "options": [
+      "at first",
+      "by the way",
+      "in a way",
+      "a little"
+    ],
+    "correct_index": 1,
+    "explanation": "'顺便说一下'对应的英文词组是 'by the way'。常用作插入语，引出附带的话题。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'在某种程度上'？",
+    "options": [
+      "a few",
+      "want sb. to do sth.",
+      "in a way",
+      "go for a picnic"
+    ],
+    "correct_index": 2,
+    "explanation": "'在某种程度上'对应的英文词组是 'in a way'。way 前要加不定冠词 a，表示“在某种意义上”。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'最后'？",
+    "options": [
+      "in the end",
+      "too many",
+      "a few",
+      "go for a picnic"
+    ],
+    "correct_index": 0,
+    "explanation": "'最后'对应的英文词组是 'in the end'。相当于 at last 或 finally，强调经过一段过程后的结果。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'起初'？",
+    "options": [
+      "too many",
+      "at first",
+      "as a result",
+      "tell sb. not to do sth."
+    ],
+    "correct_index": 1,
+    "explanation": "'起初'对应的英文词组是 'at first'。与 in the end 相对，表示事情开始的时候。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'因此'？",
+    "options": [
+      "every morning",
+      "as a result",
+      "once a week",
+      "in a way"
+    ],
+    "correct_index": 1,
+    "explanation": "'因此'对应的英文词组是 'as a result'。常用作状语，前后常用逗号隔开。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'例如'？",
+    "options": [
+      "for instance",
+      "too much",
+      "as a result",
+      "tell sb. not to do sth."
+    ],
+    "correct_index": 0,
+    "explanation": "'例如'对应的英文词组是 'for instance'。与 for example 同义，用来举例说明。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'一双鞋'？",
+    "options": [
+      "have a good time",
+      "a pair of shoes",
+      "as a result",
+      "in the middle of"
+    ],
+    "correct_index": 1,
+    "explanation": "'一双鞋'对应的英文词组是 'a pair of shoes'。shoes 常用复数形式，量词 pair 表示“双、副”。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'一杯茶'？",
+    "options": [
+      "tell sb. not to do sth.",
+      "too many",
+      "a cup of tea",
+      "from...to..."
+    ],
+    "correct_index": 2,
+    "explanation": "'一杯茶'对应的英文词组是 'a cup of tea'。不可数名词要借助量词短语来表达数量。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "下列哪个英文词组表示'三瓶水'？",
+    "options": [
+      "every evening",
+      "close to",
+      "three bottles of water",
+      "a bit of"
+    ],
+    "correct_index": 2,
+    "explanation": "'三瓶水'对应的英文词组是 'three bottles of water'。bottle 变复数，water 仍用原形。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词组汉译英"
+  },
+  {
+    "stem": "'apple'的中文意思是？",
+    "options": [
+      "苹果",
+      "胡萝卜",
+      "农民",
+      "香蕉"
+    ],
+    "correct_index": 0,
+    "explanation": "'apple'的中文意思是“苹果”。常见水果名词，作可数名词时可说 an apple。",
+    "difficulty": 1,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'banana'的中文意思是？",
+    "options": [
+      "米饭",
+      "农民",
+      "香蕉",
+      "西瓜"
+    ],
+    "correct_index": 2,
+    "explanation": "'banana'的中文意思是“香蕉”。香蕉是可数名词，复数形式为 bananas。",
+    "difficulty": 1,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'orange'的中文意思是？",
+    "options": [
+      "医生",
+      "朋友",
+      "米饭",
+      "橙子"
+    ],
+    "correct_index": 3,
+    "explanation": "'orange'的中文意思是“橙子”。orange 既可指水果“橙子”，也可指颜色“橙色”。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'grape'的中文意思是？",
+    "options": [
+      "葡萄",
+      "老师",
+      "米饭",
+      "西红柿"
+    ],
+    "correct_index": 0,
+    "explanation": "'grape'的中文意思是“葡萄”。常用复数形式 grapes 表示一串葡萄。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'watermelon'的中文意思是？",
+    "options": [
+      "司机",
+      "胡萝卜",
+      "西瓜",
+      "苹果"
+    ],
+    "correct_index": 2,
+    "explanation": "'watermelon'的中文意思是“西瓜”。water（水）与 melon（瓜）构成的合成词。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'tomato'的中文意思是？",
+    "options": [
+      "水",
+      "家庭",
+      "西红柿",
+      "汉堡包"
+    ],
+    "correct_index": 2,
+    "explanation": "'tomato'的中文意思是“西红柿”。复数形式是 tomatoes，以 o 结尾的部分名词加 es。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'potato'的中文意思是？",
+    "options": [
+      "土豆",
+      "护士",
+      "农民",
+      "面条"
+    ],
+    "correct_index": 0,
+    "explanation": "'potato'的中文意思是“土豆”。与 tomato 一样，复数形式是 potatoes。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'carrot'的中文意思是？",
+    "options": [
+      "胡萝卜",
+      "牛奶",
+      "家庭",
+      "苹果"
+    ],
+    "correct_index": 0,
+    "explanation": "'carrot'的中文意思是“胡萝卜”。常见蔬菜名词，兔子喜欢吃 carrot。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'bread'的中文意思是？",
+    "options": [
+      "医生",
+      "水",
+      "牛奶",
+      "面包"
+    ],
+    "correct_index": 3,
+    "explanation": "'bread'的中文意思是“面包”。不可数名词，不能说 a bread 或 breads。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'rice'的中文意思是？",
+    "options": [
+      "水",
+      "面条",
+      "西红柿",
+      "米饭"
+    ],
+    "correct_index": 3,
+    "explanation": "'rice'的中文意思是“米饭”。不可数名词，表示“米饭”时没有复数形式。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'noodles'的中文意思是？",
+    "options": [
+      "米饭",
+      "汉堡包",
+      "三明治",
+      "面条"
+    ],
+    "correct_index": 3,
+    "explanation": "'noodles'的中文意思是“面条”。常用复数形式 noodles 表示一碗面条。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'sandwich'的中文意思是？",
+    "options": [
+      "西瓜",
+      "苹果",
+      "水",
+      "三明治"
+    ],
+    "correct_index": 3,
+    "explanation": "'sandwich'的中文意思是“三明治”。复数形式是 sandwiches，以 ch 结尾加 es。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'hamburger'的中文意思是？",
+    "options": [
+      "香蕉",
+      "朋友",
+      "西红柿",
+      "汉堡包"
+    ],
+    "correct_index": 3,
+    "explanation": "'hamburger'的中文意思是“汉堡包”。可数名词，复数形式为 hamburgers。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'milk'的中文意思是？",
+    "options": [
+      "牛奶",
+      "土豆",
+      "胡萝卜",
+      "葡萄"
+    ],
+    "correct_index": 0,
+    "explanation": "'milk'的中文意思是“牛奶”。不可数名词，常用 a glass of milk 表示“一杯牛奶”。",
+    "difficulty": 1,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'juice'的中文意思是？",
+    "options": [
+      "面条",
+      "果汁",
+      "胡萝卜",
+      "西瓜"
+    ],
+    "correct_index": 1,
+    "explanation": "'juice'的中文意思是“果汁”。不可数名词，如 orange juice 表示“橙汁”。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'water'的中文意思是？",
+    "options": [
+      "西红柿",
+      "水",
+      "牛奶",
+      "面包"
+    ],
+    "correct_index": 1,
+    "explanation": "'water'的中文意思是“水”。不可数名词，口渴时要 drink water。",
+    "difficulty": 1,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'teacher'的中文意思是？",
+    "options": [
+      "牛奶",
+      "胡萝卜",
+      "葡萄",
+      "老师"
+    ],
+    "correct_index": 3,
+    "explanation": "'teacher'的中文意思是“老师”。由 teach（教）加后缀 er 构成，表示“从事教学的人”。",
+    "difficulty": 1,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'doctor'的中文意思是？",
+    "options": [
+      "学生",
+      "医生",
+      "西瓜",
+      "朋友"
+    ],
+    "correct_index": 1,
+    "explanation": "'doctor'的中文意思是“医生”。可数名词，缩写形式为 Dr.。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'nurse'的中文意思是？",
+    "options": [
+      "朋友",
+      "土豆",
+      "护士",
+      "农民"
+    ],
+    "correct_index": 2,
+    "explanation": "'nurse'的中文意思是“护士”。在医院工作、照顾病人的职业名词。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'driver'的中文意思是？",
+    "options": [
+      "朋友",
+      "面条",
+      "三明治",
+      "司机"
+    ],
+    "correct_index": 3,
+    "explanation": "'driver'的中文意思是“司机”。由 drive（驾驶）加 er 构成。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'farmer'的中文意思是？",
+    "options": [
+      "家庭",
+      "农民",
+      "果汁",
+      "三明治"
+    ],
+    "correct_index": 1,
+    "explanation": "'farmer'的中文意思是“农民”。由 farm（农场）加 er 构成，表示“种地的人”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'student'的中文意思是？",
+    "options": [
+      "水",
+      "司机",
+      "学生",
+      "面包"
+    ],
+    "correct_index": 2,
+    "explanation": "'student'的中文意思是“学生”。既可指中小学生，也可指大学生。",
+    "difficulty": 1,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'friend'的中文意思是？",
+    "options": [
+      "果汁",
+      "朋友",
+      "汉堡包",
+      "西红柿"
+    ],
+    "correct_index": 1,
+    "explanation": "'friend'的中文意思是“朋友”。可数名词，make friends 表示“交朋友”。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'family'的中文意思是？",
+    "options": [
+      "香蕉",
+      "家庭",
+      "水",
+      "苹果"
+    ],
+    "correct_index": 1,
+    "explanation": "'family'的中文意思是“家庭”。既可指“家庭”这个整体，也可指“家人”。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "三年级词汇"
+  },
+  {
+    "stem": "'father'的中文意思是？",
+    "options": [
+      "父亲",
+      "兄弟",
+      "星期六",
+      "秋天"
+    ],
+    "correct_index": 0,
+    "explanation": "'father'的中文意思是“父亲”。口语中常用 dad 或 daddy。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'mother'的中文意思是？",
+    "options": [
+      "八月",
+      "下雪的",
+      "十二月",
+      "母亲"
+    ],
+    "correct_index": 3,
+    "explanation": "'mother'的中文意思是“母亲”。口语中常用 mom 或 mummy。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'sister'的中文意思是？",
+    "options": [
+      "星期六",
+      "姐妹",
+      "五月",
+      "星期二"
+    ],
+    "correct_index": 1,
+    "explanation": "'sister'的中文意思是“姐妹”。既可指姐姐也可指妹妹。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'brother'的中文意思是？",
+    "options": [
+      "夏天",
+      "星期日",
+      "寒冷的",
+      "兄弟"
+    ],
+    "correct_index": 3,
+    "explanation": "'brother'的中文意思是“兄弟”。既可指哥哥也可指弟弟。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'Monday'的中文意思是？",
+    "options": [
+      "温暖的",
+      "冬天",
+      "星期一",
+      "二月"
+    ],
+    "correct_index": 2,
+    "explanation": "'Monday'的中文意思是“星期一”。星期名词首字母要大写，前面用介词 on。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'Tuesday'的中文意思是？",
+    "options": [
+      "四月",
+      "星期五",
+      "春天",
+      "星期二"
+    ],
+    "correct_index": 3,
+    "explanation": "'Tuesday'的中文意思是“星期二”。星期名词前用介词 on，如 on Tuesday。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'Wednesday'的中文意思是？",
+    "options": [
+      "三月",
+      "星期三",
+      "星期四",
+      "春天"
+    ],
+    "correct_index": 1,
+    "explanation": "'Wednesday'的中文意思是“星期三”。拼写中间有 dnes，是常见易错词。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'Thursday'的中文意思是？",
+    "options": [
+      "星期日",
+      "十二月",
+      "星期四",
+      "温暖的"
+    ],
+    "correct_index": 2,
+    "explanation": "'Thursday'的中文意思是“星期四”。首字母要大写，注意与 Tuesday 区分。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'Friday'的中文意思是？",
+    "options": [
+      "星期六",
+      "六月",
+      "星期日",
+      "星期五"
+    ],
+    "correct_index": 3,
+    "explanation": "'Friday'的中文意思是“星期五”。一周中靠后的工作日，首字母大写。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'Saturday'的中文意思是？",
+    "options": [
+      "温暖的",
+      "星期五",
+      "星期六",
+      "星期日"
+    ],
+    "correct_index": 2,
+    "explanation": "'Saturday'的中文意思是“星期六”。周末的第一天，首字母大写。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'Sunday'的中文意思是？",
+    "options": [
+      "星期日",
+      "星期六",
+      "十月",
+      "七月"
+    ],
+    "correct_index": 0,
+    "explanation": "'Sunday'的中文意思是“星期日”。一周的最后一天，首字母大写。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'January'的中文意思是？",
+    "options": [
+      "一月",
+      "冬天",
+      "夏天",
+      "星期日"
+    ],
+    "correct_index": 0,
+    "explanation": "'January'的中文意思是“一月”。一年中的第一个月，首字母大写。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'February'的中文意思是？",
+    "options": [
+      "二月",
+      "星期二",
+      "星期一",
+      "星期三"
+    ],
+    "correct_index": 0,
+    "explanation": "'February'的中文意思是“二月”。拼写易错，注意 ruary 部分。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'March'的中文意思是？",
+    "options": [
+      "十一月",
+      "五月",
+      "下雪的",
+      "三月"
+    ],
+    "correct_index": 3,
+    "explanation": "'March'的中文意思是“三月”。既是月份名，也有“行军、游行”之意。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'April'的中文意思是？",
+    "options": [
+      "冬天",
+      "四月",
+      "炎热的",
+      "姐妹"
+    ],
+    "correct_index": 1,
+    "explanation": "'April'的中文意思是“四月”。月份名词前用介词 in，如 in April。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'May'的中文意思是？",
+    "options": [
+      "一月",
+      "炎热的",
+      "星期四",
+      "五月"
+    ],
+    "correct_index": 3,
+    "explanation": "'May'的中文意思是“五月”。May 也可作情态动词表示“可以”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'June'的中文意思是？",
+    "options": [
+      "六月",
+      "兄弟",
+      "星期三",
+      "三月"
+    ],
+    "correct_index": 0,
+    "explanation": "'June'的中文意思是“六月”。月份名词，首字母大写。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'July'的中文意思是？",
+    "options": [
+      "二月",
+      "七月",
+      "一月",
+      "星期四"
+    ],
+    "correct_index": 1,
+    "explanation": "'July'的中文意思是“七月”。与 June 相邻，注意区分。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'August'的中文意思是？",
+    "options": [
+      "八月",
+      "寒冷的",
+      "下雪的",
+      "十一月"
+    ],
+    "correct_index": 0,
+    "explanation": "'August'的中文意思是“八月”。以元音字母开头，可以说 in August。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'September'的中文意思是？",
+    "options": [
+      "三月",
+      "秋天",
+      "九月",
+      "凉爽的"
+    ],
+    "correct_index": 2,
+    "explanation": "'September'的中文意思是“九月”。由拉丁语 septem（七）演变而来，字母较多易拼错。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'October'的中文意思是？",
+    "options": [
+      "二月",
+      "父亲",
+      "十月",
+      "星期二"
+    ],
+    "correct_index": 2,
+    "explanation": "'October'的中文意思是“十月”。注意与 August 区分，缩写为 Oct.。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'November'的中文意思是？",
+    "options": [
+      "十一月",
+      "秋天",
+      "父亲",
+      "九月"
+    ],
+    "correct_index": 0,
+    "explanation": "'November'的中文意思是“十一月”。以 ber 结尾，与 December 类似。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'December'的中文意思是？",
+    "options": [
+      "寒冷的",
+      "九月",
+      "十二月",
+      "温暖的"
+    ],
+    "correct_index": 2,
+    "explanation": "'December'的中文意思是“十二月”。一年中的最后一个月。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'spring'的中文意思是？",
+    "options": [
+      "一月",
+      "姐妹",
+      "春天",
+      "下雪的"
+    ],
+    "correct_index": 2,
+    "explanation": "'spring'的中文意思是“春天”。季节名词前通常用 in，如 in spring。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'summer'的中文意思是？",
+    "options": [
+      "六月",
+      "星期日",
+      "兄弟",
+      "夏天"
+    ],
+    "correct_index": 3,
+    "explanation": "'summer'的中文意思是“夏天”。summer 还有“暑假”的口语含义。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'autumn'的中文意思是？",
+    "options": [
+      "姐妹",
+      "十月",
+      "秋天",
+      "三月"
+    ],
+    "correct_index": 2,
+    "explanation": "'autumn'的中文意思是“秋天”。美式英语常用 fall 表示“秋天”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'winter'的中文意思是？",
+    "options": [
+      "冬天",
+      "星期五",
+      "凉爽的",
+      "七月"
+    ],
+    "correct_index": 0,
+    "explanation": "'winter'的中文意思是“冬天”。冬季名词，in winter 表示“在冬天”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'snowy'的中文意思是？",
+    "options": [
+      "二月",
+      "下雪的",
+      "温暖的",
+      "兄弟"
+    ],
+    "correct_index": 1,
+    "explanation": "'snowy'的中文意思是“下雪的”。由 snow 加 y 构成的形容词，表示“多雪的”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'cold'的中文意思是？",
+    "options": [
+      "寒冷的",
+      "春天",
+      "二月",
+      "一月"
+    ],
+    "correct_index": 0,
+    "explanation": "'cold'的中文意思是“寒冷的”。可描述天气，也可指“感冒”，如 have a cold。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'hot'的中文意思是？",
+    "options": [
+      "六月",
+      "炎热的",
+      "十月",
+      "兄弟"
+    ],
+    "correct_index": 1,
+    "explanation": "'hot'的中文意思是“炎热的”。反义词是 cold，也可形容食物“辣的”。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'warm'的中文意思是？",
+    "options": [
+      "下雪的",
+      "二月",
+      "温暖的",
+      "炎热的"
+    ],
+    "correct_index": 2,
+    "explanation": "'warm'的中文意思是“温暖的”。形容天气温和，反义词是 cool。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'cool'的中文意思是？",
+    "options": [
+      "凉爽的",
+      "六月",
+      "四月",
+      "一月"
+    ],
+    "correct_index": 0,
+    "explanation": "'cool'的中文意思是“凉爽的”。既可形容温度，口语中也表示“酷的”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "四年级词汇"
+  },
+  {
+    "stem": "'because'的中文意思是？",
+    "options": [
+      "练习",
+      "消息；口信",
+      "在……旁边",
+      "因为"
+    ],
+    "correct_index": 3,
+    "explanation": "'because'的中文意思是“因为”。后接完整从句；because of 后接名词或动名词。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'between'的中文意思是？",
+    "options": [
+      "声音",
+      "在……之间",
+      "提供",
+      "练习；锻炼"
+    ],
+    "correct_index": 1,
+    "explanation": "'between'的中文意思是“在……之间”。常用于两者之间，三者或以上通常用 among。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'among'的中文意思是？",
+    "options": [
+      "在……旁边",
+      "在……之中",
+      "提高；改善",
+      "练习"
+    ],
+    "correct_index": 1,
+    "explanation": "'among'的中文意思是“在……之中”。用于三者或以上的“在……中间”。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'during'的中文意思是？",
+    "options": [
+      "穿过",
+      "除非",
+      "家务活",
+      "在……期间"
+    ],
+    "correct_index": 3,
+    "explanation": "'during'的中文意思是“在……期间”。后接表示一段时间的名词，如 during the holiday。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'through'的中文意思是？",
+    "options": [
+      "穿过",
+      "在……之间",
+      "信息（不可数）",
+      "直到"
+    ],
+    "correct_index": 0,
+    "explanation": "'through'的中文意思是“穿过”。强调“从内部穿过”，如 walk through the forest。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'across'的中文意思是？",
+    "options": [
+      "除非",
+      "旅行（泛指）",
+      "家庭作业（不可数）",
+      "横过"
+    ],
+    "correct_index": 3,
+    "explanation": "'across'的中文意思是“横过”。强调“从表面横过”，如 walk across the street。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'beside'的中文意思是？",
+    "options": [
+      "在……之中",
+      "在……旁边",
+      "在……之间",
+      "发明"
+    ],
+    "correct_index": 1,
+    "explanation": "'beside'的中文意思是“在……旁边”。相当于 next to，后接名词。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'except'的中文意思是？",
+    "options": [
+      "除……之外",
+      "在……之间",
+      "在……之中",
+      "保护"
+    ],
+    "correct_index": 0,
+    "explanation": "'except'的中文意思是“除……之外”。表示“不包括……在内”，后接排除的对象。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'besides'的中文意思是？",
+    "options": [
+      "在……之中",
+      "保护",
+      "提高；改善",
+      "除……之外（还包括）"
+    ],
+    "correct_index": 3,
+    "explanation": "'besides'的中文意思是“除……之外（还包括）”。表示“除……之外还有”，包含所提到的事物。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'until'的中文意思是？",
+    "options": [
+      "旅行（强调路程）",
+      "除……之外（还包括）",
+      "直到",
+      "提供"
+    ],
+    "correct_index": 2,
+    "explanation": "'until'的中文意思是“直到”。常与 not 连用构成 not...until，表示“直到……才”。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'unless'的中文意思是？",
+    "options": [
+      "除非",
+      "提高；改善",
+      "在……期间",
+      "练习"
+    ],
+    "correct_index": 0,
+    "explanation": "'unless'的中文意思是“除非”。相当于 if...not，引导条件状语从句。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'whether'的中文意思是？",
+    "options": [
+      "建议（不可数）",
+      "横过",
+      "是否",
+      "在……期间"
+    ],
+    "correct_index": 2,
+    "explanation": "'whether'的中文意思是“是否”。常与 or not 连用，引导宾语从句。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'advice'的中文意思是？",
+    "options": [
+      "提高；改善",
+      "除……之外（还包括）",
+      "建议（可数）",
+      "建议（不可数）"
+    ],
+    "correct_index": 3,
+    "explanation": "'advice'的中文意思是“建议（不可数）”。不可数名词，“一条建议”要说 a piece of advice。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'suggestion'的中文意思是？",
+    "options": [
+      "除非",
+      "短途旅行",
+      "建议（可数）",
+      "家务活"
+    ],
+    "correct_index": 2,
+    "explanation": "'suggestion'的中文意思是“建议（可数）”。可数名词，复数是 suggestions。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'information'的中文意思是？",
+    "options": [
+      "在……之间",
+      "比较",
+      "提高；改善",
+      "信息（不可数）"
+    ],
+    "correct_index": 3,
+    "explanation": "'information'的中文意思是“信息（不可数）”。不可数名词，不能说 informations。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'message'的中文意思是？",
+    "options": [
+      "家务活",
+      "提高；改善",
+      "在……旁边",
+      "消息；口信"
+    ],
+    "correct_index": 3,
+    "explanation": "'message'的中文意思是“消息；口信”。可数名词，take a message 表示“捎口信”。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'news'的中文意思是？",
+    "options": [
+      "在……期间",
+      "家务活",
+      "提高；改善",
+      "新闻（不可数）"
+    ],
+    "correct_index": 3,
+    "explanation": "'news'的中文意思是“新闻（不可数）”。形似复数但作不可数名词，谓语用单数。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'homework'的中文意思是？",
+    "options": [
+      "家务活",
+      "家庭作业（不可数）",
+      "因为",
+      "信息（不可数）"
+    ],
+    "correct_index": 1,
+    "explanation": "'homework'的中文意思是“家庭作业（不可数）”。不可数名词，do homework 中不加冠词。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'housework'的中文意思是？",
+    "options": [
+      "在……旁边",
+      "练习；锻炼",
+      "提供",
+      "家务活"
+    ],
+    "correct_index": 3,
+    "explanation": "'housework'的中文意思是“家务活”。不可数名词，do housework 表示“做家务”。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'exercise'的中文意思是？",
+    "options": [
+      "练习；锻炼",
+      "比较",
+      "嗓音",
+      "在……旁边"
+    ],
+    "correct_index": 0,
+    "explanation": "'exercise'的中文意思是“练习；锻炼”。作“锻炼”时不可数，作“练习题”时可数。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'practice'的中文意思是？",
+    "options": [
+      "建议（可数）",
+      "练习",
+      "在……旁边",
+      "新闻（不可数）"
+    ],
+    "correct_index": 1,
+    "explanation": "'practice'的中文意思是“练习”。作名词时指“练习、实践”，后可接名词或动名词。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'journey'的中文意思是？",
+    "options": [
+      "旅行（强调路程）",
+      "练习",
+      "建议（不可数）",
+      "在……旁边"
+    ],
+    "correct_index": 0,
+    "explanation": "'journey'的中文意思是“旅行（强调路程）”。多指较长的旅程，强调“路程”。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'trip'的中文意思是？",
+    "options": [
+      "短途旅行",
+      "消息；口信",
+      "考虑",
+      "穿过"
+    ],
+    "correct_index": 0,
+    "explanation": "'trip'的中文意思是“短途旅行”。通常指往返的短途出行，如 a school trip。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'travel'的中文意思是？",
+    "options": [
+      "在……旁边",
+      "提高；改善",
+      "练习；锻炼",
+      "旅行（泛指）"
+    ],
+    "correct_index": 3,
+    "explanation": "'travel'的中文意思是“旅行（泛指）”。泛指旅行的行为，作名词时不可数。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'voice'的中文意思是？",
+    "options": [
+      "发明",
+      "嗓音",
+      "家庭作业（不可数）",
+      "练习；锻炼"
+    ],
+    "correct_index": 1,
+    "explanation": "'voice'的中文意思是“嗓音”。特指人的说话声或歌声，与 sound 不同。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'sound'的中文意思是？",
+    "options": [
+      "除……之外（还包括）",
+      "直到",
+      "声音",
+      "信息（不可数）"
+    ],
+    "correct_index": 2,
+    "explanation": "'sound'的中文意思是“声音”。泛指一切可以听见的声音。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'improve'的中文意思是？",
+    "options": [
+      "提高；改善",
+      "新闻（不可数）",
+      "除……之外",
+      "练习；锻炼"
+    ],
+    "correct_index": 0,
+    "explanation": "'improve'的中文意思是“提高；改善”。既可指“提高水平”，也可指“改善状况”。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'protect'的中文意思是？",
+    "options": [
+      "除……之外（还包括）",
+      "意识到；实现",
+      "提供",
+      "保护"
+    ],
+    "correct_index": 3,
+    "explanation": "'protect'的中文意思是“保护”。protect...from... 表示“保护……免受……”。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'discover'的中文意思是？",
+    "options": [
+      "发明",
+      "在……期间",
+      "发现",
+      "在……旁边"
+    ],
+    "correct_index": 2,
+    "explanation": "'discover'的中文意思是“发现”。指发现本来就存在但未被认知的事物。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'invent'的中文意思是？",
+    "options": [
+      "因为",
+      "发明",
+      "家庭作业（不可数）",
+      "意识到；实现"
+    ],
+    "correct_index": 1,
+    "explanation": "'invent'的中文意思是“发明”。指创造出原本不存在的东西，与 discover 相对。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'realize'的中文意思是？",
+    "options": [
+      "在……旁边",
+      "意识到；实现",
+      "信息（不可数）",
+      "直到"
+    ],
+    "correct_index": 1,
+    "explanation": "'realize'的中文意思是“意识到；实现”。表示“意识到”，也可表示“使（梦想）实现”。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'provide'的中文意思是？",
+    "options": [
+      "提高；改善",
+      "提供",
+      "除……之外（还包括）",
+      "新闻（不可数）"
+    ],
+    "correct_index": 1,
+    "explanation": "'provide'的中文意思是“提供”。provide sb. with sth. 表示“给某人提供某物”。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'compare'的中文意思是？",
+    "options": [
+      "信息（不可数）",
+      "在……之中",
+      "在……期间",
+      "比较"
+    ],
+    "correct_index": 3,
+    "explanation": "'compare'的中文意思是“比较”。compare A with B 表示“把 A 与 B 比较”。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "'consider'的中文意思是？",
+    "options": [
+      "新闻（不可数）",
+      "考虑",
+      "信息（不可数）",
+      "提供"
+    ],
+    "correct_index": 1,
+    "explanation": "'consider'的中文意思是“考虑”。后接名词或动名词，如 consider doing sth.。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "五六年级词汇"
+  },
+  {
+    "stem": "下列哪个英文单词表示'图书馆'？",
+    "options": [
+      "hard-working",
+      "purple",
+      "library",
+      "active"
+    ],
+    "correct_index": 2,
+    "explanation": "'图书馆'对应的英文单词是 'library'。可数名词，复数形式是 libraries。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'操场'？",
+    "options": [
+      "brown",
+      "black",
+      "playground",
+      "delicious"
+    ],
+    "correct_index": 2,
+    "explanation": "'操场'对应的英文单词是 'playground'。play（玩）与 ground（场地）构成，指学校里的运动场地。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'教室'？",
+    "options": [
+      "classroom",
+      "famous",
+      "train",
+      "library"
+    ],
+    "correct_index": 0,
+    "explanation": "'教室'对应的英文单词是 'classroom'。class（班级）与 room（房间）构成的合成词。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'医院'？",
+    "options": [
+      "train",
+      "bookstore",
+      "healthy",
+      "hospital"
+    ],
+    "correct_index": 3,
+    "explanation": "'医院'对应的英文单词是 'hospital'。可数名词，英式英语 go to hospital 表示“去看病”。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'超市'？",
+    "options": [
+      "classroom",
+      "library",
+      "supermarket",
+      "park"
+    ],
+    "correct_index": 2,
+    "explanation": "'超市'对应的英文单词是 'supermarket'。super（超级）与 market（市场）构成。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'公园'？",
+    "options": [
+      "train",
+      "delicious",
+      "brown",
+      "park"
+    ],
+    "correct_index": 3,
+    "explanation": "'公园'对应的英文单词是 'park'。可数名词，也可作动词表示“停车”。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'动物园'？",
+    "options": [
+      "famous",
+      "zoo",
+      "clever",
+      "healthy"
+    ],
+    "correct_index": 1,
+    "explanation": "'动物园'对应的英文单词是 'zoo'。可数名词，复数形式是 zoos。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'博物馆'？",
+    "options": [
+      "brown",
+      "playground",
+      "clever",
+      "museum"
+    ],
+    "correct_index": 3,
+    "explanation": "'博物馆'对应的英文单词是 'museum'。可数名词，注意拼写中 eu 的顺序。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'书店'？",
+    "options": [
+      "hard-working",
+      "bookstore",
+      "clever",
+      "park"
+    ],
+    "correct_index": 1,
+    "explanation": "'书店'对应的英文单词是 'bookstore'。book（书）与 store（商店）构成。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'公交车'？",
+    "options": [
+      "subway",
+      "yellow",
+      "active",
+      "bus"
+    ],
+    "correct_index": 3,
+    "explanation": "'公交车'对应的英文单词是 'bus'。可数名词，复数是 buses；by bus 表示“乘公交”。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'火车'？",
+    "options": [
+      "bookstore",
+      "train",
+      "hard-working",
+      "hospital"
+    ],
+    "correct_index": 1,
+    "explanation": "'火车'对应的英文单词是 'train'。可数名词，也可作动词表示“训练”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'飞机'？",
+    "options": [
+      "expensive",
+      "plane",
+      "bike",
+      "bus"
+    ],
+    "correct_index": 1,
+    "explanation": "'飞机'对应的英文单词是 'plane'。是 airplane 的简写形式。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'自行车'？",
+    "options": [
+      "bike",
+      "bookstore",
+      "famous",
+      "black"
+    ],
+    "correct_index": 0,
+    "explanation": "'自行车'对应的英文单词是 'bike'。是 bicycle 的口语简称。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'小船'？",
+    "options": [
+      "park",
+      "subway",
+      "boat",
+      "brown"
+    ],
+    "correct_index": 2,
+    "explanation": "'小船'对应的英文单词是 'boat'。可数名词，by boat 表示“乘船”。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'地铁'？",
+    "options": [
+      "strict",
+      "hospital",
+      "active",
+      "subway"
+    ],
+    "correct_index": 3,
+    "explanation": "'地铁'对应的英文单词是 'subway'。美式英语用词，英式常用 underground 或 tube。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'黄色的'？",
+    "options": [
+      "boat",
+      "black",
+      "bookstore",
+      "yellow"
+    ],
+    "correct_index": 3,
+    "explanation": "'黄色的'对应的英文单词是 'yellow'。表示颜色的形容词，也可作名词。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'紫色的'？",
+    "options": [
+      "white",
+      "active",
+      "purple",
+      "park"
+    ],
+    "correct_index": 2,
+    "explanation": "'紫色的'对应的英文单词是 'purple'。颜色形容词，注意与 pink（粉色）区分。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'棕色的'？",
+    "options": [
+      "brown",
+      "famous",
+      "strict",
+      "playground"
+    ],
+    "correct_index": 0,
+    "explanation": "'棕色的'对应的英文单词是 'brown'。颜色形容词，指像巧克力一样的颜色。",
+    "difficulty": 3,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'黑色的'？",
+    "options": [
+      "museum",
+      "purple",
+      "yellow",
+      "black"
+    ],
+    "correct_index": 3,
+    "explanation": "'黑色的'对应的英文单词是 'black'。反义词是 white，也可形容“黑暗的”。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'白色的'？",
+    "options": [
+      "hard-working",
+      "bus",
+      "white",
+      "expensive"
+    ],
+    "correct_index": 2,
+    "explanation": "'白色的'对应的英文单词是 'white'。反义词是 black。",
+    "difficulty": 2,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'安静的'？",
+    "options": [
+      "subway",
+      "bookstore",
+      "quiet",
+      "delicious"
+    ],
+    "correct_index": 2,
+    "explanation": "'安静的'对应的英文单词是 'quiet'。注意与 quite（相当）拼写相近但意思不同。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'活跃的；积极的'？",
+    "options": [
+      "supermarket",
+      "active",
+      "hospital",
+      "white"
+    ],
+    "correct_index": 1,
+    "explanation": "'活跃的；积极的'对应的英文单词是 'active'。可形容人或课堂气氛，反义是 inactive。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'聪明的'？",
+    "options": [
+      "friendly",
+      "yellow",
+      "clever",
+      "purple"
+    ],
+    "correct_index": 2,
+    "explanation": "'聪明的'对应的英文单词是 'clever'。也可说 smart，指“聪明的、机灵的”。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'勤奋的'？",
+    "options": [
+      "museum",
+      "hard-working",
+      "bike",
+      "subway"
+    ],
+    "correct_index": 1,
+    "explanation": "'勤奋的'对应的英文单词是 'hard-working'。由 hard（努力）和 working 构成的复合形容词。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'友好的'？",
+    "options": [
+      "active",
+      "friendly",
+      "boat",
+      "white"
+    ],
+    "correct_index": 1,
+    "explanation": "'友好的'对应的英文单词是 'friendly'。虽以 ly 结尾却是形容词，可作表语或定语。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'严格的'？",
+    "options": [
+      "bookstore",
+      "hospital",
+      "strict",
+      "plane"
+    ],
+    "correct_index": 2,
+    "explanation": "'严格的'对应的英文单词是 'strict'。be strict with sb. 表示“对某人严格”。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'著名的'？",
+    "options": [
+      "famous",
+      "delicious",
+      "bus",
+      "subway"
+    ],
+    "correct_index": 0,
+    "explanation": "'著名的'对应的英文单词是 'famous'。be famous for 表示“因……而著名”。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'健康的'？",
+    "options": [
+      "yellow",
+      "healthy",
+      "quiet",
+      "clever"
+    ],
+    "correct_index": 1,
+    "explanation": "'健康的'对应的英文单词是 'healthy'。由 health（健康）加 y 构成的形容词。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'美味的'？",
+    "options": [
+      "expensive",
+      "friendly",
+      "purple",
+      "delicious"
+    ],
+    "correct_index": 3,
+    "explanation": "'美味的'对应的英文单词是 'delicious'。用来形容食物味道好。",
+    "difficulty": 4,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "下列哪个英文单词表示'昂贵的'？",
+    "options": [
+      "expensive",
+      "brown",
+      "plane",
+      "park"
+    ],
+    "correct_index": 0,
+    "explanation": "'昂贵的'对应的英文单词是 'expensive'。反义词是 cheap，用来形容价格高。",
+    "difficulty": 5,
+    "subject": "英语",
+    "chapter": "词汇汉译英"
+  },
+  {
+    "stem": "表示“上升（主语自身升高，不及物）”的单词是？",
+    "options": [
+      "rise",
+      "raise",
+      "lift",
+      "put"
+    ],
+    "correct_index": 0,
+    "explanation": "rise 是不及物动词，主语自身上升，如 The sun rises in the east；raise 是及物动词，意为“举起、提高”，后面必须接宾语。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "表示“举起、提高（及物，后接宾语）”的单词是？",
+    "options": [
+      "rise",
+      "raise",
+      "arise",
+      "get"
+    ],
+    "correct_index": 1,
+    "explanation": "raise 后可直接接宾语，如 raise your hand（举手）；rise 和 arise 都不及物，不能直接接宾语。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "关于 listen 与 hear，下列说法正确的是？",
+    "options": [
+      "listen 强调“听”的动作，hear 强调“听见”的结果",
+      "hear 强调“听”的动作，listen 强调“听见”的结果",
+      "两者意思和用法完全相同",
+      "listen 后不能直接接 to"
+    ],
+    "correct_index": 0,
+    "explanation": "listen 是不及物动词，强调“听”的动作，后接声音来源要加 to；hear 强调“听到”的结果，是及物动词。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "关于 look、see、watch，下列说法正确的是？",
+    "options": [
+      "look(at) 强调看的动作，see 强调看见的结果，watch 强调观看动态画面",
+      "see 强调看的动作，look 强调看见的结果，watch 强调观看静态物体",
+      "watch 强调看的动作，look 强调观看比赛",
+      "三个词可以任意互换"
+    ],
+    "correct_index": 0,
+    "explanation": "look 常与 at 连用强调动作；see 强调“看见”的结果；watch 强调观看移动、变化的事物，如 watch TV、watch a match。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "表示“某物花费（多少钱）”的动词是？",
+    "options": [
+      "cost",
+      "spend",
+      "pay",
+      "take"
+    ],
+    "correct_index": 0,
+    "explanation": "cost 的主语是物：The book costs 20 yuan；spend 和 pay 的主语通常是人。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "表示“某人花费时间或金钱（做某事）”的动词是？",
+    "options": [
+      "spend",
+      "cost",
+      "take",
+      "pay"
+    ],
+    "correct_index": 0,
+    "explanation": "spend 的主语是人，常用 sb. spends time/money (in) doing sth. 或 spend money on sth.。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "在句型 It takes sb. some time to do sth. 中，使用的动词是？",
+    "options": [
+      "take",
+      "spend",
+      "cost",
+      "pay"
+    ],
+    "correct_index": 0,
+    "explanation": "该句型用 it 作形式主语，take 表示“花费（时间）”；spend 的主语必须是人，cost 的主语是物。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "表示“为某物付款”的常用搭配是？",
+    "options": [
+      "pay for",
+      "cost for",
+      "spend for",
+      "take for"
+    ],
+    "correct_index": 0,
+    "explanation": "pay 的主语是人，常用 pay (money) for sth. 表示“为某物付款”；cost 和 spend 不与 for 构成这样的搭配。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "固定搭配"
+  },
+  {
+    "stem": "关于 a number of 与 the number of，下列说法正确的是？",
+    "options": [
+      "a number of 意为“许多”，后接可数名词复数，谓语用复数；the number of 意为“……的数量”，谓语用单数",
+      "a number of 意为“……的数量”，谓语用单数；the number of 意为“许多”，谓语用复数",
+      "两者意思相同，可以互换",
+      "a number of 后接不可数名词"
+    ],
+    "correct_index": 0,
+    "explanation": "a number of + 可数名词复数作主语时谓语用复数；the number of + 可数名词复数表示“……的数目”，作主语时谓语用单数。",
+    "difficulty": 9,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "表示“从别人那里借入”的短语是？",
+    "options": [
+      "borrow...from",
+      "lend...to",
+      "keep...for",
+      "give...to"
+    ],
+    "correct_index": 0,
+    "explanation": "borrow 表示“借入”，常用 borrow sth. from sb.；lend 表示“借出”，常用 lend sth. to sb.。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "表示“把自己的东西借给别人”的短语是？",
+    "options": [
+      "lend...to",
+      "borrow...from",
+      "take...from",
+      "get...from"
+    ],
+    "correct_index": 0,
+    "explanation": "lend sth. to sb. = lend sb. sth.，表示“把某物借给某人”；borrow 则是“向别人借”。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "表示“穿着（强调状态）”的动词是？",
+    "options": [
+      "wear",
+      "put on",
+      "dress",
+      "take off"
+    ],
+    "correct_index": 0,
+    "explanation": "wear 表示“穿着”的状态；put on 强调“穿上”的动作；dress 后常接人作宾语（dress sb.）；take off 是“脱下”。",
+    "difficulty": 7,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "表示“到达大地点（如城市、国家）”的短语是？",
+    "options": [
+      "arrive in",
+      "arrive at",
+      "arrive to",
+      "get in"
+    ],
+    "correct_index": 0,
+    "explanation": "arrive in + 大地点（城市、国家），arrive at + 小地点（车站、学校）；reach 是及物动词，后面直接接地点，不加介词。",
+    "difficulty": 6,
+    "subject": "英语",
+    "chapter": "固定搭配"
+  },
+  {
+    "stem": "动词 suggest 后接另一个动词时，正确的形式是？",
+    "options": [
+      "suggest doing sth.",
+      "suggest to do sth.",
+      "suggest do sth.",
+      "suggest done sth."
+    ],
+    "correct_index": 0,
+    "explanation": "suggest 后接动词时要用动名词 doing，不能接不定式；若接 that 从句，从句谓语可用 (should) do。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "固定搭配"
+  },
+  {
+    "stem": "表示“使某人想起某事”的正确搭配是？",
+    "options": [
+      "remind sb. of sth.",
+      "remember sb. of sth.",
+      "recall sb. of sth.",
+      "think sb. of sth."
+    ],
+    "correct_index": 0,
+    "explanation": "remind sb. of sth. 是固定搭配，介词 of 引出被想起的人或事；也可说 remind sb. that...。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "固定搭配"
+  },
+  {
+    "stem": "关于 so...that... 与 such...that...，下列说法正确的是？",
+    "options": [
+      "so 后接形容词或副词，such 后接名词短语",
+      "so 后接名词短语，such 后接形容词或副词",
+      "两者后面都只能接形容词",
+      "两者意思完全不同，不能互换使用"
+    ],
+    "correct_index": 0,
+    "explanation": "so + 形容词/副词 + that；such + a/an + 形容词 + 单数可数名词 + that（或 such + 形容词 + 复数/不可数名词 + that）。",
+    "difficulty": 9,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "连接两个主语时，谓语动词与最近的主语保持一致的结构是？",
+    "options": [
+      "not only...but also...",
+      "both...and...",
+      "and",
+      "as well as 连接的主语都用复数谓语"
+    ],
+    "correct_index": 0,
+    "explanation": "not only...but also...、either...or...、neither...nor... 连接主语时遵循就近原则；both...and... 后谓语用复数。",
+    "difficulty": 10,
+    "subject": "英语",
+    "chapter": "固定搭配"
+  },
+  {
+    "stem": "表示“既不……也不……”的短语是？",
+    "options": [
+      "neither...nor...",
+      "either...or...",
+      "both...and...",
+      "not only...but also..."
+    ],
+    "correct_index": 0,
+    "explanation": "neither...nor... 表示“既不……也不……”，连接主语时谓语就近一致；either...or... 表示“或者……或者……”。",
+    "difficulty": 9,
+    "subject": "英语",
+    "chapter": "固定搭配"
+  },
+  {
+    "stem": "表示“导致（主语是原因，后接结果）”的短语是？",
+    "options": [
+      "result in",
+      "result from",
+      "result of",
+      "result to"
+    ],
+    "correct_index": 0,
+    "explanation": "result in 后接结果，主语是原因；result from 后接原因，主语是结果，两者方向相反。",
+    "difficulty": 9,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  },
+  {
+    "stem": "关于 forget 与 leave 的用法，下列说法正确的是？",
+    "options": [
+      "表示“把某物忘在某处”要用 leave sth. + 地点，不用 forget",
+      "forget 后可以直接接地点状语",
+      "leave 不能接地点状语",
+      "两者意思和用法完全相同"
+    ],
+    "correct_index": 0,
+    "explanation": "forget 表示“忘记”时不能接地点状语；表示“把某物落在某地”要用 leave sth. somewhere。",
+    "difficulty": 8,
+    "subject": "英语",
+    "chapter": "近义辨析"
+  }
+]
