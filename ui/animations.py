@@ -33,7 +33,7 @@ from PyQt6.QtCore import (
 from PyQt6.QtGui import QColor, QMovie, QPixmap
 from PyQt6.QtWidgets import QGraphicsColorizeEffect, QGraphicsOpacityEffect, QLabel
 
-from game.pet_assets import animation_path
+from game.pet_assets import animation_path, idle_gif_path
 
 
 class PetAnimator(QObject):
@@ -58,6 +58,7 @@ class PetAnimator(QObject):
         self._static_pixmap: QPixmap | None = label.pixmap()
         self._static_text: str = label.text()
         self._movie: QMovie | None = None
+        self._idle_movie: QMovie | None = None  # v1.4.0 待机循环 GIF
         self._group: QSequentialAnimationGroup | QParallelAnimationGroup | None = None
         self._animations: list[QPropertyAnimation] = []
         self._timers: list[QTimer] = []
@@ -66,27 +67,84 @@ class PetAnimator(QObject):
         self._effects: list[QGraphicsOpacityEffect] = []
         self._pending = 0
         self._busy = False
+        self._shutting_down = False
         try:
-            label.destroyed.connect(self.stop)
+            label.destroyed.connect(self._on_label_destroyed)
         except (TypeError, RuntimeError):
             pass
+
+    def _on_label_destroyed(self) -> None:
+        """label 被销毁（关窗）：标记停机后停止，避免再启动待机 GIF。"""
+        self._shutting_down = True
+        self.stop()
 
     def is_busy(self) -> bool:
         return self._busy
 
     def set_pet_stem(self, stem: str | None) -> None:
         """切换宠物/自定义图片后调用：决定用哪套 GIF，并刷新静态图缓存。"""
+        self._clear_idle_movie()
         self._pet_stem = stem or None
         self.refresh_static()
+        self.start_idle()
 
     def refresh_static(self) -> None:
         """重新抓取当前 label 的静态图/文字（换宠物图后调用）。"""
         if self._busy:
             return
+        # 待机 GIF 正在播放时 label.pixmap() 返回的是某一帧，
+        # 先卸载 GIF 让 label 回到静态图再抓取。
+        self._clear_idle_movie()
         pixmap = self.label.pixmap()
         if pixmap is not None and not pixmap.isNull():
             self._static_pixmap = QPixmap(pixmap)
         self._static_text = self.label.text()
+
+    # ---------- 待机 GIF（v1.4.0） ----------
+
+    def start_idle(self) -> None:
+        """待机时循环播放 assets/pets/{stem}_idle.gif（呼吸起伏 + 眨眼）。
+
+        内置 16 只宠物均有待机 GIF；自定义宠物没有则保留原静态图。
+        动作播放期间（_busy）不启动，避免与动作 GIF 抢占同一个 label。
+        """
+        if self._busy or self._shutting_down:
+            return
+        self._clear_idle_movie()
+        stem = self._pet_stem
+        if not stem:
+            return
+        try:
+            path = idle_gif_path(stem, self.side)  # v1.4.3：B 方方向性角色用镜像
+            if not (path.is_file() and path.stat().st_size > 0):
+                return
+            # PyQt6: QMovie(fileName, format=..., parent=...) —— parent 必须按关键字传，
+            # 否则 self 会被当成 format 参数导致 TypeError。
+            movie = QMovie(str(path), parent=self)
+            if not (movie.isValid() and movie.frameCount() > 1):
+                movie.stop()
+                return
+            self.label.setMovie(movie)
+            movie.start()
+            self._idle_movie = movie
+        except (OSError, ValueError, TypeError, RuntimeError):
+            self._idle_movie = None
+
+    def _clear_idle_movie(self) -> None:
+        """停止并卸载待机 GIF，让 label 回到静态 pixmap。"""
+        movie = self._idle_movie
+        self._idle_movie = None
+        if movie is None:
+            return
+        try:
+            movie.stop()
+        except (RuntimeError, TypeError):
+            pass
+        try:
+            if self.label.movie() is movie:
+                self.label.setMovie(None)
+        except (RuntimeError, TypeError):
+            pass
 
     # ---------- 对外接口 ----------
 
@@ -98,6 +156,7 @@ class PetAnimator(QObject):
         """
         if self._busy:
             return
+        self._clear_idle_movie()  # v1.4.0：动作期间暂停待机 GIF
         self._busy = True
         self._pending = 0
         movie = self._make_movie(action)
@@ -120,6 +179,7 @@ class PetAnimator(QObject):
     def stop(self) -> None:
         """立即中断动画并恢复静态画面；关窗/重新开始时调用。"""
         self._clear_timers()
+        self._clear_idle_movie()  # v1.4.0：强制停止时也卸载待机 GIF
         try:
             if self._movie is not None:
                 self._movie.stop()
@@ -152,6 +212,8 @@ class PetAnimator(QObject):
                 self.finished.emit()
             except RuntimeError:
                 pass
+        # v1.4.0：重新开始/超时中断后回到待机动画（关窗时 _shutting_down 已置位，会跳过）
+        self.start_idle()
 
     # ---------- 素材与播放 ----------
 
@@ -159,7 +221,8 @@ class PetAnimator(QObject):
         """按当前宠物 stem 找 GIF；找不到返回 None（走程序化动画）。"""
         key = (self._pet_stem or self.side.lower())
         try:
-            path = animation_path(action, key)
+            # v1.4.3：B 方方向性角色用镜像动作 GIF（非方向性角色 display_stem 原样返回）
+            path = animation_path(action, key, self.side)
             if path.is_file() and path.stat().st_size > 0:
                 movie = QMovie(str(path))
                 if movie.isValid() and movie.frameCount() > 1:
@@ -447,6 +510,7 @@ class PetAnimator(QObject):
         self._restore_static()
         self._pending = 0
         self._busy = False
+        self.start_idle()  # v1.4.0：动作结束恢复待机 GIF
         try:
             self.finished.emit()
         except RuntimeError:

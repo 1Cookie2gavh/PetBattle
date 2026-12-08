@@ -25,7 +25,7 @@ from PyQt6.QtWidgets import (
 from game.battle import Battle
 from game.config import GameConfig, resource_path
 from game.models import Pet, Side, Skill, SkillType
-from game.pet_assets import find_pet
+from game.pet_assets import builtin_pet_image, find_pet
 from game.question_bank import Question, QuestionBank
 from game.settings_store import SettingsStore
 from ui.animations import PetAnimator, effect_style, flash_label, show_damage_float
@@ -303,12 +303,25 @@ class MainWindow(QMainWindow):
         self.pet_b_widget.set_title(f"{name_b} 的宠物")
 
     def _refresh_pet_images(self) -> None:
-        """按当前 pet_ids 加载双方宠物图（找不到则文字占位）。"""
+        """按当前 pet_ids 加载双方宠物图（找不到则文字占位）。
+
+        v1.4.3：内置方向性角色（豌豆/寒冰/玉米/西瓜/仙人掌）玩家 B 用
+        水平翻转的镜像 PNG，玩家 A 用原图，使双方都朝向对方。
+        """
         for side, widget in ((Side.A, self.pet_a_widget),
                              (Side.B, self.pet_b_widget)):
             pet_id = self.pet_ids.get(side.value, "")
             asset = find_pet(pet_id) if pet_id else None
-            widget.set_image(asset.image_path if asset else None)
+            if not asset:
+                widget.set_image(None)
+                continue
+            if asset.custom:
+                path = asset.image_path
+            else:
+                # 内置宠物：按阵营解析（B 方方向性角色 → *_mirror.png）
+                stem = asset.image_path.stem
+                path = builtin_pet_image(stem, side.value)
+            widget.set_image(path)
 
     def _sync_animator_stems(self) -> None:
         """把当前宠物 ID 传给动画控制器，并刷新静态图缓存。"""

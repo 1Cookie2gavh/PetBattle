@@ -26,7 +26,8 @@ class PetAsset:
     custom: bool = False  # 是否用户自定义宠物
 
 
-# 内置宠物（v1.3.0 共 16 只，分 4 组），png 与动作 gif 位于 assets/pets/
+# 内置宠物（v1.4.3 共 19 只，分 4 组），png 与动作 gif 位于 assets/pets/
+# v1.4.3：删除 pet_i 坚果墙，新增 pet_q/r/s/t 四只方向性植物。
 BUILTIN_PETS: list[tuple[str, str, str]] = [
     ("pet_a", "小火龙", "pet_a"),
     ("pet_b", "杰尼龟", "pet_b"),
@@ -36,8 +37,11 @@ BUILTIN_PETS: list[tuple[str, str, str]] = [
     ("pet_f", "喷火龙", "pet_f"),
     ("pet_g", "豌豆射手", "pet_g"),
     ("pet_h", "向日葵", "pet_h"),
-    ("pet_i", "坚果墙", "pet_i"),
     ("pet_j", "樱桃炸弹", "pet_j"),
+    ("pet_q", "寒冰射手", "pet_q"),
+    ("pet_r", "玉米投手", "pet_r"),
+    ("pet_s", "西瓜投手", "pet_s"),
+    ("pet_t", "仙人掌", "pet_t"),
     ("pet_k", "奥特曼", "pet_k"),
     ("pet_l", "赛文奥特曼", "pet_l"),
     ("pet_m", "迪迦奥特曼", "pet_m"),
@@ -50,10 +54,25 @@ BUILTIN_PETS: list[tuple[str, str, str]] = [
 # 角色分组（顺序即展示顺序），供设置界面分组下拉使用
 PET_GROUPS: dict[str, list[str]] = {
     "宝可梦": ["pet_a", "pet_b", "pet_c", "pet_d", "pet_e", "pet_f"],
-    "植物大战僵尸": ["pet_g", "pet_h", "pet_i", "pet_j"],
+    "植物大战僵尸": ["pet_g", "pet_h", "pet_j", "pet_q", "pet_r", "pet_s", "pet_t"],
     "奥特曼": ["pet_k", "pet_l", "pet_m"],
     "经典宠物": ["pet_n", "pet_o", "pet_p"],
 }
+
+
+# v1.4.3 方向性角色（默认朝右）：玩家 B 使用水平翻转的镜像资源。
+# 生成脚本为这些 stem 额外产出 *_mirror.png / *_mirror_idle.gif /
+# anim/*_mirror_{attack,defend,charge}.gif，翻转后光影与轮廓不变形。
+DIRECTIONAL_STEMS: frozenset[str] = frozenset({
+    "pet_g", "pet_q", "pet_r", "pet_s", "pet_t",
+})
+
+
+def display_stem(stem: str, side: str) -> str:
+    """按阵营返回实际资源 stem：B 方方向性角色用镜像版。"""
+    if str(side).upper() == "B" and stem.lower() in DIRECTIONAL_STEMS:
+        return f"{stem.lower()}_mirror"
+    return stem
 
 
 def custom_dir() -> Path:
@@ -61,26 +80,44 @@ def custom_dir() -> Path:
     return app_dir() / "assets" / "custom"
 
 
-def builtin_pet_image(stem: str) -> Path:
-    """内置宠物 png 路径。优先 assets/pets/，不存在时回退旧的 assets/。"""
-    new_path = resource_path(f"assets/pets/{stem}.png")
+def builtin_pet_image(stem: str, side: str | None = None) -> Path:
+    """内置宠物 png 路径。优先 assets/pets/，不存在时回退旧的 assets/。
+
+    v1.4.3：side="B" 时方向性角色返回镜像图 *_mirror.png。
+    """
+    shown = display_stem(stem, side) if side else stem
+    new_path = resource_path(f"assets/pets/{shown}.png")
     if new_path.is_file():
         return new_path
-    return resource_path(f"assets/{stem}.png")
+    return resource_path(f"assets/{shown}.png")
 
 
-def animation_path(action: str, side_or_stem: str) -> Path:
+def animation_path(action: str, side_or_stem: str, side: str | None = None) -> Path:
     """动作 gif 路径。
 
     优先按当前宠物 stem（如 pet_c）找 assets/pets/anim/{stem}_{action}.gif，
     找不到再回退旧路径 assets/animations/{action}_{side}.gif（A/B）。
+    v1.4.3：side="B" 且为方向性角色时改用镜像 GIF。
     调用方（PetAnimator）据此决定播 gif 还是走程序化动画兜底。
     """
     stem = side_or_stem.lower()
+    if side:
+        stem = display_stem(stem, side)
     by_pet = resource_path(f"assets/pets/anim/{stem}_{action}.gif")
     if by_pet.is_file():
         return by_pet
     return resource_path(f"assets/animations/{action}_{stem}.gif")
+
+
+def idle_gif_path(stem: str, side: str | None = None) -> Path:
+    """待机循环 GIF 路径：assets/pets/{stem}_idle.gif。
+
+    v1.4.0：内置宠物均有待机动画（呼吸起伏 + 眨眼）。
+    v1.4.3：side="B" 且为方向性角色时返回镜像待机 GIF。
+    自定义宠物没有对应 GIF，调用方据此跳过待机播放、继续用静态图。
+    """
+    shown = display_stem(stem, side) if side else stem
+    return resource_path(f"assets/pets/{shown.lower()}_idle.gif")
 
 
 def list_builtin_pets() -> list[PetAsset]:
@@ -152,7 +189,12 @@ def fit_to_canvas(source: str | Path) -> QPixmap | None:
     if original.isNull():
         return None
 
-    # 等比缩放到画布内（留 4px 边距，避免贴边）
+    # v1.4.3：宠物图已是 240×240 透明画布、4× NEAREST 像素画，
+    # 直接返回原图，避免再缩放（SmoothTransformation 会糊掉像素边缘）或留边。
+    if original.width() == CANVAS and original.height() == CANVAS:
+        return QPixmap(original)
+
+    # 自定义/旧图片：等比缩放到画布内（留 4px 边距，避免贴边）
     margin = 4
     available = CANVAS - 2 * margin
     scaled = original.scaled(
